@@ -1,0 +1,951 @@
+﻿CustomerID,First Name,first_name,F name,FName,LastName,FullName,Age,Gender,Email,Phone,City,Country,SignUpDate,LastPurchaseDate,OrderCount,TotalRevenue,PreferredCategory,IsActive,Notes,Address
+1162,,,,Maha,AbuBakr,Maha AbuBakr,24,Male,mahaabubakr881@gmail.com,+967791854295,Aden,YE,2024-15-40,2023-05-13,20,89240 YER,Clothing,❌,لا يوجد,"Street 60, Sanaa"
+1771,,ليلى,,,Al-Yemeni,,33,أنثى,ليلىalyemeni573@hotmail.com,+967753803762,Hodeidah,Yemen,2022-02-12,2024-05-12,5,free,Sports,TRUE,غير متاح,Shibam/ Hadhramaut
+1432,,كريم,,,AbuBakr,كريم AbuBakr,54,N/A,كريمabubakr436@@hotmail.com,+96770314498,Aden,Republic of Yemen,"Jun 08, 2025",23/08/2022,10,$1450.41,Sports,y,لا يوجد,Marib ١٦ يوليو
+1261,يحيى,,,,Al-Shami,يحيى Al-Shami,58,N/A,يحيىalshami954@example.com,+967766632538,Aden,Republic of Yemen,2021-11-05T00:00:00Z,18/02/2024,999,-1403.41,Groceries,TRUE,N/A,
+1388,,,,Maha,Hamad,Maha Hamad,N/A,N/A,mahahamad551@hotmail.com,+967792374176,Sanaa,Yemen,2024-15-40,02/06/2020,999,1219.2 ,Clothing,TRUE,🙂,"Hadda, Sana'a"
+1523,,Maha,,,Fahd,Maha Fahd,54,F,mahafahd224@example.com,+967746272775,Hodeidah,Republic of Yemen,2024-03-24,2020-05-06,5,free,Beuaty,No,🙂,"Street 60, Sanaa"
+1755,,Yahya,,,Al-Mutairi,Yahya Al-Mutairi,58,Male,yahyaalmutairi891@hotmail.com,+967755989780,Hodaydah,Yemen,31 July 2020,08-12-2020,4,90.09 ,Books,TRUE,,"Street 60, Sanaa"
+1774,,,Maha,,Saeed,Maha Saeed,59,N/A,mahasaeed880@h0tmail.c0m,+9677-54503164,Dhamar,Republic of Yemen,2023-06-13,2020-05-16,0,478005 YER,Groceries,y,🙂,Ibb City
+1314,Ammar,,,,Al-Balushi,,26,M,ammaralbalushi939example.com,+967797514246,Dhamar,اليمن,25 July 2025,2024-15-40,1,757.83💲,Beuaty,0, ,
+1135,,,Adel,,Saeed,,28,M,adelsaeed915@outlook.com,+9677-61414198,Taiz ,Yemen,25/09/2022,2025-07-13,100,$679.45,Clothing,❌, ,Ibb City
+1201,,Mona,,,AL-Hakim,,999,F,monaalhakim709@gmail.com,+967795491852,Aadin,Yemen,21 August 2020,22/07/2023,20,-1090.99,Toyz,TRUE,??,Marib ١٦ يوليو
+1600,مها,,,,AL-Hakim,,N/A,أنثى,مهاalhakim741gmail.com,+9677-43284762,Shibm,Yemen,"Jun 18, 2020",2024-15-40,1,670855 YER,Electrnics,❌,,Aden-Khor Maksar
+1222,Ali,,,,Al-Masri,Ali Al-Masri,22,أنثى,alialmasri743@outlook.com,967725914696,San3a,,2023-09-06T00:00:00Z,2024-15-40,100,$1436.8,Clothing,1, ,"Hadda, Sana'a"
+1008,سالم,,,,Al-Mutairi,سالم Al-Mutairi,62,Male,سالمalmutairi746@gmail.c0m,+967714665841 ext 34,Taiz,اليمن,10/01/2021,2021-05-26T00:00:00Z,1,646185 YER,Electronics,✔️,,"Hadda, Sana'a"
+1132,,,ليلى,,Al-Balushi,ليلى Al-Balushi,32,Female,ليلىalbalushi534@outlook.com,+967753304911,Marib,,"Aug 18, 2023",01/08/2021,1,253040 YER,Home,y,,
+1854,,,Osama,,Mahdi,Osama Mahdi,17,F,osamamahdi682@outlook.com,+967754297985,Aadin,,2025-03-25,2024-02-14,10,714.37 usd,Books,No,,Marib ١٦ يوليو
+1912,,Farah,,,Saeed,Farah Saeed,46,Male,farahsaeed959@gmail.com,+967786996788,Ta'izz,اليمن,2024-15-40,21/08/2020,10,1165.23💲,sports ,Yes,🙂,Ibb City
+1274,Mona,,,,Kareem,Mona Kareem,24,أنثى,monakareem536@hotmail.com,967776307568,Sanaa,,08-08-2020,2022-04-25,100,-1219.71,Groceries,✔️,,"Hadda, Sana'a"
+1501,,,Nadia,,Nasser,,55,F,nadianasser354@yahoo.com.com,+967791695012,Shibam,YE,12-30-2024,2024-09-28T00:00:00Z,2,611005 YER,Electronics,✔️,—,
+1448,,ليلى,,,AbuBakr,ليلى AbuBakr,58,M,ليلىabubakr317@gmail.com,+967718986566,Taiz,اليمن,"Jan 02, 2020",2021-02-14T00:00:00Z,4,278.93 USD,Beuaty,No,N/A,Aden-Khor Maksar
+1211,,,,Adel,Qasem,Adel Qasem,999,أنثى,adelqasem945@example.c0m,+967762504573,Dhamar,Yemen,22/07/2022,12 August 2023,15,710650 YER,Books,n,??,Aden-Khor Maksar
+1210,منى,,,,Al-Masri,منى Al-Masri,55,ذكر,منىalmasri556@example.c0m,+96774274632,Hodaydah,,2021-05-16,"Sep 29, 2021",5,39230 YER,Electronics,No,??,"Street 60, Sanaa"
+1396,,,,نور,AbuBakr,,59,M,نورabubakr428@hotmail.com,+967737077262,Mukalla,Republic of Yemen,"Sep 04, 2024",06 June 2022,50,free,Electronics,0, ,Ibb City
+1879,,,,Karim,AbuBakr,Karim AbuBakr,-5,M,karimabubakr744@hotmail.com,+967707610836,Adeen,YE,06-12-2020,10/05/2020,999,$927.34,Beauty,❌,,Shibam/ Hadhramaut
+1426,Dina,,,,Al-Masri,Dina Al-Masri,53,F,dinaalmasri272@yahoo.com,+967765029451,Hodaydah,YE,"Feb 10, 2021",2024-15-40,999,-7.29,Beauty,TRUE,,Shibam/ Hadhramaut
+1873,,Laila,,,Al-Balushi,,44,M,lailaalbalushi799@example.com,967757881652,Shbam,اليمن,2024-11-08,06/04/2021,1,free,Boks,1,غير متاح,"Hadda, Sana'a"
+1948,,,,أسامة,AL-Hakim,أسامة AL-Hakim,-5,ذكر,أسامةalhakim233@gmail.com,+967778541908,Aadin,YE,"Aug 14, 2024",2024-15-40,15,1376.77 USD,Toys,❌,,
+1240,,,Dina,,Saeed,Dina Saeed,999,N/A,dinasaeed819@example.com,+967759338400,Dhamar,Yemen,"Oct 12, 2020",27/08/2020,10,332.5 ,Home,Yes,N/A,Marib ١٦ يوليو
+1814,,Karim,,,Mahdi,Karim Mahdi,31,Male,karimmahdi231@outlook.com,+967778753507,Mukalla,YE,2024-01-22,24/11/2022,10,744815 YER,Electronics,n,—,"Hadda, Sana'a"
+1720,,,,Huda,Nasser,,31,Male,hudanasser283@outlook.com.com,+967749384436,Aden,Republic of Yemen,06/01/2021,26 March 2025,0,free,Toyz,FALSE,N/A,Aden-Khor Maksar
+1805,ليلى,,,,Qasem,ليلى Qasem,999,Male,ليلىqasem332@gmail.com,+967737276838,Marib,اليمن,"Apr 16, 2025",08/05/2023,50,411.82 usd,Sports,TRUE,,"Hadda, Sana'a"
+1578,,,أسامة,,Mahdi,أسامة Mahdi,30,أنثى,أسامةmahdi272example.com,967730765501,Dhamer,YE,2022-03-24,2024-15-40,4,674745 YER,Electrnics,✔️,,"Street 60, Sanaa"
+1271,عمّار,,,,Kareem,عمّار Kareem,37,Male,عمارkareem697@hotmail.com.com,+967750138147,Hodeida,YE,2020-02-29,28 August 2024,15,716455 YER,Electronics,n,,Ibb City
+1714,,Ali,,,Al-Yemeni,,999,Male,alialyemeni167@examplecom,+967710893092,Aden,اليمن,2022-09-24,24/04/2020,20,1453.34 usd,Toys,0,,Shibam/ Hadhramaut
+1393,,Noor,,,Mahdi,Noor Mahdi,ثلاثين,M,noormahdi516@gmail.c0m,+967783499311,Ibb,YE,"Oct 07, 2021",2020-12-07,15,$21.57,Home,Yes, ,
+1148,سامي,,,,Fahd,سامي Fahd,58,Male,ساميfahd805@yahoocom,+967738468887,Sanaa,Republic of Yemen,21 February 2021,07/03/2020,15,$1302.38,Clothes,✔️,??,Taiz - Hawban
+1277,,Ali,,,Al-Mutairi,,47,F,alialmutairi600@@gmail.com,+96773957160,San3a,Republic of Yemen,2020-01-17,01 October 2024,10,1106.27💲,Books,Yes,🙂,Shibam/ Hadhramaut
+1778,,Adel,,,AbuBakr,Adel AbuBakr,-5,M,adelabubakr406@yahoo.com.com,+967781148201,Amrn,Republic of Yemen,2024-15-40,"Apr 17, 2020",50,45.92 ,Electronics,✔️,لا يوجد,
+1918,,,,Salem,Kareem,Salem Kareem,N/A,F,salemkareem80outlook.com,+967742070223,Ibb ,YE,2024-15-40,2020-03-06,2,$1049.18,Electronics,No,N/A,Ibb City
+1826,,عادل,,,AL-Hakim,عادل AL-Hakim,N/A,F,عادلalhakim152@example.com,+967724955973,San3a,اليمن,05-03-2022,2020-10-05,100,1025.58 usd,Groceries,FALSE,غير متاح,Taiz - Hawban
+1711,Rami,,,,Qasem,Rami Qasem,ثلاثين,Female,ramiqasem969@yah00c0m,967733817770,Hodeidah,YE,2024-02-06,2024-03-14T00:00:00Z,999,$633.64,Beauti,❌,N/A,"Street 60, Sanaa"
+1606,,,Omar,,Al-Yemeni,,999,M,omaralyemeni969@outlook.com,+967739005267,Amran,YE,"Jan 16, 2024",11-27-2021,2,1438.93 USD,Electrnics,No,🙂,Shibam/ Hadhramaut
+1537,,,,علي,Al-Yemeni,علي Al-Yemeni,19,M,عليalyemeni995@@yahoo.com,96775003918,Sanaa,Republic of Yemen,2024-04-26,02/09/2020,4,699270 YER,Clothes,No,,Ibb City
+1197,,ليلى,,,Al-Balushi,,N/A,أنثى,ليلىalbalushi326example.com,+967771532887,Marib,YE,2024-01-29,2021-10-14T00:00:00Z,10,free,Sport,y, ,Taiz - Hawban
+1300,,,,كريم,AL-Hakim,,999,ذكر,كريمalhakim961@gmail.com,+967703485913,Ibb,Yemen,2020-07-29,2023-12-31,3,free,Home,1,🙂,Ibb City
+1599,كريم,,,,Saeed,كريم Saeed,50,Male,كريمsaeed563@hotmail.com.com,967723932371,Ibb,YE,02 July 2024,"Dec 02, 2023",20,$664.92,Groceries,n,🙂,Aden-Khor Maksar
+1186,سامي,,,,Al-Balushi,سامي Al-Balushi,أربعون,Male,ساميalbalushi564@yahoo.com,+967745300210,Shibam,اليمن,26/03/2025,"Oct 07, 2021",5,619.98💲,sports ,n,N/A,Marib ١٦ يوليو
+1856,يحيى,,,,Hamad,يحيى Hamad,ثلاثين,F,يحيىhamad412@gmail.com,967759429182,Taiz,Yemen,2024-04-10,2024-04-11,100,24.71 usd,Clothing,✔️,—,Marib ١٦ يوليو
+1607,,,Noor,,Hamad,,17,N/A,noorhamad378@yahoo.com,+967793604271,Hodeidah,Republic of Yemen,2024-15-40,"Aug 11, 2022",999,$1033.17,Electronics,y,N/A,Taiz - Hawban
+1676,,,,عمّار,Fahd,عمّار Fahd,56,M,عمارfahd235@example.com,+967701228910,Taiz ,YE,2020-08-30,2021-08-25,15,661165 YER,Boks,y,??,Aden-Khor Maksar
+1852,سامي,,,,Al-Balushi,سامي Al-Balushi,-5,ذكر,ساميalbalushi469hotmail.com,+967797675803,Dhamar,Republic of Yemen,12-04-2024,01-09-2025,15,$1315.57,Beuaty,✔️,—,
+1086,Dina,,,,Al-Masri,,58,Male,dinaalmasri863@gmail.com,+967709122502,Mukalla,اليمن,2022-02-03,"Jul 30, 2023",50,free,Toys,Yes,,Marib ١٦ يوليو
+1754,,,,Yahya,Al-Masri,Yahya Al-Masri,64,Female,yahyaalmasri78@gmail.com,+967734790435,Mukalla,Republic of Yemen,2020-07-17,2024-01-22,100,638685 YER,Beauty,TRUE,—,"Hadda, Sana'a"
+1857,,رامي,,,Al-Mutairi,رامي Al-Mutairi,999,Female,راميalmutairi469@yahoo.com,+967700815480,Hodaydah,,2021-06-21,17/04/2023,0,1043.95 USD,Beauty,No,N/A,
+1081,,,,عمر,AL-Hakim,,999,Female,عمرalhakim609yah00.c0m@,+96778023333,Ib,Yemen,04-03-2022,10/01/2023,0,$1490.24,Home,❌,غير متاح,Taiz - Hawban
+1878,,ليلى,,,Hamad,ليلى Hamad,999,Female,ليلىhamad99@outlook.com,+967737000747,Marib,YE,27/06/2024,"Jan 16, 2021",1,606.41 ,Sports,TRUE, ,"Street 60, Sanaa"
+1307,Nadia,,,,Kareem,,31,F,nadiakareem911@yahoo.com,+967721100279,Mukalla,Yemen,02 October 2020,08-27-2021,5,64.11 USD,Home,1,🙂,Ibb City
+1185,حسين,,,,Mahdi,,999,N/A,حسينmahdi60@hotmail.com,+967735677170,Hodaydah,Yemen,18/04/2025,2022-11-29,999,579.53 USD,Beauty,❌, ,Marib ١٦ يوليو
+1205,,,مها,,Al-Yemeni,مها Al-Yemeni,62,أنثى,مهاalyemeni185@outlook.com,+967731235369,Sanaaa,Yemen,02-19-2020,2024-06-19,3,1498.48💲,Home,n,لا يوجد,Taiz - Hawban
+1006,فرح,,,,AbuBakr,فرح AbuBakr,39,N/A,فرحabubakr247@hotmail.com,967710570592,Aden,,2024-04-17,09-13-2023,20,$792.69,Clothes,✔️,N/A,
+1877,,,,أسامة,Al-Hasani,أسامة Al-Hasani,45,M,أسامةalhasani516@hotmail.com,+967707170147,Mokalla,Yemen,01 November 2022,"May 24, 2023",0,63.94 ,Electro,❌,—,Marib ١٦ يوليو
+1165,,عمر,,,Al-Balushi,عمر Al-Balushi,29,ذكر,عمرalbalushi821@outlook.com,+967793557461,Amran,Yemen,2024-07-05,10-24-2020,50,49230 YER,Groceries,❌,,Shibam/ Hadhramaut
+1163,,,,سامي,Saeed,سامي Saeed,30,N/A,ساميsaeed391@outlook.com,+967799508223,Shibm,Yemen,2022-05-21,04 September 2022,1,1315.46 USD,Beauty,Yes,,Marib ١٦ يوليو
+1350,Huda,,,,Saeed,Huda Saeed,خمسة وعشرون,F,hudasaeed445@example.com,+967737879379,Ib,,08 November 2020,17/01/2021,1,1491.4 usd,Toys,FALSE,🙂,"Hadda, Sana'a"
+1042,,Huda,,,Fahd,Huda Fahd,24,أنثى,hudafahd764outlook.com,+967760166480,Aden,اليمن,28/10/2022,2023-06-13,100,344210 YER,Electrnics,0,??,Shibam/ Hadhramaut
+1345,,عمّار,,,Al-Masri,عمّار Al-Masri,38,Male,عمارalmasri175@outlook.com,+967715197944,Shbam,Yemen,17/08/2021,24/08/2021,0,-854.34,Books,✔️,,Ibb City
+1700,,,دينا,,AbuBakr,دينا AbuBakr,56,أنثى,ديناabubakr683@hotmail.com,+967713652183,Aden,Yemen,05 August 2022,11/04/2025,50,free,Books,0,??,"Street 60, Sanaa"
+1855,,,Farah,,Kareem,,عشرون,F,farahkareem587@outlook.com,+967740893447,Mukalla,,2024-11-13T00:00:00Z,03-28-2024,10,$1266.14,Sport,n,,
+1317,,,,حسن,Fahd,,31,Female,حسنfahd29@gmail.c0m,+967745247029,Snnaa,YE,2025-05-17T00:00:00Z,2024-06-20T00:00:00Z,100,$252.65,Groceries,n,غير متاح,Marib ١٦ يوليو
+1499,,,,عادل,Fahd,عادل Fahd,999,Female,عادلfahd182@gmail.com,+967733824764,Amran,YE,09/04/2021,"Aug 18, 2023",5,71655 YER,Electronics,✔️,,
+1562,Ammar,,,,Al-Balushi,Ammar Al-Balushi,عشرون,Male,ammaralbalushi295@0utl00k.c0m,+967765760850,Mukalla,اليمن,12-25-2024,"May 24, 2025",20,909.26 USD,sports ,1,,Marib ١٦ يوليو
+1876,,Dina,,,AL-Hakim,Dina AL-Hakim,63,أنثى,dinaalhakim381@gmail.com,+967773012855,Ibb ,Yemen,09-13-2023,2023-01-11,10,913.1 USD,Toys,y,??,Taiz - Hawban
+1549,,أسامة,,,Al-Shami,,39,Male,أسامةalshami116@example.com,+967735686818,Taiz,Republic of Yemen,28/02/2025,10 September 2022,3,-718.72,Clothing,1,لا يوجد,Marib ١٦ يوليو
+1526,,Dina,,,Al-Yemeni,Dina Al-Yemeni,43,N/A,dinaalyemeni682yahoo.com,967714228623,Dhamar,,2021-08-15,2024-15-40,3,10960 YER,Clothing,n,,Shibam/ Hadhramaut
+1292,Dina,,,,Kareem,Dina Kareem,17,M,dinakareem692@example.com.com,+967774451573,Shibam,اليمن,2022-07-02,07-26-2023,2,1478.0 USD,Home&Kitchen,1,لا يوجد,Ibb City
+1049,,,,فرح,Al-Mutairi,,65,Female,فرحalmutairi117@gmail.com,+967726025314,Taiz,YE,2020-07-29,2021-02-08,2,984.12💲,Sports,0,🙂,
+1789,,,,مها,Saeed,مها Saeed,28,Male,مهاsaeed983@outlook.com,+967716081719,Ibb ,Yemen,19/02/2021,"Mar 02, 2021",20,free,Sports,0,غير متاح,Marib ١٦ يوليو
+1862,Yahya,,,,Hamad,Yahya Hamad,64,N/A,yahyahamad432@yahoocom,+96773550899,Shibam,اليمن,"Jul 14, 2023",07/08/2023,20,-1312.88,Electro,TRUE,,
+1716,,Yahya,,,Hamad,Yahya Hamad,999,Male,yahyahamad262@hotmail.com,+967755154850,Hodeida,,25/11/2023,2023-10-11,100,385535 YER,Electrnics,✔️,🙂,"Hadda, Sana'a"
+1168,,,فرح,,Al-Yemeni,,65,Female,فرحalyemeni470@hotmail.com,+967778762521,Hodeidah,Yemen,"Feb 22, 2022",29/07/2025,999,475.31 USD,Home&Kitchen,✔️,,
+1247,دينا,,,,Nasser,,24,Male,ديناnasser708@outlook.com,+967759315901,Marib,YE,24/12/2023,04 March 2024,3,$1042.13,Clothng,TRUE,N/A,Aden-Khor Maksar
+1559,,,,Ali,Mahdi,,32,M,alimahdi934@yahoo.com,+9677-64227310,Shibam,,05-11-2023,2021-02-04T00:00:00Z,10,1141.66 USD,Clothing,No,لا يوجد,"Street 60, Sanaa"
+1236,,,,Omar,Al-Masri,,999,أنثى,omaralmasri780@yahoo.com,+967747340158,Amran,Republic of Yemen,2020-04-21,12-08-2021,20,93130 YER,Sport,✔️,,Ibb City
+1036,,,,يحيى,Al-Shami,يحيى Al-Shami,أربعون,M,يحيىalshami453@example.com,+96777886253,Ibb ,اليمن,27/09/2024,2022-02-26T00:00:00Z,1,858.95 USD,Books,Yes,??,
+1695,,علي,,,Nasser,,58,Male,عليnasser83@hotmail.com,+967705854522,Dhamar,Yemen,"Aug 08, 2024",2021-02-12,15,$646.71,Electronics,Yes,🙂,
+1171,,Ali,,,AL-Hakim,Ali AL-Hakim,32,Female,alialhakim276@example.com,+967782286747,Amran,YE,08 May 2022,01/02/2022,10,271.88 USD,Beauty,No,,Taiz - Hawban
+1701,عمّار,,,,Qasem,عمّار Qasem,-5,M,عمارqasem86@hotmail.com,+967700087245,Taiz ,اليمن,19/01/2025,2024-15-40,5,91.63 usd,Toys,Yes,—,
+1727,,,,Omar,Qasem,Omar Qasem,-5,ذكر,omarqasem572@yahoo.com,+967784841711,Mokalla,اليمن,05 March 2025,06-20-2021,4,719.02💲,Books,TRUE, ,Taiz - Hawban
+1894,,,,نور,Al-Hasani,نور Al-Hasani,29,ذكر,نورalhasani767@example.com,+967772703520,Snnaa,Republic of Yemen,2024-15-40,11-02-2022,50,-1333.39,Electrnics,y,N/A,Aden-Khor Maksar
+1005,دينا,,,,Hamad,دينا Hamad,999,N/A,ديناhamad349@hotmail.com.com,+9677-58353204,Hodeidah,,2024-04-09,2025-02-12,100,959.33 USD,Grocery,n, ,Marib ١٦ يوليو
+1768,,,,Huda,Al-Balushi,Huda Al-Balushi,65,ذكر,hudaalbalushi18@hotmail.com,+967747974300,Hodeidah,,2021-01-27T00:00:00Z,06-27-2025,4,427650 YER,Sports,Yes,—,Marib ١٦ يوليو
+1735,,حسين,,,Kareem,حسين Kareem,عشرون,M,حسينkareem417@h0tmail.c0m,+967742242979,Sanaa,,22/02/2024,"Jul 11, 2021",50,$697.94,Home,TRUE,??,Taiz - Hawban
+1376,,,Dina,,Kareem,Dina Kareem,27,ذكر,dinakareem447@example.com,+967788530765,Hodeidah,,2024-15-40,2024-10-21,1,157.96💲,Toyz,1,—,Ibb City
+1772,,عمّار,,,Hamad,عمّار Hamad,56,أنثى,عمارhamad31@hotmail.com,+967741245534,Mukalla,Republic of Yemen,03 November 2023,"Feb 01, 2022",50,129080 YER,Clothes,✔️,N/A,
+1792,دينا,,,,Mahdi,,63,F,ديناmahdi589@hotmail.com,+9677-24606437,Dhamar,Republic of Yemen,2024-06-12,2021-08-16,999,322.94 ,Groceries,✔️,,"Street 60, Sanaa"
+1686,,نادية,,,Al-Shami,نادية Al-Shami,52,ذكر,ناديةalshami125yahoo.com,967715699847,Sanaa,Yemen,"May 09, 2020",03-01-2022,10,$1365.29,Sports,1,—,"Street 60, Sanaa"
+1051,فرح,,,,Qasem,,999,أنثى,فرحqasem177gmail.com,+967794975377,Mukalla,,21/11/2020,22/02/2025,10,1019.15💲,Home,No,غير متاح,"Hadda, Sana'a"
+1871,أسامة,,,,Al-Masri,أسامة Al-Masri,49,F,أسامةalmasri492@examplecom,+967787461289,Hodaydah,Yemen,26/09/2021,07/04/2025,4,$247.14,Groceries,FALSE,🙂,
+1046,,,Laila,,AbuBakr,Laila AbuBakr,58,F,lailaabubakr649@@gmail.c0m,+96771231550,Amran,اليمن,2021-11-29,30 September 2021,50,1325.3 ,Electronics,No,,Ibb City
+1611,,,فرح,,Al-Masri,فرح Al-Masri,49,F,فرحalmasri601@hotmail.com.com,+9677-54664065,Taiz ,YE,"May 27, 2023",2020-10-29,15,508.2 USD,Books,Yes,,Aden-Khor Maksar
+1617,,,,Ali,Saeed,Ali Saeed,42,Male,alisaeed222@outlook.com,+967797227493 ext 87,Shibam,Republic of Yemen,24/08/2023,04-29-2025,100,1136.13 usd,Clothng,Yes,غير متاح,Shibam/ Hadhramaut
+1621,,,أسامة,,Al-Masri,,54,M,أسامةalmasri732@outlook.com,+967718754310,Amrn,YE,2023-05-06,"Feb 09, 2020",1,-739.41,Boks,1,,Aden-Khor Maksar
+1237,,,,حسين,Al-Shami,حسين Al-Shami,20,Male,حسينalshami714@yahoo.com.com,+967720199508,Sanaa,Republic of Yemen,2024-15-40,2024-15-40,15,667.18 USD,Clothng,FALSE,—,"Street 60, Sanaa"
+1417,نور,,,,Al-Yemeni,,61,Male,نورalyemeni112example.com,+9677-59567530,Ibb,Republic of Yemen,14/03/2023,"Aug 11, 2024",1,1314.09 ,Home,❌,غير متاح,
+1273,,ليلى,,,AbuBakr,ليلى AbuBakr,28,F,ليلىabubakr488@outlook.com,+967780576371,Marib ,,01-16-2021,2022-05-22,20,696.63 USD,Clothing,0,لا يوجد,Marib ١٦ يوليو
+1945,,,Hussain,,AL-Hakim,,22,أنثى,hussainalhakim356@gmail.com,+9677-42200544,Dhamer,YE,03 December 2020,"Dec 22, 2022",0,656.43💲,Home,0,لا يوجد,"Street 60, Sanaa"
+1831,,,,Hussain,AL-Hakim,,64,Male,hussainalhakim83@yahoo.com,+967726040674,Hodeida,Yemen,2025-04-11,2023-04-09,2,344805 YER,Books,1,N/A,"Hadda, Sana'a"
+1688,,,,Ali,Mahdi,Ali Mahdi,999,M,alimahdi603@hotmail.com,+967710003633,San3a,اليمن,2024-15-40,30/09/2023,4,$22.03,Beauti,y,—,"Hadda, Sana'a"
+1058,Sami,,,,Qasem,Sami Qasem,-5,ذكر,samiqasem520@example.com,+967752405812,Amran,Republic of Yemen,03 June 2021,01 January 2022,5,986.51 USD,Home,TRUE,,
+1799,Hassan,,,,Qasem,Hassan Qasem,50,ذكر,hassanqasem441@gmail.com,+967754304950,Shbam,اليمن,06-06-2021,26 May 2022,20,-192.54,Electronics,Yes,لا يوجد,Marib ١٦ يوليو
+1146,علي,,,,Saeed,علي Saeed,48,N/A,عليsaeed178@yahoo.com,+9677-17231111,Hodeida,,10/12/2024,"Jun 29, 2025",999,412.21💲,Clothng,0, ,Aden-Khor Maksar
+1374,,,,عمّار,Al-Balushi,عمّار Al-Balushi,16,ذكر,عمارalbalushi741@example.com,+9677-82746890,Hodeida,Yemen,2020-11-04T00:00:00Z,2025-03-27,5,$1455.04,Electronics,0, ,Ibb City
+1228,,,Salem,,Kareem,,خمسة وعشرون,Male,salemkareem330@example.com,+967728619492,Marib,Yemen,04/09/2020,03-31-2024,999,249.6 USD,Electronics,TRUE,—,Shibam/ Hadhramaut
+1053,,Laila,,,Qasem,,24,Female,lailaqasem808@gmail.com.com,+967772446804,San3a,Republic of Yemen,29 November 2024,"Sep 25, 2020",2,$1247.44,Grocery,0,,Shibam/ Hadhramaut
+1753,,,عمّار,,AbuBakr,عمّار AbuBakr,41,M,عمارabubakr829@example.c0m,+967703728160,Taiz,YE,28/04/2023,26/05/2020,10,229.57 USD,Toys,FALSE,??,Taiz - Hawban
+1301,Yahya,,,,Fahd,Yahya Fahd,57,N/A,yahyafahd907@hotmail.com,+9677-19545414,Marib,Republic of Yemen,2024-15-40,"Nov 26, 2022",100,$357.99,Home&Kitchen,Yes,??,
+1056,,Rami,,,Al-Balushi,Rami Al-Balushi,عشرون,Male,ramialbalushi154@hotmail.com,+967797607800,Hodeidah,YE,2021-09-08,05-03-2021,50,84255 YER,Toyz,✔️,,Marib ١٦ يوليو
+1557,نور,,,,Al-Mutairi,نور Al-Mutairi,54,N/A,نورalmutairi238@outlook.com.com,+967711005469,Taiz,اليمن,"Oct 08, 2024",2022-02-17,4,1010.78 USD,Home,n,,Ibb City
+1029,,Osama,,,Al-Masri,,26,N/A,osamaalmasri845@hotmail.com,+967738736657,Hodeidah,اليمن,14/04/2025,01-10-2023,1,1334.41 ,Toyz,y,,"Hadda, Sana'a"
+1470,,Adel,,,Fahd,Adel Fahd,49,F,adelfahd799@example.com,+967730698761,Hodeidah,Republic of Yemen,23/10/2020,28/01/2024,999,463.76 USD,Toys,Yes,??,"Street 60, Sanaa"
+1459,,,,أسامة,Hamad,أسامة Hamad,999,F,أسامةhamad182@yahoo.com,+967700447935,Dhamar,YE,2024-15-40,"Feb 24, 2022",10,free,Toyz,FALSE, ,Marib ١٦ يوليو
+1567,,,,هدى,AL-Hakim,,55,M,هدىalhakim821@hotmail.com,+967716548749,Amrn,,"Mar 15, 2020",27 January 2023,50,748985 YER,Toys,n,🙂,
+1509,,هدى,,,Mahdi,هدى Mahdi,34,ذكر,هدىmahdi643@gmailcom,+967788316904,Dhamar,Yemen,23/09/2024,18/12/2022,2,$1446.35,Groceries,1,لا يوجد,Marib ١٦ يوليو
+1104,حسن,,,,AL-Hakim,,26,F,حسنalhakim982@0utl00k.c0m,+967792421237,Hodaydah,YE,2024-15-40,2021-07-15,5,559.34 USD,Grocery,Yes,??,
+1896,,Ammar,,,Qasem,,N/A,M,ammarqasem847@outlook.com,+9677-85493329,Dhamar,,11-26-2023,10-01-2024,20,681860 YER,Sports,✔️,لا يوجد,Ibb City
+1704,,,Osama,,AbuBakr,Osama AbuBakr,40,Male,osamaabubakr987@gmail.c0m,967777525372,Shibam,اليمن,2024-15-40,08-15-2024,1,538200 YER,Electronics,FALSE,🙂,Marib ١٦ يوليو
+1189,,,,مها,Al-Hasani,,999,Female,مهاalhasani650@example.com,967751336531,Marib,,2023-03-02,"Oct 25, 2022",2,$1098.04,Sports,❌,لا يوجد,"Hadda, Sana'a"
+1675,,,Sami,,AL-Hakim,Sami AL-Hakim,35,M,samialhakim502@outlook.com,+967745622852,Dhamar,Republic of Yemen,21/04/2024,2021-03-28,20,45.76💲,Home,y,??,Shibam/ Hadhramaut
+1811,,,,Huda,Saeed,,26,M,hudasaeed130@gmail.com,+967789681400,Sanaa,,2022-03-13T00:00:00Z,11 December 2023,5,free,Grocery,y,—,Ibb City
+1139,,Omar,,,Mahdi,,999,Female,omarmahdi303@hotmailcom,+967773569939,Dhamar,Republic of Yemen,2021-04-25,2023-10-07,1,1004.36💲,Groceries,✔️,—,"Hadda, Sana'a"
+1055,فرح,,,,Hamad,,48,Female,فرحhamad933@0utl00k.c0m,+967760549373,Amrn,Yemen,03-22-2022,27/04/2021,1,44.71 USD,sports ,n, ,Aden-Khor Maksar
+1118,Karim,,,,Al-Shami,,46,ذكر,karimalshami239@hotmail.com,+967713439803 ext 40,Sanaa,YE,2023-03-25T00:00:00Z,21/06/2024,2,$889.8,sports ,n,,
+1457,نور,,,,Kareem,نور Kareem,47,ذكر,نورkareem766@h0tmail.c0m,+967749552038,Dhamer,اليمن,2020-03-01,2023-04-12,5,624.55 ,Clothng,✔️,🙂,Taiz - Hawban
+1281,Omar,,,,Qasem,,34,أنثى,omarqasem511@outlook.com,+9677-13327047,Taiz,Yemen,03/10/2024,06-08-2025,0,1214.19 USD,Clothing,No,,
+1657,,سامي,,,Saeed,سامي Saeed,N/A,Male,ساميsaeed529outlook.com,+967701762146,Marib ,اليمن,2020-08-07,2020-03-03T00:00:00Z,1,free,Beauty,✔️,,Shibam/ Hadhramaut
+1318,,,,كريم,Al-Shami,كريم Al-Shami,38,M,كريمalshami670@yah00.c0m,+967752235749 ext 38,Hodeidah,,2022-01-25,18/12/2024,4,750.62💲,sports ,✔️, ,
+1032,,Sami,,,Al-Mutairi,,23,أنثى,samialmutairi734@yahoo.com,+96779467874,Mokalla,YE,"Jul 24, 2022",2022-02-24,50,659645 YER,Clothng,1,غير متاح,Marib ١٦ يوليو
+1644,,Salem,,,AbuBakr,,27,Female,salemabubakr932@example.com,+967799454608,Aden,اليمن,25/06/2024,"Oct 14, 2024",100,830.82 USD,Clothing,n,غير متاح,Taiz - Hawban
+1280,Farah,,,,AL-Hakim,Farah AL-Hakim,51,Female,farahalhakim349@outlook.com,+967706264794,Taiz,,"May 22, 2023",2023-12-17,15,1444.06💲,Electro,❌,—,Marib ١٦ يوليو
+1037,,,,Hassan,AbuBakr,,N/A,Female,hassanabubakr225@example.com,+96778333460,Adeen,Yemen,"Jan 24, 2025",21/03/2020,15,$548.88,Books,n,??,Aden-Khor Maksar
+1364,,,,دينا,AbuBakr,,24,Male,ديناabubakr27@yahoo.com,+967757003442,Shibm,Yemen,2022-09-03T00:00:00Z,2024-11-17,2,120.79 USD,Toys,TRUE, ,Ibb City
+1875,,,Mona,,Al-Yemeni,Mona Al-Yemeni,ثلاثون,ذكر,monaalyemeni49@gmail.com,967763457455,Shibam,YE,2025-01-01T00:00:00Z,26 January 2020,5,178.05 usd,Electronics,FALSE,لا يوجد,Aden-Khor Maksar
+1295,منى,,,,Al-Masri,,999,M,منىalmasri787@outlook.com,+9677-01131640,Ibb,اليمن,20/01/2020,10 February 2020,100,free,Books,FALSE,N/A,Ibb City
+1713,,Hassan,,,Al-Hasani,Hassan Al-Hasani,41,ذكر,hassanalhasani230@gmail.com.com,+967709534513,Snnaa,اليمن,2023-10-30T00:00:00Z,2024-15-40,1,284365 YER,Grocery,❌,لا يوجد,Taiz - Hawban
+1407,,Farah,,,Mahdi,Farah Mahdi,38,M,farahmahdi874@example.com.com,+967709013348,Snnaa,,2020-06-09,25/11/2022,1,39795 YER,Electronics,FALSE,,
+1804,Hassan,,,,AL-Hakim,,-5,ذكر,hassanalhakim256@hotmail.com,+967712989735,Dhamar,Yemen,2025-03-18,2024-12-12,1,-834.06,Books,n,لا يوجد,Aden-Khor Maksar
+1101,,سامي,,,Al-Mutairi,,38,N/A,ساميalmutairi121@gmail.com,+967731802361 ext 85,Amrn,YE,2023-06-15,27 February 2021,0,799.59 ,Clothing,n,,
+1872,عمر,,,,AL-Hakim,عمر AL-Hakim,عشرون,F,عمرalhakim430@h0tmail.c0m.com,+967777255554,Sanaa,YE,24/11/2023,27 June 2023,50,108.8 ,Sports,FALSE,N/A,Ibb City
+1554,,,Rami,,Al-Balushi,Rami Al-Balushi,32,ذكر,ramialbalushi990@gmail.com,+967773911477,Ibb,Republic of Yemen,03-15-2025,2024-15-40,50,767.9💲,Books,Yes,??,Ibb City
+1638,,نور,,,Al-Yemeni,,63,أنثى,نورalyemeni348@hotmail.com,+967756635132,Hodeida,,2021-08-12,20/09/2020,50,free,Beuaty,n,,Aden-Khor Maksar
+1173,,,Huda,,Saeed,Huda Saeed,59,ذكر,hudasaeed666@yahoo.com,+967723426205,Marib,,25 September 2022,2022-07-04T00:00:00Z,10,696.97 ,Grocery,n,??,Shibam/ Hadhramaut
+1276,,,,Adel,Hamad,,أربعون,N/A,adelhamad139h0tmail.c0m,+967715020641,Ta'izz,Yemen,03-04-2021,"Oct 24, 2020",10,1287.64💲,Groceries,y,🙂,Aden-Khor Maksar
+1641,,,,Osama,Kareem,,N/A,M,osamakareem7@0utl00k.c0m.com,+967769164276,Marib ,Republic of Yemen,2024-15-40,05-22-2020,2,-1212.07,Clothing,FALSE,—,Aden-Khor Maksar
+1886,,,,مها,Al-Balushi,مها Al-Balushi,52,أنثى,مهاalbalushi955@gmail.com,+967777252876,Hodeidah,اليمن,04/04/2023,07/11/2021,1,294.23 ,Sports,y,لا يوجد,Ibb City
+1649,Farah,,,,Al-Shami,Farah Al-Shami,42,F,farahalshami608@gmail.com,+967781697955,Sanaa,YE,2024-02-07,2021-02-28,100,free,Clothing,Yes,—,"Hadda, Sana'a"
+1352,Hassan,,,,Al-Yemeni,Hassan Al-Yemeni,42,Female,hassanalyemeni187hotmail.com,+967706996855,Hodeidah,اليمن,2024-15-40,07-25-2020,4,free,Groceries,Yes,لا يوجد,Aden-Khor Maksar
+1079,,,,منى,Qasem,منى Qasem,35,أنثى,منىqasem837gmail.com,+967729246218,Marib,Yemen,2024-15-40,2025-03-29T00:00:00Z,15,$614.78,Sport,1,غير متاح,Shibam/ Hadhramaut
+1456,,,Karim,,Fahd,Karim Fahd,N/A,Female,karimfahd746@gmail.com,+967761826611,Hodeida,,03-07-2022,2023-02-16,5,1234.39 USD,Sports,FALSE,لا يوجد,Aden-Khor Maksar
+1907,,,,دينا,Al-Masri,,45,F,ديناalmasri266example.com,+967759749709,Ibb,,2022-12-10,2024-08-03T00:00:00Z,20,514510 YER,sports ,FALSE,🙂,Marib ١٦ يوليو
+1071,,Yahya,,,Kareem,,-5,N/A,yahyakareem532@@gmail.com,+96774362740,Amran,Republic of Yemen,2025-05-13,02-11-2025,20,1158.55 USD,Sport,y,🙂,Taiz - Hawban
+1080,Adel,,,,Kareem,Adel Kareem,57,N/A,adelkareem551@h0tmail.c0m,+967717092236,Sanaa,Yemen,26/06/2025,11 October 2023,10,617740 YER,Home,TRUE,,Taiz - Hawban
+1172,,عادل,,,Al-Shami,,16,Female,عادلalshami915@outlook.com,+967769391501,Dhamar,Republic of Yemen,"May 28, 2021",2023-03-08,1,-92.4,Boks,No,🙂,
+1178,,Hussain,,,Qasem,Hussain Qasem,خمسة وعشرون,أنثى,hussainqasem329example.com,+967706661503,Aden,Republic of Yemen,2021-07-05,16 June 2022,3,$24.55,Toys,y,🙂,
+1250,,,عمر,,Qasem,عمر Qasem,42,Male,عمرqasem113@h0tmail.c0m,+967766547299,Shbam,Yemen,17/06/2020,24/08/2020,15,469.73 ,Boks,FALSE,لا يوجد,Shibam/ Hadhramaut
+1582,,,,Salem,Nasser,,63,Female,salemnasser469@outlook.com,+967786238565,San3a,اليمن,2021-01-20,2021-12-28,100,free,Electronics,n,🙂,"Hadda, Sana'a"
+1236,,,,Omar,Al-Masri,,999,أنثى,omaralmasri780@@yahoo.com,+96774734015,Amran,Republic of Yemen,2020-04-21,12-08-2021,20,93130 YER,Sport,✔️,,Ibb City
+1512,,,,سامي,AbuBakr,سامي AbuBakr,-5,F,ساميabubakr682@hotmail.com,+967797080717,Ibb,,2024-15-40,"Feb 02, 2024",50,696.41 USD,Beuaty,n,,Taiz - Hawban
+1592,,,Ammar,,Al-Mutairi,Ammar Al-Mutairi,خمسة وعشرون,ذكر,ammaralmutairi686@yahoo.com,+967780741671,Amran,اليمن,2023-07-03,16/05/2021,5,1138.99 USD,Sports,FALSE,??,Marib ١٦ يوليو
+1092,,,كريم,,Nasser,كريم Nasser,65,Male,كريمnasser249@example.com,+967722761034,Hodeidah,Republic of Yemen,07-03-2021,2020-05-09,4,363820 YER,Books,FALSE,🙂,Taiz - Hawban
+1780,,,,Huda,Hamad,,49,Female,hudahamad863@example.com,+9677-24045121,Shibam,اليمن,02-06-2024,2023-09-14T00:00:00Z,100,1230.45💲,Beauty,❌,🙂,"Hadda, Sana'a"
+1046,,,Laila,,AbuBakr,Laila AbuBakr,58,F,lailaabubakr649@@gmail.c0m,+96771231550,Amran,اليمن,2021-11-29,30 September 2021,50,1325.3 ,Electronics,No,,Ibb City
+1050,,,,مها,Qasem,مها Qasem,33,ذكر,مهاqasem76@@gmail.com,96776065485,Hodeidah,Yemen,2023-08-13T00:00:00Z,2024-10-17,50,347705 YER,Electronics,0,N/A,
+1703,,Adel,,,Al-Yemeni,,60,ذكر,adelalyemeni357@gmail.c0m.com,+967704218828,Mukalla,,2024-15-40,2021-08-05,20,921.11 USD,Beauty,n, ,Marib ١٦ يوليو
+1922,,,,Hussain,Al-Hasani,,21,Male,hussainalhasani603@hotmail.com,+967769398433,Ta'izz,Yemen,2020-10-01T00:00:00Z,17/01/2020,50,367.68 USD,Toys,1,—,Marib ١٦ يوليو
+1728,,سالم,,,Al-Balushi,سالم Al-Balushi,N/A,Male,سالمalbalushi300@gmail.com,+967720665324,Shibm,YE,09 January 2024,"Jul 22, 2025",2,$1437.64,Toys,TRUE,غير متاح,Taiz - Hawban
+1849,,Ammar,,,AL-Hakim,Ammar AL-Hakim,65,M,ammaralhakim173@gmail.com,+967746352153,Ibb,,14/08/2024,06-07-2021,0,$1311.53,Beauti,FALSE,??,Aden-Khor Maksar
+1373,,,,Ali,Fahd,Ali Fahd,20,M,alifahd895@0utl00k.c0m,+967756334114,Ibb ,YE,2024-08-27,2024-15-40,5,free,Toys,0,🙂,Marib ١٦ يوليو
+1552,,Nadia,,,Al-Balushi,Nadia Al-Balushi,37,ذكر,nadiaalbalushi65@example.com,+967735998754,Mukala,YE,2024-15-40,2024-15-40,50,$1458.58,Home,✔️,??,
+1817,,,يحيى,,Fahd,يحيى Fahd,N/A,Male,يحيىfahd596@example.com,+967785380264,Marib,Yemen,2023-07-11,2024-15-40,5,796.34 USD,Electrnics,0, ,Marib ١٦ يوليو
+1853,,,حسين,,Saeed,,19,Female,حسينsaeed713@outlookcom,967714763486,Marib,Yemen,11-29-2023,2024-09-18T00:00:00Z,10,$1464.5,Toys,Yes,غير متاح,"Street 60, Sanaa"
+1253,رامي,,,,Al-Masri,رامي Al-Masri,ثلاثون,M,راميalmasri779example.com,+967769786361,Ta'izz,Republic of Yemen,09-17-2023,30/10/2022,5,811.94💲,Electronics,1,—,Shibam/ Hadhramaut
+1837,,,نور,,Fahd,,65,M,نورfahd930@example.com,+967780684112,Aadin,YE,2024-15-40,2022-04-02,15,441515 YER,Groceries,Yes,??,Aden-Khor Maksar
+1784,Dina,,,,Fahd,,36,Male,dinafahd732@yahoo.com,967753748955,Mukalla,اليمن,25/02/2021,2022-04-03,15,$1036.09,Toys,❌,N/A,Taiz - Hawban
+1230,Osama,,,,Al-Shami,,ثلاثين,ذكر,osamaalshami642@yahoo.com,967737101348,Taiz,اليمن,2022-10-15,2024-15-40,0,429.38 ,Home,❌,🙂,"Street 60, Sanaa"
+1672,,,يحيى,,Al-Mutairi,يحيى Al-Mutairi,22,N/A,يحيىalmutairi638@yahoocom,+967752951530,Shbam,اليمن,"Jun 16, 2023",18 June 2023,3,-873.7,Home&Kitchen,0,,Marib ١٦ يوليو
+1204,,,Laila,,Al-Hasani,,N/A,N/A,lailaalhasani483@example.c0m.com,+967793230242,Amran,,"Mar 05, 2021",2023-06-07,50,-944.4,Boks,❌,,Shibam/ Hadhramaut
+1278,,,,Nadia,Al-Balushi,Nadia Al-Balushi,52,M,nadiaalbalushi915@@example.c0m,+9677-6353034,Marib ,اليمن,11-29-2023,26/11/2020,3,329285 YER,Home,❌,🙂,Aden-Khor Maksar
+1375,نادية,,,,Al-Mutairi,,50,N/A,ناديةalmutairi222@yahoo.com,+967725656926,Sanaa,Republic of Yemen,24/07/2024,2021-09-10T00:00:00Z,20,189.31💲,Sports,1,??,
+1634,دينا,,,,Al-Hasani,,N/A,M,ديناalhasani199@hotmail.com,+9677-83641843,Mukala,,2024-15-40,2024-15-40,50,36360 YER,Home,❌,N/A,
+1891,,,,Mona,Al-Hasani,Mona Al-Hasani,51,Female,monaalhasani734@gmail.c0m,+967738164274,Taiz,YE,03 May 2024,"Jul 26, 2025",2,free,Beauty,FALSE,—,Shibam/ Hadhramaut
+1014,,,,Maha,Fahd,,999,M,mahafahd111@yahoo.com,+967705197528,Dhamar,Republic of Yemen,2021-09-17T00:00:00Z,19/11/2024,0,-599.2,Groceries,y,غير متاح,Marib ١٦ يوليو
+1075,,,,دينا,Saeed,دينا Saeed,33,Female,ديناsaeed749@gmail.com,+967734529507,Marib,Republic of Yemen,"Mar 08, 2023",2021-01-30,100,1240.92 usd,Groceries,1,—,Aden-Khor Maksar
+1196,,,,نور,AbuBakr,,51,M,نورabubakr919@yahoo.com,967718422816,Shibam,YE,04/05/2022,11-08-2020,4,free,Beauty,TRUE,لا يوجد,Taiz - Hawban
+1377,كريم,,,,AbuBakr,كريم AbuBakr,999,أنثى,كريمabubakr217@hotmail.com,+967761019389,Dhamar,Yemen,2024-15-40,02-14-2025,100,-1112.38,Home,FALSE,لا يوجد,
+1454,,Mona,,,Al-Balushi,,-5,N/A,monaalbalushi42example.com,967750035742,Aadin,اليمن,2024-15-40,10/06/2020,100,-635.24,Books,No,??,"Hadda, Sana'a"
+1060,,,,سامي,AbuBakr,,27,F,ساميabubakr817@outlook.com,+967711087928,Shibam,YE,22/01/2023,2020-07-29,100,670.26 USD,Grocery,0,غير متاح,Ibb City
+1684,,Karim,,,Al-Mutairi,,32,N/A,karimalmutairi824@example.com,+967777749608,Mukalla,YE,2024-12-17T00:00:00Z,"Nov 15, 2023",4,free,Clothing,0,—,
+1449,,,,هدى,AL-Hakim,هدى AL-Hakim,41,أنثى,هدىalhakim685@yahoo.com,+967762207767,Aadin,اليمن,20/09/2020,2025-03-30,5,1230.14 usd,Beuaty,❌,??,Marib ١٦ يوليو
+1354,,,Sami,,Saeed,,999,ذكر,samisaeed460@hotmail.com,+967715761044,Amran,,2024-15-40,2024-06-07,50,1451.31 USD,Electronics,FALSE,??,Ibb City
+1152,,,Laila,,AL-Hakim,Laila AL-Hakim,34,أنثى,lailaalhakim85@yahoo.com,+967722467350,Shbam,Yemen,2023-07-07,"Oct 04, 2023",3,637.75 usd,Toys,No, ,"Street 60, Sanaa"
+1561,عمّار,,,,Saeed,عمّار Saeed,27,Female,عمارsaeed252@example.com,+967743684898,Mukala,Yemen,10-22-2022,26/04/2020,2,$235.97,Home,❌,,Ibb City
+1012,,,دينا,,Qasem,دينا Qasem,59,أنثى,ديناqasem258@hotmail.com,967706818112,Hodeidah,Yemen,08/01/2020,"Sep 24, 2020",4,$664.15,Home&Kitchen,Yes,—,"Hadda, Sana'a"
+1330,,,Maha,,AL-Hakim,,N/A,أنثى,mahaalhakim497@outlook.com,+967782220752,Dhamar,Yemen,12/02/2024,2023-05-28,2,1314.66 usd,sports ,✔️,,Aden-Khor Maksar
+1888,,,,رامي,Hamad,رامي Hamad,16,N/A,راميhamad168gmail.com,+967748302370,Ibb,YE,14 November 2023,12-01-2023,100,$849.37,Clothng,y,,Aden-Khor Maksar
+1850,,,Nadia,,AL-Hakim,Nadia AL-Hakim,62,أنثى,nadiaalhakim13@h0tmail.c0m,+967700431228,Marib,Republic of Yemen,13 September 2022,2021-07-02,10,-353.6,Toyz,Yes,,Taiz - Hawban
+1262,Noor,,,,Hamad,Noor Hamad,-5,M,noorhamad700@example.com,+967737276794,Marib ,اليمن,05/01/2024,2021-09-23,50,$1109.83,Electrnics,FALSE,,Marib ١٦ يوليو
+1569,,,مها,,Nasser,,51,ذكر,مهاnasser335@hotmail.com,+967789624137,Mukala,Republic of Yemen,"Jul 09, 2024",10/01/2025,0,205050 YER,Clothng,0,??,"Street 60, Sanaa"
+1336,,,,يحيى,Kareem,يحيى Kareem,38,F,يحيىkareem121@yahoo.com,+967787254650,Taiz,اليمن,2021-05-16,08/05/2021,4,-1431.95,Beuaty,No,🙂,Shibam/ Hadhramaut
+1096,,,,نادية,Al-Shami,نادية Al-Shami,ثلاثين,Female,ناديةalshami495@hotmail.com.com,+967755831276,Taiz,Republic of Yemen,30/09/2021,25/05/2024,15,148.69 USD,Boks,n,—,
+1427,,كريم,,,Kareem,كريم Kareem,ثلاثون,M,كريمkareem685@yahoo.com,+967784560859,Dhamar,Republic of Yemen,16/07/2020,2025-05-26T00:00:00Z,4,336070 YER,Toys,No, ,Ibb City
+1542,,,,هدى,Saeed,,38,أنثى,هدىsaeed109@outlook.com,+967786423099,Ta'izz,Yemen,03 January 2025,30 October 2022,15,$110.63,Clothes,1,,Taiz - Hawban
+1890,,,,علي,Al-Mutairi,علي Al-Mutairi,N/A,ذكر,عليalmutairi218@hotmail.com,+967766389996,Mukala,YE,"Dec 26, 2024","Jun 25, 2024",5,1293.37💲,Books,n, ,Shibam/ Hadhramaut
+1267,,سالم,,,Kareem,سالم Kareem,32,Female,سالمkareem255@example.com,+967791840773,Dhamar,YE,19/11/2024,20/11/2023,3,-1063.41,Clothng,No,—,Marib ١٦ يوليو
+1397,,فرح,,,Al-Yemeni,فرح Al-Yemeni,N/A,Male,فرحalyemeni290@0utl00k.c0m,967716567268,Amran,Republic of Yemen,2023-09-14T00:00:00Z,12/04/2020,5,1178.43 usd,Clothing,No,,Aden-Khor Maksar
+1752,,,Ammar,,AL-Hakim,Ammar AL-Hakim,38,Male,ammaralhakim321@examplecom,+967791519176,Taiz,اليمن,"May 24, 2022",2021-03-04,50,-622.64,Sports,0,🙂,
+1787,,,سالم,,Al-Hasani,سالم Al-Hasani,-5,Male,سالمalhasani574@gmail.com,+967718168908,Hodeidah,YE,09-23-2022,2022-05-14,20,396.79 usd,Books,0,—,Marib ١٦ يوليو
+1268,,Maha,,,AbuBakr,Maha AbuBakr,ثلاثين,أنثى,mahaabubakr517@gmail.c0m,+967740601849,Adeen,,"Mar 25, 2020",2021-06-17,15,free,Home,✔️,??,Aden-Khor Maksar
+1416,Hassan,,,,Nasser,Hassan Nasser,20,F,hassannasser806@yahoo.com,+9677-66428236,Adeen,,2023-09-05,"Aug 22, 2020",2,-1291.2,Electronics,✔️,N/A,"Street 60, Sanaa"
+1275,,منى,,,Qasem,منى Qasem,61,M,منىqasem466@hotmail.com,+967760390985,Taiz,YE,2021-01-14,"Jul 04, 2025",100,$802.73,Groceries,Yes, ,Ibb City
+1382,Noor,,,,AbuBakr,Noor AbuBakr,48,N/A,noorabubakr374@yahoo.com.com,967729119581,Aden,YE,02/07/2021,2024-15-40,5,-978.76,Sports,1,لا يوجد,Shibam/ Hadhramaut
+1812,,,,سامي,Hamad,,N/A,M,ساميhamad83@outlook.com,967777602153,Sanaa,Yemen,2024-15-40,10 August 2020,4,363175 YER,Clothing,TRUE,N/A,
+1488,,عادل,,,Nasser,عادل Nasser,33,Female,عادلnasser758@0utl00k.c0m,+9677-90236903,Hodeidah,Republic of Yemen,"Jan 23, 2020",02/12/2022,1,898.67💲,Sports,y,—,Marib ١٦ يوليو
+1319,,,,كريم,Al-Hasani,,خمسة وعشرون,Female,كريمalhasani683@hotmail.com,967744977061,Dhamer,اليمن,"Nov 12, 2022",04-21-2021,999,free,Electro,y,N/A,Shibam/ Hadhramaut
+1349,,Laila,,,AL-Hakim,,-5,Female,lailaalhakim983@yahoo.com,+9677-35675021,Dhamar,YE,27 October 2021,2024-05-17T00:00:00Z,20,-1113.49,Grocery,No,—,"Street 60, Sanaa"
+1709,,كريم,,,Al-Balushi,,23,ذكر,كريمalbalushi741example.com,+967749129335,Aden,,13/06/2022,30/01/2022,20,$883.84,Sports,0, ,"Hadda, Sana'a"
+1544,Salem,,,,Qasem,Salem Qasem,38,أنثى,salemqasem612@0utl00k.c0m,+967752042563,Shibam,,02-26-2025,"Jun 13, 2023",100,24850 YER,Electronics,y,🙂,Shibam/ Hadhramaut
+1183,,,,دينا,Hamad,دينا Hamad,N/A,Female,ديناhamad420@example.com,967714826245,San3a,YE,2020-12-31T00:00:00Z,2021-02-17,3,$857.59,Sport,0,لا يوجد,
+1369,,,كريم,,Al-Masri,كريم Al-Masri,55,N/A,كريمalmasri730@0utl00k.c0m,+967752027391 ext 88,Adeen,,2024-15-40,18 July 2020,2,466.04💲,Electro,0,—,Ibb City
+1329,,Maha,,,Al-Hasani,Maha Al-Hasani,19,M,mahaalhasani4@hotmail.com,+967793725349,Adeen,Yemen,2023-05-17,22/12/2022,999,374.69💲,Sports,✔️,??,Taiz - Hawban
+1694,نور,,,,AL-Hakim,نور AL-Hakim,-5,N/A,نورalhakim706@example.com,+967760750160 ext 27,Snnaa,اليمن,2024-15-40,2024-15-40,5,$101.2,Home&Kitchen,Yes,—,"Hadda, Sana'a"
+1927,,Ammar,,,Al-Hasani,,29,Female,ammaralhasani261@yahoo.com,+967755260181,Ibb,Republic of Yemen,01-15-2021,03 September 2021,4,643.72 ,Books,❌,لا يوجد,Shibam/ Hadhramaut
+1098,Hussain,,,,Nasser,Hussain Nasser,28,F,hussainnasser884@gmail.com,+967785779702,Amran,,21/08/2020,09-27-2024,2,1059.72💲,Groceries,TRUE,غير متاح,"Hadda, Sana'a"
+1761,,,Osama,,Kareem,Osama Kareem,-5,Female,osamakareem811@yahoocom,+967730280704,Mukalla,,2024-15-40,2021-12-16T00:00:00Z,15,-1093.16,Sports,n,,Shibam/ Hadhramaut
+1533,,,,Dina,AL-Hakim,Dina AL-Hakim,21,N/A,dinaalhakim119@yahoo.com,+967734997902 ext 17,Shbam,Yemen,"Apr 17, 2020",29/11/2023,0,$1138.4,Grocery,✔️,غير متاح,
+1044,,,,سامي,Al-Hasani,,36,أنثى,ساميalhasani157@hotmail.com,967763655158,Snnaa,اليمن,16 July 2020,02 February 2022,20,$1435.05,Groceries,1,غير متاح,Shibam/ Hadhramaut
+1624,,,,مها,Qasem,مها Qasem,23,Female,مهاqasem913@yahoo.com,+967739826179,Taiz,,2021-10-23,04/11/2024,20,$1226.65,Books,Yes,N/A,Ibb City
+1937,نادية,,,,Al-Masri,نادية Al-Masri,26,Male,ناديةalmasri851@yahoo.com,+967755967954,Mukalla,Yemen,2024-15-40,"Nov 29, 2024",0,218.71 USD,Clothes,y,لا يوجد,
+1828,,كريم,,,Fahd,كريم Fahd,N/A,M,كريمfahd440@example.com,+967701185755,Hodeida,اليمن,2022-07-11,08-28-2022,15,255075 YER,Toys,No,,Taiz - Hawban
+1227,,فرح,,,Mahdi,فرح Mahdi,63,Female,فرحmahdi483@outlook.com,967782996496,Adeen,Yemen,"Dec 18, 2020",26/01/2025,1,129055 YER,Groceries,No,🙂,Taiz - Hawban
+1157,,يحيى,,,AbuBakr,,20,Male,يحيىabubakr833@example.com,+967754376227,Sanaa,,06-17-2021,01-10-2023,2,336.9 USD,sports ,y, ,Ibb City
+1492,,,,علي,Al-Balushi,علي Al-Balushi,999,M,عليalbalushi255@hotmail.com,+967706415488,Ibb ,YE,"Mar 04, 2021",11-03-2024,5,-1130.6,Grocery,0,—,
+1554,,,Rami,,Al-Balushi,Rami Al-Balushi,32,ذكر,ramialbalushi990@@gmail.com,+96777391147,Ibb,Republic of Yemen,03-15-2025,2024-15-40,50,767.9💲,Books,Yes,??,Ibb City
+1368,,,Adel,,Al-Balushi,,42,أنثى,adelalbalushi827@example.c0m,+967703178988,Shibam,Yemen,2021-08-17,10-29-2023,100,$1078.4,Sport,TRUE, ,Marib ١٦ يوليو
+1347,Huda,,,,Al-Mutairi,,16,Male,hudaalmutairi87@outlook.com,+967720630696,Sanaaa,YE,"Apr 24, 2024",04-08-2021,5,643.94 USD,Books,No,🙂,Ibb City
+1598,,,,علي,Al-Shami,,21,N/A,عليalshami712@example.c0m.com,+967707219866 ext 99,Aden,,08/09/2022,"Aug 23, 2023",999,81.62💲,Beauty,TRUE,N/A,"Street 60, Sanaa"
+1819,,,,دينا,Al-Shami,دينا Al-Shami,42,ذكر,ديناalshami8@gmailcom,+967738493103,Shbam,Republic of Yemen,25/05/2024,2024-15-40,0,$977.87,Clothng,FALSE, ,Taiz - Hawban
+1270,,,Hassan,,Mahdi,Hassan Mahdi,47,Male,hassanmahdi727@outlook.com,+967761439467,Adeen,Yemen,2021-12-16,13/11/2024,2,-1234.3,Beauty,❌,,Marib ١٦ يوليو
+1299,,,,كريم,Nasser,كريم Nasser,21,Male,كريمnasser912@gmail.com,+967708727939,Dhamar,Yemen,"Sep 09, 2021",2022-06-03,100,$80.67,Beuaty,No,??,Taiz - Hawban
+1103,,,,هدى,Mahdi,هدى Mahdi,N/A,أنثى,هدىmahdi470@gmail.com,+967793588542,Mukalla,اليمن,2024-15-40,16/08/2024,4,427.18 USD,Clothing,❌,🙂,
+1604,,,,Karim,Hamad,,55,N/A,karimhamad67example.com,+967706306434,Ibb ,,2020-09-11T00:00:00Z,02-17-2025,0,1100.59 USD,Sport,TRUE,لا يوجد,Ibb City
+1315,Hassan,,,,Mahdi,Hassan Mahdi,N/A,F,hassanmahdi877@hotmailcom,967705070029,Taiz,Republic of Yemen,04 October 2023,09-19-2022,1,182665 YER,Grocery,0,,Aden-Khor Maksar
+1337,Mona,,,,Al-Hasani,Mona Al-Hasani,58,ذكر,monaalhasani587@yah00.c0m,+96776435718,Shibm,YE,02-25-2022,13 August 2023,4,151.41 ,Clothing,1,,Shibam/ Hadhramaut
+1286,هدى,,,,Mahdi,هدى Mahdi,21,Male,هدىmahdi488@outlook.com,+967710478739,Shibam,,28 November 2022,20/11/2024,15,1494.78 ,Boks,1, ,Aden-Khor Maksar
+1108,Hassan,,,,AbuBakr,Hassan AbuBakr,61,ذكر,hassanabubakr412@outlook.com.com,+967772016510,Aden,Republic of Yemen,06-10-2020,2024-15-40,2,293810 YER,Sport,No,,Shibam/ Hadhramaut
+1673,Laila,,,,Al-Balushi,Laila Al-Balushi,-5,N/A,lailaalbalushi629@gmail.c0m.com,+967780410932,Dhamar,Republic of Yemen,"May 19, 2021",2022-02-20T00:00:00Z,0,107.9 USD,Electronics,FALSE,لا يوجد,Marib ١٦ يوليو
+1808,عادل,,,,Al-Mutairi,عادل Al-Mutairi,32,F,عادلalmutairi88@0utl00k.c0m.com,+967732521351,Sanaa,Yemen,2024-01-21T00:00:00Z,2025-02-01,2,1485.33 ,Electro,n,—,Aden-Khor Maksar
+1938,,Noor,,,AbuBakr,Noor AbuBakr,43,Male,noorabubakr688@outlook.com.com,967779413716,Ma'rib,Yemen,12/06/2020,2022-09-11,999,1186.6 usd,Clothing,No,,"Street 60, Sanaa"
+1798,,,,Mona,Fahd,Mona Fahd,59,Female,monafahd362@outlook.com,+967730151918,Aden,اليمن,19 May 2023,"Jan 14, 2024",100,$1422.16,Beauti,❌,لا يوجد,
+1911,,,,Mona,AL-Hakim,,N/A,N/A,monaalhakim338@yah00.c0m,+967705732182,Dhamer,Yemen,2022-01-02,07-10-2020,50,1316.07 ,Books,y,,"Street 60, Sanaa"
+1535,,فرح,,,Kareem,,28,M,فرحkareem667@hotmail.com,+967703867816,Mukala,اليمن,2021-02-23,26/03/2020,1,-1311.67,Books,FALSE,,
+1601,مها,,,,Kareem,مها Kareem,34,M,مهاkareem833@yah00.c0m.com,+967789676711,Dhamar,,07 February 2025,2020-11-04,4,591495 YER,Sports,Yes,لا يوجد,Shibam/ Hadhramaut
+1678,,,Omar,,Al-Mutairi,,999,M,omaralmutairi655@example.com,967708048851,Shbam,Yemen,08-09-2020,2024-15-40,15,-1487.48,Groceries,TRUE,غير متاح,Ibb City
+1238,,,أسامة,,Hamad,أسامة Hamad,خمسة وعشرون,F,أسامةhamad543@example.com,+967759761289,Hodeidah,YE,04/06/2024,18/09/2022,4,73.36💲,Sports,TRUE, ,Marib ١٦ يوليو
+1913,,دينا,,,AL-Hakim,,999,أنثى,ديناalhakim525@hotmail.com,+967755299543,Hodeidah,Yemen,16 February 2025,19 April 2021,10,-642.34,Electronics,No,??,Taiz - Hawban
+1418,,,هدى,,Mahdi,هدى Mahdi,25,ذكر,هدىmahdi217@gmail.c0m,+967768557897,Shibm,Republic of Yemen,08/04/2025,"Aug 28, 2024",100,-573.18,Electro,No,N/A,Marib ١٦ يوليو
+1869,,ليلى,,,Al-Balushi,,N/A,ذكر,ليلىalbalushi122gmail.com,+967769335025,Taiz,,2022-08-20,"Apr 26, 2023",10,1249.65 ,Clothing,TRUE,,"Street 60, Sanaa"
+1843,,Ammar,,,Qasem,Ammar Qasem,27,M,ammarqasem905@outlook.com,+9677-60025138,Shibam,Republic of Yemen,2024-12-08,2020-01-27,2,370.41💲,Books,❌, ,"Street 60, Sanaa"
+1820,عمّار,,,,Qasem,عمّار Qasem,-5,ذكر,عمارqasem868@outlook.com,+967753473790,Dhamar,Republic of Yemen,05-15-2020,2023-11-14,50,1371.8💲,Clothing,No,غير متاح,"Street 60, Sanaa"
+1748,,,Dina,,Al-Yemeni,,31,F,dinaalyemeni463@yahoo.com,+967710242039,Aden,Yemen,2025-06-28,12-23-2022,20,$1046.09,Home&Kitchen,1,,"Hadda, Sana'a"
+1241,Noor,,,,Al-Shami,,عشرون,ذكر,nooralshami326@outlook.com,+967768659862,Marib ,اليمن,29 October 2020,25/05/2022,5,$519.02,Sports,✔️,—,Taiz - Hawban
+1528,,نادية,,,AbuBakr,نادية AbuBakr,999,Female,ناديةabubakr912outlook.com,+967768579952,Taiz,,2021-10-20,10-02-2022,999,675.6 USD,Clothng,TRUE,غير متاح,"Street 60, Sanaa"
+1224,,,,عمر,Qasem,عمر Qasem,-5,أنثى,عمرqasem75h0tmail.c0m@,+9677976494,Dhamar,YE,"Aug 30, 2023",2025-03-25,10,1050.83 USD,Toyz,Yes,لا يوجد,Ibb City
+1555,,,,رامي,Kareem,رامي Kareem,64,N/A,راميkareem72@gmail.c0m,+967773617175,Aden,اليمن,2021-02-23,"Sep 14, 2023",0,$1465.31,Clothng,1,N/A,Taiz - Hawban
+1179,Hassan,,,,Al-Hasani,,65,F,hassanalhasani186@gmailcom,+967733565097,Aadin,YE,27 February 2022,26/06/2022,0,$1103.65,Beauty,0,??,
+1191,Nadia,,,,Al-Mutairi,Nadia Al-Mutairi,36,M,nadiaalmutairi789@@example.com,+96774693814,Dhamer,,10-25-2020,07 March 2025,3,-236.1,Electro,No,,Taiz - Hawban
+ ,,,, ,,,,, ,,, ,,,,, ,,,
+1654,,Laila,,,AL-Hakim,Laila AL-Hakim,41,F,lailaalhakim656@example.com,+967756799483,Aden,Republic of Yemen,"Jun 25, 2022",2024-15-40,5,1265.65 USD,Clothng,0,—,Aden-Khor Maksar
+1203,Mona,,,,Al-Mutairi,Mona Al-Mutairi,ثلاثين,N/A,monaalmutairi152yah00.c0m,967746844649,Shibm,,03/09/2021,2020-06-28,10,free,Clothing,0,غير متاح,"Street 60, Sanaa"
+1539,,,Noor,,AL-Hakim,Noor AL-Hakim,عشرون,أنثى,nooralhakim856@gmail.com,+967775020246,Ibb,Yemen,09/08/2021,09/05/2023,15,280735 YER,sports ,✔️,لا يوجد,Aden-Khor Maksar
+1231,,Hassan,,,AbuBakr,Hassan AbuBakr,20,Female,hassanabubakr334@outlook.com,+967790845610,Aden,Republic of Yemen,2021-04-11,02-19-2024,3,332.94 USD,Sports,Yes,??,Aden-Khor Maksar
+1167,,,,هدى,Al-Masri,هدى Al-Masri,61,Male,هدىalmasri744@gmail.com,+967778239864,Ibb ,YE,2024-15-40,2024-15-40,50,$264.61,Groceries,✔️,,
+1587,,حسن,,,Kareem,حسن Kareem,999,M,حسنkareem998@h0tmail.c0m,+96777762236,Aden,اليمن,"Jun 06, 2021",2022-10-16,1,144385 YER,Clothing,❌, ,"Hadda, Sana'a"
+1643,,,Huda,,Saeed,Huda Saeed,999,Male,hudasaeed93@h0tmail.c0m,+967789896917,Mukalla,YE,2024-02-03,04-18-2020,2,-1440.62,Grocery,No,🙂,Taiz - Hawban
+1264,,عمر,,,Hamad,عمر Hamad,54,أنثى,عمرhamad465@example.com,+967706992585,Dhamar,YE,01-07-2020,10/07/2023,50,$238.84,Clothing,❌,??,
+1430,,,,هدى,Al-Hasani,,-5,Male,هدىalhasani540@gmail.com.com,+967753410254,Hodeidah,Republic of Yemen,19/02/2020,"Apr 30, 2024",0,187.66 USD,Sport,1, ,
+1233,,Farah,,,Mahdi,,62,F,farahmahdi445@yahoo.com,+967779426243,Sanaaa,اليمن,2025-06-30,07-23-2025,20,$797.85,Groceries,0,🙂,Taiz - Hawban
+1151,,,عادل,,Al-Mutairi,عادل Al-Mutairi,39,M,عادلalmutairi634@yahoo.com,+967775341065,Sanaaa,Yemen,01/10/2023,2024-15-40,50,free,Home,1,—,Shibam/ Hadhramaut
+1422,كريم,,,,Al-Mutairi,,-5,F,كريمalmutairi447@outlook.com,+967764036089,Shibm,,2020-06-20,"Jan 16, 2020",5,-681.66,Clothing,✔️,,"Hadda, Sana'a"
+1133,,Farah,,,Fahd,,999,ذكر,farahfahd698@outlook.com.com,+967703416548,Ibb ,اليمن,08/04/2022,"Mar 13, 2020",50,516.39💲,Sport,✔️,🙂,
+1010,فرح,,,,Qasem,فرح Qasem,54,Male,فرحqasem965@yahoo.com,+967733046464,Aden,اليمن,"Sep 08, 2023",06/12/2022,4,1075.0 USD,Toys,TRUE,,Ibb City
+1255,,ليلى,,,AbuBakr,ليلى AbuBakr,N/A,F,ليلىabubakr503@gmail.com,+967791989363,Mukalla,YE,2022-11-03,06-23-2021,10,530.76 ,Beauti,Yes,,"Street 60, Sanaa"
+1921,Dina,,,,Al-Hasani,,20,أنثى,dinaalhasani801@yahoo.com,+967738728311,Mukalla,اليمن,2022-09-12,2024-15-40,3,452.78 ,Clothes,No,,
+1344,,,,دينا,AbuBakr,دينا AbuBakr,-5,أنثى,ديناabubakr140@example.com,+967769123671,Shbam,Yemen,2022-04-10,2024-15-40,999,$638.91,Home,FALSE,لا يوجد,"Street 60, Sanaa"
+1083,,,,دينا,Kareem,دينا Kareem,29,M,ديناkareem868@gmail.com,+967771891784,Hodeidah,اليمن,"Oct 11, 2023",2020-03-21T00:00:00Z,3,882.41💲,Clothes,0,N/A,
+1065,,,نور,,Al-Shami,نور Al-Shami,48,أنثى,نورalshami595@yahoocom,+967788413629,Hodeida,,2020-03-25T00:00:00Z,2020-02-28,100,398.82💲,Toys,❌,,Ibb City
+1579,,,Nadia,,Al-Shami,,-5,F,nadiaalshami182@example.com,967726878050,Marib,YE,04-22-2025,2020-07-22,999,-255.61,Books,1, ,Shibam/ Hadhramaut
+1633,,,Maha,,Qasem,,37,F,mahaqasem176@yahoo.com,+967779070916 ext 98,Mukalla,,"May 19, 2024",28/07/2020,20,$1066.65,Electronics,0,لا يوجد,
+1885,,حسين,,,Mahdi,حسين Mahdi,47,N/A,حسينmahdi56@gmail.com,+967759060861,Taiz,Republic of Yemen,2021-09-10,"May 17, 2021",4,199930 YER,Clothng,n,N/A,"Hadda, Sana'a"
+1547,,Ali,,,Kareem,Ali Kareem,37,N/A,alikareem235@example.com,+967794057102,Taiz,YE,27 September 2020,"Apr 22, 2025",0,275800 YER,Electrnics,✔️,غير متاح,Marib ١٦ يوليو
+1120,يحيى,,,,Fahd,,-5,M,يحيىfahd345@outlook.com,+967718314232,Amrn,اليمن,22/08/2023,2024-15-40,999,921.53 usd,Clothing,1,,
+1370,Laila,,,,Qasem,Laila Qasem,27,أنثى,lailaqasem485@outlook.com,+967759330327,Aden,,2022-09-26,25/10/2024,10,1375.92 usd,Home,✔️,غير متاح,
+1723,,منى,,,Mahdi,منى Mahdi,28,Female,منىmahdi286@0utl00k.c0m,+967786665124,Marib ,YE,07-24-2024,2023-01-04,5,779.92 USD,Electrnics,Yes, ,Ibb City
+,,,, ,, ,,, ,,,,,, ,,,,,
+1469,,,,Farah,Mahdi,Farah Mahdi,35,Male,farahmahdi704@outlook.com,+9677-24515629,Ibb,YE,09-21-2021,17 October 2021,15,$451.84,Toyz,TRUE,غير متاح,Aden-Khor Maksar
+1111,,,,Hassan,Saeed,Hassan Saeed,-5,M,hassansaeed586@hotmail.com,+967767382794,Ibb,,2025-07-02,2022-04-01,15,1160.86 usd,Groceries,✔️,🙂,"Street 60, Sanaa"
+1445,,,,نور,Al-Balushi,نور Al-Balushi,38,N/A,نورalbalushi647@example.com,967722880719,Ma'rib,YE,"Jan 06, 2023",28 July 2025,5,1023.82 ,Home,✔️,لا يوجد,
+1529,Osama,,,,Al-Masri,,25,N/A,osamaalmasri497@hotmail.com,+967781170992,Ibb,,2023-05-24,2024-02-11,3,378715 YER,Toys,1,,
+1889,,يحيى,,,Al-Hasani,,-5,F,يحيىalhasani608@outlook.com,+9677-34666735,Ibb,,25 March 2025,03 April 2021,5,-72.48,Clothing,Yes,—,
+, ,,,,,,,,,,,, ,, ,, , ,,
+1122,Osama,,,,Al-Balushi,,N/A,Male,osamaalbalushi430@outlook.com,+967755568711,Mukalla,اليمن,2020-07-26T00:00:00Z,2024-06-03T00:00:00Z,100,340.31💲,Electronics,y,,
+1747,,,رامي,,Al-Hasani,رامي Al-Hasani,999,N/A,راميalhasani52@yahoo.com,+967785875021,Dhamar,YE,"Jun 03, 2024",2023-07-12,20,98.47 usd,Electronics,❌,غير متاح,Shibam/ Hadhramaut
+1765,,,,منى,Al-Yemeni,منى Al-Yemeni,ثلاثين,M,منىalyemeni977@outlook.com,+967781639621,Aadin,اليمن,04/08/2022,09-14-2024,100,599.51 USD,Groceries,1,,Marib ١٦ يوليو
+1381,,Huda,,,AbuBakr,Huda AbuBakr,20,F,hudaabubakr430@@gmail.com,+96774208865,Taiz,YE,2021-09-03,"Dec 31, 2020",100,49.6 ,Beauti,0,لا يوجد,"Street 60, Sanaa"
+1400,,,Karim,,Saeed,,58,Male,karimsaeed896@outlook.com,967707294228,Aden,Republic of Yemen,2023-05-02,"Aug 18, 2021",999,93.64 USD,Sport,✔️,,Taiz - Hawban
+1733,,,علي,,Mahdi,,46,أنثى,عليmahdi243@example.com,+967727917940,Hodaydah,YE,"Aug 24, 2020",14 July 2023,5,48.74 USD,Home,TRUE,N/A,"Hadda, Sana'a"
+1595,,,,علي,AbuBakr,علي AbuBakr,37,Male,عليabubakr235@gmail.com,967737268231,Marib ,اليمن,"Feb 13, 2023",25 February 2020,100,1001.78 ,Clothing,FALSE,,Aden-Khor Maksar
+1041,,منى,,,Al-Mutairi,منى Al-Mutairi,37,Female,منىalmutairi211yahoo.com,+967774384510 ext 37,Ib,Republic of Yemen,2024-05-04,"Jan 18, 2025",4,219.17 usd,Books,TRUE,—,"Street 60, Sanaa"
+1218,دينا,,,,Fahd,دينا Fahd,62,M,ديناfahd818@outlook.com,967722482565,Hodaydah,,2021-06-17,"Aug 27, 2022",50,$1485.57,Toyz,Yes,,Ibb City
+1308,,,,Huda,Fahd,Huda Fahd,30,M,hudafahd85@gmail.com,+967767345747,Ibb ,YE,2020-07-20,2022-01-07,3,1013.47 USD,Books,FALSE, ,Marib ١٦ يوليو
+1749,,,,Hassan,Hamad,Hassan Hamad,ثلاثون,ذكر,hassanhamad602@yahoo.com,+96778284596,Shibam,Republic of Yemen,2024-02-14T00:00:00Z,2024-04-14,1,$215.3,Toys,y,N/A,Taiz - Hawban
+1860,Salem,,,,Mahdi,Salem Mahdi,25,F,salemmahdi901h0tmail.c0m,+967704172537,Mukalla,Yemen,2022-07-19,11-03-2020,50,free,Clothng,y,لا يوجد,
+1158,,,حسين,,Kareem,حسين Kareem,999,N/A,حسينkareem776@example.com,+9677-59890694,Shibam,YE,16 February 2024,07/04/2025,3,349.55💲,Beauty,Yes,N/A,Marib ١٦ يوليو
+1251,Sami,,,,Al-Shami,,-5,M,samialshami691@yah00.c0m,+967714115931,Aden,Yemen,20/10/2020,"Nov 24, 2023",1,-1338.91,Home,FALSE,غير متاح,Taiz - Hawban
+1125,,,,Noor,Mahdi,,25,N/A,noormahdi353@gmail.c0m,+967755564347,Mukalla,Yemen,17/09/2024,12-06-2022,20,-1404.7,Beauty,0,,"Hadda, Sana'a"
+1919,,,,دينا,Al-Shami,دينا Al-Shami,46,N/A,ديناalshami336@outlook.com.com,+96774085978,Hodeidah,Republic of Yemen,"Feb 25, 2020",08/03/2021,5,$457.81,Home,1,,Aden-Khor Maksar
+1328,Hussain,,,,Kareem,Hussain Kareem,46,F,hussainkareem273@gmail.c0m,+967700969945,San3a,Yemen,03-08-2021,15/01/2020,20,free,Boks,n,??,
+1170,,,رامي,,Al-Hasani,,999,N/A,راميalhasani783@hotmail.com,+967737616749,Adeen,Yemen,12 December 2022,2024-15-40,0,296045 YER,Grocery,0,—,Marib ١٦ يوليو
+1339,,,,Dina,Qasem,Dina Qasem,18,ذكر,dinaqasem456@hotmail.com.com,+967765826121,Marib,,01-07-2023,2023-11-09,0,284.14 USD,Beauty,TRUE,لا يوجد,Taiz - Hawban
+1371,,,,Sami,Saeed,,ثلاثين,أنثى,samisaeed251@gmail.com,967775269356,Hodaydah,اليمن,"Nov 20, 2020",2024-10-14,10,1004.55 usd,Sports,✔️,🙂,"Hadda, Sana'a"
+1477,,,Ammar,,Kareem,,N/A,Male,ammarkareem968@yahoo.com,967750346941,Ta'izz,اليمن,04-10-2020,2022-03-28,10,189.16 ,Home&Kitchen,❌,لا يوجد,"Hadda, Sana'a"
+1035,,,أسامة,,Al-Masri,,22,N/A,أسامةalmasri711@gmail.com,967703885234,Hodaydah,Republic of Yemen,02-06-2022,05-15-2021,50,-272.14,Toys,❌,N/A,Ibb City
+1390,,,,منى,Hamad,منى Hamad,53,N/A,منىhamad321@example.com,+967741852500,Mukala,Yemen,2025-02-15,20/02/2025,15,771.41 usd,Clothes,No,,Shibam/ Hadhramaut
+1858,Karim,,,,Al-Balushi,Karim Al-Balushi,42,F,karimalbalushi614@gmailcom,+967782802973,Ibb,Yemen,23/01/2022,05-28-2023,4,1368.91 USD,Clothng,FALSE,,Aden-Khor Maksar
+1722,,,Dina,,Al-Yemeni,Dina Al-Yemeni,-5,M,dinaalyemeni928@yahoo.com,+96776182802,Mokalla,Yemen,08-18-2020,2024-15-40,100,free,Beuaty,n, ,Taiz - Hawban
+1164,,Ali,,,Kareem,Ali Kareem,25,F,alikareem876@example.com,+967775788756,Amran,YE,"Apr 26, 2022",02-15-2023,5,726.93 ,Toyz,n,??,Aden-Khor Maksar
+1160,,,,هدى,Mahdi,هدى Mahdi,999,F,هدىmahdi527@yahoo.com,+9677-28389345,Shibam,Yemen,15/09/2023,19/07/2024,1,359760 YER,Clothing,1,,Taiz - Hawban
+1288,Nadia,,,,Kareem,Nadia Kareem,27,N/A,nadiakareem561@0utl00k.c0m,+967705997180,Shibam,اليمن,17/01/2025,02-11-2022,999,201.38💲,Sports,0,🙂,Aden-Khor Maksar
+1054,,,Osama,,Mahdi,,31,M,osamamahdi199@@outlook.com,+96777656039,Hodeidah,اليمن,10-26-2022,2025-06-01,3,209.75💲,Sports,n,لا يوجد,"Hadda, Sana'a"
+1883,,,Dina,,Nasser,,21,Male,dinanasser575@example.c0m.com,+967773554537,Marib,,08/03/2021,2024-09-14T00:00:00Z,5,610.7 USD,Toyz,n, ,"Hadda, Sana'a"
+1537,,,,علي,Al-Yemeni,علي Al-Yemeni,19,M,عليalyemeni995@yahoo.com,967750039183,Sanaa,Republic of Yemen,2024-04-26,02/09/2020,4,699270 YER,Clothes,No,,Ibb City
+1022,حسن,,,,Fahd,حسن Fahd,25,Female,حسنfahd118@yahoo.com,+967729254705,Marib,YE,"May 25, 2023",11 March 2024,2,free,Books,❌,??,Shibam/ Hadhramaut
+1699,,دينا,,,Al-Yemeni,دينا Al-Yemeni,-5,N/A,ديناalyemeni142@hotmail.com,+967744405710,Dhamar,Republic of Yemen,2023-12-14,01-07-2022,5,547.92 USD,Beauty,❌, ,"Street 60, Sanaa"
+1725,عمّار,,,,AbuBakr,عمّار AbuBakr,N/A,N/A,عمارabubakr353@outlook.com.com,+967750134200,Ibb,YE,2020-10-30,"Aug 03, 2023",15,924.88 USD,Toyz,❌, ,"Street 60, Sanaa"
+1284,,,حسين,,AL-Hakim,,999,ذكر,حسينalhakim96@example.com,+967741909809,Taiz ,Yemen,2020-02-27T00:00:00Z,"Jan 10, 2023",3,457.65💲,Groceries,Yes,غير متاح,
+1486,Osama,,,,Fahd,,65,Female,osamafahd538example.com,+967771559021,Mukalla,YE,2022-02-05,2023-10-25,100,341.32 usd,sports ,TRUE,لا يوجد,Shibam/ Hadhramaut
+1685,,,,يحيى,Al-Yemeni,,999,ذكر,يحيىalyemeni391@example.com,+96772349206,Shbam,YE,04-28-2023,03/12/2022,50,228.54💲,Sports,Yes,??,Aden-Khor Maksar
+1458,,,,Dina,Qasem,,29,Female,dinaqasem183@gmail.com,+967798577647,Marib,YE,2024-15-40,25/07/2021,5,997.19 ,Sport,n,لا يوجد,Marib ١٦ يوليو
+1161,,Nadia,,,Nasser,Nadia Nasser,999,Female,nadianasser945@gmailcom,+967754419425,Sanaa,Republic of Yemen,2025-04-23,"Jul 08, 2022",15,257.92 usd,Toyz,TRUE, ,Marib ١٦ يوليو
+1385,,عادل,,,Al-Yemeni,عادل Al-Yemeni,54,N/A,عادلalyemeni662@gmail.com,+967758412302,Ibb,Yemen,07-01-2024,2024-15-40,10,$680.55,Toyz,1,N/A,"Street 60, Sanaa"
+1121,,,,Ali,Al-Balushi,,27,ذكر,alialbalushi991@hotmail.com,+967785851936,Adeen,Republic of Yemen,2024-03-06,2024-15-40,2,1444.71 ,Sport,n,🙂,"Street 60, Sanaa"
+1353,,,Huda,,Al-Balushi,Huda Al-Balushi,21,Male,hudaalbalushi617@yahoo.com.com,+967778726945,Ta'izz,YE,12-14-2023,2020-07-21,20,453.96 ,Beauty,✔️, ,"Street 60, Sanaa"
+1061,,,,Huda,Nasser,,-5,Male,hudanasser821@@outlook.com,+96772147305,Shibam,اليمن,2020-03-12,28 April 2021,5,1424.33 USD,Clothing,0,غير متاح,
+1882,,,,Salem,Fahd,Salem Fahd,خمسة وعشرون,Female,salemfahd845@gmailcom,967752670144,Shbam,اليمن,2020-03-29,06-03-2025,15,free,Books,❌, ,"Street 60, Sanaa"
+1715,,Adel,,,AbuBakr,Adel AbuBakr,39,Male,adelabubakr798@hotmail.com,+967734190049,Amran,اليمن,2025-06-29,"Sep 19, 2021",3,-852.41,Books,❌,??,Aden-Khor Maksar
+1081,,,,عمر,AL-Hakim,,999,Female,عمرalhakim609yah00.c0m,+967780233330,Ib,Yemen,04-03-2022,10/01/2023,0,$1490.24,Home,❌,غير متاح,Taiz - Hawban
+1736,,,Hassan,,Al-Balushi,,38,Male,hassanalbalushi474@yahoo.com,+967727698521,Aden,Republic of Yemen,11/06/2023,"Dec 10, 2022",20,1145.77💲,Beauti,y,??,Shibam/ Hadhramaut
+1524,,,حسين,,Al-Hasani,حسين Al-Hasani,-5,ذكر,حسينalhasani327@hotmail.com,+967799615410,Hodeidah,اليمن,10-03-2021,2024-03-05,50,$1037.07,Sports,n,??,Ibb City
+1398,سالم,,,,Kareem,سالم Kareem,-5,Female,سالمkareem991@outlook.com,+967735065845,Taiz,,"Jun 11, 2022",22 October 2021,2,-301.26,Beauty,y,,"Hadda, Sana'a"
+1197,,ليلى,,,Al-Balushi,,N/A,أنثى,ليلىalbalushi326example.com@,+96777153288,Marib,YE,2024-01-29,2021-10-14T00:00:00Z,10,free,Sport,y, ,Taiz - Hawban
+1054,,,Osama,,Mahdi,,31,M,osamamahdi199@@outlook.com,+96777656039,Hodeidah,اليمن,10-26-2022,2025-06-01,3,209.75💲,Sports,n,لا يوجد,"Hadda, Sana'a"
+1023,,سالم,,,Al-Mutairi,,999,ذكر,سالمalmutairi580@gmail.com,+967746600900,Snnaa,,19/08/2023,10-05-2024,15,$1441.28,Boks,TRUE,??,Aden-Khor Maksar
+1182,,,,دينا,Al-Yemeni,دينا Al-Yemeni,62,F,ديناalyemeni614@hotmail.com,+9677-74426456,Dhamar,Republic of Yemen,05/08/2024,01-21-2022,100,550575 YER,Toyz,n,N/A,
+1389,,,,Yahya,Fahd,Yahya Fahd,31,ذكر,yahyafahd288@outlook.com,+967798094983,Hodeidah,Yemen,"Dec 23, 2021",22/11/2024,100,-310.82,Sports,Yes,N/A,"Street 60, Sanaa"
+1176,,يحيى,,,Al-Balushi,يحيى Al-Balushi,N/A,ذكر,يحيىalbalushi655@outlook.com,+967746596140,Aden,اليمن,22/09/2021,2021-06-16,0,$1223.53,Beauti,y,🙂,Marib ١٦ يوليو
+1341,Omar,,,,Saeed,Omar Saeed,21,M,omarsaeed150@@hotmail.com,+9677303017,Ibb,اليمن,2025-05-03,2025-03-10,20,-461.56,Boks,No,لا يوجد,
+1123,,,Omar,,Al-Mutairi,Omar Al-Mutairi,N/A,ذكر,omaralmutairi629@gmail.com,967794557013,Taiz ,,12-27-2024,2020-04-19,3,free,Books,y,,Taiz - Hawban
+1815,,عمّار,,,Al-Mutairi,عمّار Al-Mutairi,63,M,عمارalmutairi191@gmail.com,+9677-03933599,Hodeidah,,2024-15-40,2022-05-18,3,76485 YER,Home&Kitchen,1,,"Street 60, Sanaa"
+1904,,,منى,,Al-Hasani,منى Al-Hasani,48,F,منىalhasani704@hotmail.com,+967721336177 ext 74,Taiz,,17 October 2021,2022-11-30T00:00:00Z,999,703250 YER,Toys,TRUE,N/A,Taiz - Hawban
+1934,,,,Sami,Al-Balushi,Sami Al-Balushi,42,F,samialbalushi911@gmail.com,+967729319972,San3a,Yemen,11/05/2025,13/12/2020,50,$603.52,Toyz,❌,,"Street 60, Sanaa"
+1438,,,,كريم,Al-Masri,كريم Al-Masri,29,Male,كريمalmasri169@example.c0m,+967700033134,San3a,YE,13 November 2022,"May 21, 2022",5,1140.61 USD,Toys,1,??,Ibb City
+1821,,,سامي,,AbuBakr,سامي AbuBakr,16,Female,ساميabubakr964@yahoo.com,+967787077473,Taiz,Republic of Yemen,03/10/2024,"Mar 12, 2024",50,167570 YER,Books,✔️,—,Taiz - Hawban
+1213,,,,Maha,Al-Shami,Maha Al-Shami,N/A,ذكر,mahaalshami686yahoo.com,+967795550784,Shibam,,06/08/2022,2020-07-18T00:00:00Z,2,610.18 USD,Toys,n,🙂,"Street 60, Sanaa"
+1067,,Mona,,,Al-Shami,Mona Al-Shami,55,F,monaalshami924@yahoocom,+967743947691,Ta'izz,YE,2024-15-40,08-14-2022,4,68675 YER,Sports,FALSE,N/A,
+1285,هدى,,,,Al-Mutairi,,52,أنثى,هدىalmutairi242@gmail.com,+967778060201,Shbam,,23/04/2021,"Aug 05, 2021",999,212.11 ,Beauty,No,غير متاح,Marib ١٦ يوليو
+1191,Nadia,,,,Al-Mutairi,Nadia Al-Mutairi,36,M,nadiaalmutairi789@example.com,+967746938140,Dhamer,,10-25-2020,07 March 2025,3,-236.1,Electro,No,,Taiz - Hawban
+1085,,Sami,,,AL-Hakim,Sami AL-Hakim,53,ذكر,samialhakim201@outlook.com,+967750981231,Mukalla,Republic of Yemen,11 June 2021,2024-15-40,100,-692.59,Beauti,TRUE, ,Marib ١٦ يوليو
+1212,,,مها,,Fahd,مها Fahd,38,F,مهاfahd290@@outlook.com,+96778112659,Amran,Yemen,"Oct 29, 2021",25 May 2020,20,443415 YER,Beauty,✔️, ,Ibb City
+1156,,,Mona,,Al-Hasani,Mona Al-Hasani,36,F,monaalhasani253@yah00.c0m,+967795589748,Marib,YE,23 October 2023,12-02-2024,15,459.94 USD,Clothing,❌,—,
+1332,,Maha,,,Hamad,,خمسة وعشرون,F,mahahamad804@outlook.com,+967758648080,Aden,Republic of Yemen,2020-06-28,27 November 2021,3,-176.37,Home,1,,
+1839,يحيى,,,,Al-Balushi,يحيى Al-Balushi,65,Female,يحيىalbalushi608@gmailc0m,+967799566293,Hodeida,YE,2021-07-07,06 December 2020,1,347.33 USD,Electronics,n,—,
+1357,,,نور,,Qasem,نور Qasem,-5,N/A,نورqasem764@example.c0m,+96778775486,Shbam,YE,07-30-2024,26/10/2021,50,1287.69 ,Sports,FALSE,??,
+1801,,,أسامة,,Al-Yemeni,أسامة Al-Yemeni,-5,Male,أسامةalyemeni230@example.com,+967770837978,Taiz,YE,2024-01-03T00:00:00Z,2020-12-10,2,$1090.96,sports ,TRUE,,
+1462,دينا,,,,Al-Mutairi,,41,N/A,ديناalmutairi734@gmail.com,+967784458947,Aden,Yemen,2020-10-25T00:00:00Z,2024-04-01T00:00:00Z,1,-551.28,Grocery,FALSE,🙂,Taiz - Hawban
+1102,فرح,,,,AbuBakr,,19,M,فرحabubakr136@yahoo.com,+967795481800,Amran,اليمن,"Oct 18, 2020","Jul 04, 2021",10,475680 YER,Electro,1,لا يوجد,
+1229,,,,علي,AbuBakr,علي AbuBakr,-5,أنثى,عليabubakr427@example.com,+967763889312,Hodeidah,,07-11-2022,2025-04-05,999,$272.05,Groceries,y,غير متاح,Shibam/ Hadhramaut
+1671,,,,Karim,Al-Mutairi,Karim Al-Mutairi,34,M,karimalmutairi427@gmail.com,+967708479821,Snnaa,,16 September 2020,05-02-2023,20,821.19 ,sports ,Yes,??,Ibb City
+1450,Rami,,,,Al-Masri,Rami Al-Masri,N/A,M,ramialmasri843hotmail.com,+967780419261,Ib,YE,2022-10-20,08/03/2021,1,981.93 USD,Books,y,??,Ibb City
+1471,,هدى,,,Al-Masri,,61,Female,هدىalmasri263@yahoo.com,967750126991,Amran,Republic of Yemen,"Feb 16, 2023",12 February 2021,50,642480 YER,Beauty,TRUE,غير متاح,Ibb City
+1939,,,,ليلى,AbuBakr,ليلى AbuBakr,-5,ذكر,ليلىabubakr91@example.com,+9677-16002927,Hodeidah,Republic of Yemen,2024-15-40,"Mar 27, 2025",50,655.62 USD,Beauti,0,??,
+1453,,,,هدى,Al-Yemeni,هدى Al-Yemeni,999,ذكر,هدىalyemeni366@hotmail.com,+967759964474,Aadin,Republic of Yemen,2024-02-07,21/02/2024,2,$144.12,Sport,0,??,
+1028,سامي,,,,Al-Yemeni,,-5,Female,ساميalyemeni84@@yahoocom,+96772332885,Amran,اليمن,"Nov 12, 2023",2021-08-19,4,-1055.22,Beauty,y,N/A,Shibam/ Hadhramaut
+1095,سامي,,,,Saeed,سامي Saeed,999,ذكر,ساميsaeed88@example.com.com,+967733316996,Shibam,Yemen,2024-15-40,"Oct 19, 2023",5,free,Books,FALSE,لا يوجد,Marib ١٦ يوليو
+1940,سالم,,,,Nasser,,56,F,سالمnasser114@hotmail.com,+9677-50861919,Hodeidah,YE,"May 25, 2021",31/08/2020,0,$358.11,Clothes,n,,Shibam/ Hadhramaut
+1279,,,عادل,,Kareem,,999,ذكر,عادلkareem768@yahoo.com.com,+9677-64812367,Shibam,اليمن,25 July 2020,2024-15-40,4,836.35 USD,Beauti,y,غير متاح,Aden-Khor Maksar
+1710,Farah,,,,AL-Hakim,,-5,F,farahalhakim717@example.com,967728983946,Adeen,,"Feb 03, 2025",2025-01-15,20,1442.26 USD,Electronics,No,لا يوجد,Aden-Khor Maksar
+1246,,كريم,,,Fahd,,999,أنثى,كريمfahd715@hotmail.com,+967712862542,Taiz,Yemen,10-07-2020,02 February 2022,10,1366.4 USD,Clothing,✔️,N/A,Taiz - Hawban
+1333,,,,Dina,Al-Shami,Dina Al-Shami,59,N/A,dinaalshami617@yahoo.com,+967714305720,Dhamar,Republic of Yemen,23 October 2020,2021-08-30T00:00:00Z,15,-223.27,Electronics,❌,غير متاح,
+1625,Noor,,,,Hamad,Noor Hamad,-5,F,noorhamad175@outlook.com,967710090296,Aden,اليمن,2025-01-05T00:00:00Z,2023-01-03T00:00:00Z,1,393.49 ,Beuaty,TRUE,لا يوجد,
+1364,,,,دينا,AbuBakr,,24,Male,ديناabubakr27@@yahoo.com,+96775700344,Shibm,Yemen,2022-09-03T00:00:00Z,2024-11-17,2,120.79 USD,Toys,TRUE, ,Ibb City
+1464,,ليلى,,,Qasem,ليلى Qasem,56,Female,ليلىqasem598@gmail.com,967778414664,Mukalla,,04-11-2022,2025-01-17,5,881.74 ,Home,1,🙂,Aden-Khor Maksar
+1902,,,Yahya,,Saeed,Yahya Saeed,ثلاثين,Male,yahyasaeed44@hotmail.com,+967747504684,Dhamar,Republic of Yemen,07-16-2025,2025-07-07,5,479820 YER,Books,Yes,غير متاح,Marib ١٦ يوليو
+1290,,عمر,,,Al-Masri,عمر Al-Masri,61,N/A,عمرalmasri827@example.com,+967743007542,Sanaa,Republic of Yemen,2022-06-14,2020-02-19T00:00:00Z,5,138.81 USD,Home&Kitchen,TRUE,,Aden-Khor Maksar
+1143,,,,عمّار,Saeed,,47,M,عمارsaeed285yahoo.com,+967729891163,Ibb,Yemen,07-29-2022,03-19-2023,15,90130 YER,Electronics,No,??,Shibam/ Hadhramaut
+1740,,,يحيى,,AbuBakr,,45,M,يحيىabubakr542@outlook.com,+9677-52560511,Dhamar,Yemen,2024-15-40,11 June 2025,50,1416.71 ,Home,✔️,,Taiz - Hawban
+1513,,,,Rami,Al-Mutairi,,N/A,ذكر,ramialmutairi223@0utl00k.c0m,+967721034514,Amrn,YE,04-15-2025,22/11/2023,50,-411.8,Toyz,TRUE,??,Taiz - Hawban
+1803,,يحيى,,,Hamad,يحيى Hamad,-5,أنثى,يحيىhamad968@example.com,+967797543497,San3a,اليمن,01-19-2020,10/02/2024,20,free,Home&Kitchen,1,🙂,
+1293,,,Mona,,Hamad,Mona Hamad,46,M,monahamad697@example.com,+967747166514,Mukalla,Republic of Yemen,2020-04-03,"Dec 29, 2022",4,$1048.4,sports ,✔️,,Shibam/ Hadhramaut
+1046,,,Laila,,AbuBakr,Laila AbuBakr,58,F,lailaabubakr649@gmail.c0m,+967712315507,Amran,اليمن,2021-11-29,30 September 2021,50,1325.3 ,Electronics,No,,Ibb City
+1483,ليلى,,,,AbuBakr,ليلى AbuBakr,N/A,M,ليلىabubakr474@hotmail.com,+967769782068,Ibb ,YE,11-02-2021,2023-09-16,999,free,Beuaty,Yes,N/A,Aden-Khor Maksar
+1432,,كريم,,,AbuBakr,كريم AbuBakr,54,N/A,كريمabubakr436@hotmail.com,+967703144983,Aden,Republic of Yemen,"Jun 08, 2025",23/08/2022,10,$1450.41,Sports,y,لا يوجد,Marib ١٦ يوليو
+1848,,,,Mona,Mahdi,Mona Mahdi,64,Male,monamahdi214@outlook.com,+96778112188,San3a,Republic of Yemen,12-07-2024,05-22-2020,5,$826.84,Groceries,0,N/A,Aden-Khor Maksar
+1925,,,Farah,,Kareem,Farah Kareem,60,Male,farahkareem142@hotmailcom,967799441974,Taiz,Yemen,04-06-2022,2020-03-16,1,1108.46 USD,Electronics,No,??,Shibam/ Hadhramaut
+1800,Mona,,,,Al-Yemeni,Mona Al-Yemeni,999,ذكر,monaalyemeni113@gmail.com,+96776586006,Adeen,Yemen,14/06/2022,04-13-2020,999,-794.81,Clothes,1, ,Taiz - Hawban
+1532,,,عادل,,Qasem,,خمسة وعشرون,ذكر,عادلqasem524example.c0m,+967796270380,Aden,YE,2020-11-06,2024-15-40,3,$542.07,Groceries,1,غير متاح,"Hadda, Sana'a"
+1027,Maha,,,,Qasem,,20,F,mahaqasem645@0utl00k.c0m,+9677-20364454,Hodeidah,Yemen,28/07/2025,16 February 2023,50,928.58 ,Beuaty,0,🙂,
+1363,,,,Rami,Saeed,,53,أنثى,ramisaeed796@outlook.com,+967729438509,Sanaa,YE,2025-07-28T00:00:00Z,"Jan 12, 2022",2,free,Clothing,y,🙂,Aden-Khor Maksar
+1269,,Maha,,,AL-Hakim,,39,F,mahaalhakim270@hotmail.com,+967735400991,Taiz,Republic of Yemen,2024-15-40,2024-15-40,20,986.99 usd,Electrnics,FALSE, ,"Street 60, Sanaa"
+1064,,نادية,,,Al-Mutairi,نادية Al-Mutairi,59,ذكر,ناديةalmutairi849@h0tmail.c0m,+967785871687,Adeen,اليمن,2024-15-40,2020-04-23T00:00:00Z,20,$249.07,Beauty,n,لا يوجد,
+1706,,,Mona,,Saeed,Mona Saeed,52,أنثى,monasaeed227@yahoo.com,967712784092,San3a,,"Mar 22, 2020",01-01-2025,100,$368.32,Home&Kitchen,✔️,??,Marib ١٦ يوليو
+1525,,منى,,,Mahdi,,17,N/A,منىmahdi391@yahoo.com,+9677-84851513,Amran,YE,"Nov 05, 2020",11/01/2021,0,226.97 USD,Electronics,0,??,Aden-Khor Maksar
+1926,,سالم,,,Hamad,,18,M,سالمhamad602@yahoo.com.com,+9677-89233211,Taiz,Yemen,2024-15-40,"Feb 22, 2024",0,173.02 usd,Books,FALSE,N/A,"Hadda, Sana'a"
+1034,,,يحيى,,Saeed,,49,F,يحيىsaeed420@gmail.com,967720718012,Ibb ,Republic of Yemen,"Jun 30, 2023",2023-08-23,5,1289.36 usd,Home,0,لا يوجد,"Street 60, Sanaa"
+1518,,,هدى,,Hamad,هدى Hamad,17,F,هدىhamad54@hotmail.com,+967794021516,Amran,Republic of Yemen,23/03/2020,30 July 2025,15,-501.05,Electronics,❌,,
+1797,Ammar,,,,Saeed,Ammar Saeed,31,F,ammarsaeed149@gmail.com,+96774047125,Adeen,YE,2022-01-08,19/08/2023,2,323.97 USD,Groceries,TRUE,,
+1790,,,,Osama,Al-Shami,Osama Al-Shami,32,Male,osamaalshami620yahoo.com,+967715128630,Mukalla,اليمن,2025-06-08,2023-01-21,2,1181.82 USD,Clothng,No, ,Taiz - Hawban
+1119,,نادية,,,Qasem,,-5,ذكر,ناديةqasem39@hotmail.com.com,+967731222178,Dhamar,Yemen,2024-15-40,16 February 2021,5,-1378.37,Beauti,Yes,,Aden-Khor Maksar
+1016,,,مها,,Nasser,مها Nasser,-5,ذكر,مهاnasser335@hotmail.com,+967739682169,Amran,YE,"Jun 14, 2023",04-11-2022,0,317.25 USD,Toyz,n,🙂,Ibb City
+1731,,,,مها,Al-Hasani,مها Al-Hasani,ثلاثين,أنثى,مهاalhasani217@outlook.com,+967760513308,Taiz,Yemen,04 September 2022,2024-07-19,4,$1464.65,Electro,❌,🙂,"Hadda, Sana'a"
+1043,,,,رامي,Al-Balushi,رامي Al-Balushi,عشرون,Female,راميalbalushi600@hotmail.com,+967743645651,Hodeidah,اليمن,"Nov 01, 2022",22 July 2020,1,977.25 usd,sports ,FALSE,??,Ibb City
+1619,,عمر,,,Al-Yemeni,عمر Al-Yemeni,53,N/A,عمرalyemeni279@hotmail.com,+967705444149,Taiz ,اليمن,20/03/2024,"Jan 14, 2020",20,293765 YER,Electro,Yes,—,Shibam/ Hadhramaut
+1548,,,Rami,,AL-Hakim,,21,M,ramialhakim520@hotmail.com,+9677-18458598,Shibam,YE,2023-09-23,2024-15-40,5,718.12 ,Sport,TRUE,??,"Hadda, Sana'a"
+1428,,,,عمر,Al-Hasani,,47,ذكر,عمرalhasani30@outlook.com,+967768113806 ext 62,Marib,Republic of Yemen,14/10/2023,12 March 2022,10,1368.77 USD,Beauty,n,,
+1175,,,,Hussain,AbuBakr,Hussain AbuBakr,64,Male,hussainabubakr160@gmail.com.com,+967752324272,Hodeidah,اليمن,2023-07-07,2022-12-14T00:00:00Z,0,$536.87,Boks,0,لا يوجد,
+1668,,,,Hassan,AbuBakr,Hassan AbuBakr,أربعون,ذكر,hassanabubakr959@yahoo.com,+96770343879,Taiz,Yemen,2022-06-28,22/02/2023,10,$1471.89,Beauty,1,,Marib ١٦ يوليو
+1608,,,سالم,,Fahd,سالم Fahd,61,Male,سالمfahd827@outlook.com.com,967713713785,Dhamer,,13 August 2022,2024-05-31,0,299.93 ,Beauty,0,N/A,Aden-Khor Maksar
+1739,Rami,,,,Fahd,Rami Fahd,999,M,ramifahd727@yahoo.com,+967749733577,Adeen,YE,17/03/2020,28/03/2020,50,229160 YER,Grocery,❌,N/A,"Street 60, Sanaa"
+1698,,,,Huda,Fahd,Huda Fahd,34,Female,hudafahd537@hotmail.com,+967732474862,Amrn,,05-03-2020,2024-15-40,10,$645.33,Beauty,y,,Marib ١٦ يوليو
+1094,عادل,,,,Al-Hasani,عادل Al-Hasani,-5,Female,عادلalhasani745@example.c0m,+967795075416 ext 47,Snnaa,اليمن,10-10-2023,21/07/2023,4,-1073.57,Electro,0,🙂,Shibam/ Hadhramaut
+1726,,Rami,,,Al-Balushi,Rami Al-Balushi,43,Male,ramialbalushi36@example.com,+967712299448,Dhamar,Yemen,2022-11-13,05-28-2023,1,1210.87💲,Clothes,1,,"Hadda, Sana'a"
+1141,,,Adel,,Mahdi,Adel Mahdi,42,أنثى,adelmahdi713@@yah00.c0m,+9677-2139368,Mokalla,,10-21-2023,05/06/2023,5,1294.21 ,sports ,TRUE,🙂,Ibb City
+1897,,,Dina,,Hamad,Dina Hamad,20,أنثى,dinahamad262@yahoo.com,+967749671012,Shibam,,2024-15-40,06/06/2025,0,488.54💲,Sports,❌,,Shibam/ Hadhramaut
+1645,,,دينا,,Al-Shami,دينا Al-Shami,47,أنثى,ديناalshami904@outlook.com,+967721684442,Sanaa,,12/11/2021,"Jun 03, 2021",15,1088.23 ,Sports,❌,🙂,"Street 60, Sanaa"
+1154,,,,Mona,Kareem,Mona Kareem,30,Female,monakareem870@outlook.com,+9677-85100169,Marib ,Yemen,2023-02-07T00:00:00Z,2020-10-16,0,592.64 ,Groceries,y,N/A,
+1117,,Yahya,,,AL-Hakim,Yahya AL-Hakim,999,F,yahyaalhakim393@gmail.c0m.com,+967726770773,Ib,,2024-06-15,22 February 2022,5,586350 YER,Home,1,,Aden-Khor Maksar
+1901,حسن,,,,Qasem,حسن Qasem,55,أنثى,حسنqasem624@example.com,+967737309443,Shibam,Yemen,10 April 2023,2023-07-30,50,364235 YER,Toyz,0, ,
+1409,Nadia,,,,AbuBakr,Nadia AbuBakr,63,ذكر,nadiaabubakr491@gmail.com,+967736307023,Dhamar,,"Apr 06, 2021",06-02-2022,3,$85.4,Clothes,✔️,??,"Street 60, Sanaa"
+1941,,سامي,,,Al-Masri,سامي Al-Masri,38,M,ساميalmasri180@yahoo.com,+967766685824,Sanaaa,YE,20/07/2023,23 September 2022,1,free,Books,✔️,لا يوجد,
+1444,عمّار,,,,Al-Hasani,,39,F,عمارalhasani966@gmail.com,+967791387588,Ta'izz,YE,2021-09-27,16/12/2023,4,$475.02,Beauty,y,N/A,Aden-Khor Maksar
+1463,Maha,,,,Al-Masri,,N/A,N/A,mahaalmasri706@hotmail.com,+967760448464,Shibam,Yemen,2024-04-08,04/12/2022,3,846.4 usd,Clothng,TRUE,,Ibb City
+1830,,,Laila,,Qasem,Laila Qasem,52,ذكر,lailaqasem180@yah00.c0m,+967757019882,Shibam,YE,2021-01-18,04 January 2021,50,23.34💲,Clothng,TRUE,??,
+1019,,,,Ammar,Al-Balushi,,999,M,ammaralbalushi245@example.com,+967710399639,Marib,Republic of Yemen,01-02-2025,2020-10-10,10,-1060.36,Toys,n,لا يوجد,Ibb City
+1024,,,,نور,Nasser,,36,N/A,نورnasser89@yahoo.com,+967760505620 ext 69,Amran,Republic of Yemen,02-28-2020,2021-10-27,3,389.38 USD,Books,✔️,,Marib ١٦ يوليو
+1277,,Ali,,,Al-Mutairi,,47,F,alialmutairi600@gmail.com,+967739571601,San3a,Republic of Yemen,2020-01-17,01 October 2024,10,1106.27💲,Books,Yes,🙂,Shibam/ Hadhramaut
+1031,,,Maha,,Al-Yemeni,,999,N/A,mahaalyemeni556@gmail.com,+9677-07275149,Dhamar,اليمن,2024-04-05,06-30-2021,4,524065 YER,Beauty,TRUE,,Marib ١٦ يوليو
+1689,أسامة,,,,Al-Yemeni,أسامة Al-Yemeni,55,N/A,أسامةalyemeni634@example.com,+967770168054,Mukalla,YE,05-30-2022,18/02/2021,2,1089.11 USD,Toys,TRUE,??,Ibb City
+1001,,,علي,,Al-Balushi,علي Al-Balushi,63,ذكر,عليalbalushi33gmail.com,+967729345092 ext 87,Ibb,,09/05/2022,21/04/2023,0,241.59💲,Books,TRUE,N/A,
+1073,,,Mona,,Al-Masri,Mona Al-Masri,999,M,monaalmasri141@example.com.com,+967799440703,Mukalla,YE,30/07/2023,07-24-2020,999,511290 YER,Clothing,1,🙂,Ibb City
+1032,,Sami,,,Al-Mutairi,,23,أنثى,samialmutairi734@@yahoo.com,+9677946787,Mokalla,YE,"Jul 24, 2022",2022-02-24,50,659645 YER,Clothng,1,غير متاح,Marib ١٦ يوليو
+1614,,Hassan,,,Al-Mutairi,Hassan Al-Mutairi,N/A,F,hassanalmutairi244@yahoo.com,+967789537557,Mukala,YE,2022-04-14,"Apr 23, 2021",50,-82.47,Boks,Yes,,Marib ١٦ يوليو
+1522,,,Hussain,,Kareem,Hussain Kareem,999,أنثى,hussainkareem191@outlook.com,+967798188957,San3a,اليمن,01-13-2021,2020-06-11,3,1317.57 USD,Beauty,No,—,Taiz - Hawban
+1436,,,Salem,,Fahd,Salem Fahd,37,أنثى,salemfahd733@yahoo.com,+967701318177,Dhamar,Yemen,2024-15-40,30 September 2021,3,-807.75,Electronics,❌,🙂,Aden-Khor Maksar
+1480,,مها,,,AL-Hakim,مها AL-Hakim,49,Female,مهاalhakim781yahoo.com,+967780021211,Hodaydah,Republic of Yemen,06-18-2023,11-18-2020,2,free,Sport,TRUE,غير متاح,"Hadda, Sana'a"
+1585,Dina,,,,Fahd,Dina Fahd,60,ذكر,dinafahd674@hotmail.com,+967754176956,Amran,Yemen,09/09/2023,2024-02-26,1,$1417.18,Sports,Yes,🙂,
+1745,,,,سامي,Fahd,,43,Female,ساميfahd356@outlook.com,+967742303911 ext 17,Marib,YE,2020-04-24,2025-01-24,3,-835.3,Sports,TRUE,N/A,"Street 60, Sanaa"
+1116,,,حسين,,Nasser,حسين Nasser,-5,Female,حسينnasser95@outlook.com,+9677-44499873,San3a,YE,"Mar 07, 2025",09 August 2024,15,$1025.61,Beauty,TRUE,,
+1310,,,,سامي,Fahd,سامي Fahd,39,Female,ساميfahd313@example.com,+967701299382,Marib ,Republic of Yemen,04-06-2021,05 November 2023,999,245400 YER,Electronics,TRUE, ,
+1447,Dina,,,,Qasem,Dina Qasem,60,F,dinaqasem250@outlook.com,+967750092039,Amran,Republic of Yemen,2024-15-40,01/12/2024,20,$640.28,Toys,❌,,Aden-Khor Maksar
+1033,,,Ali,,Al-Yemeni,Ali Al-Yemeni,ثلاثون,F,alialyemeni341@example.com,+967772937948,Ta'izz,YE,17/03/2023,19 October 2024,0,710.78 USD,Beuaty,1, ,Ibb City
+1664,,Farah,,,Mahdi,Farah Mahdi,999,أنثى,farahmahdi677@gmail.com,+967712761159,Shbam,Yemen,26/04/2021,08 December 2023,50,378960 YER,Toyz,0, ,"Hadda, Sana'a"
+1660,,,Sami,,Al-Mutairi,Sami Al-Mutairi,20,N/A,samialmutairi603@gmail.c0m,+9677-62727812,Sanaa,Republic of Yemen,14/04/2023,2024-15-40,1,845.47💲,sports ,y,,
+,,,, , ,, ,,,,,,, ,,,, , , 
+1039,,,Omar,,Mahdi,Omar Mahdi,56,M,omarmahdi483gmail.com,+967775350823,Snnaa,اليمن,05 February 2025,08-22-2023,2,$58.23,Electro,No,N/A,Marib ١٦ يوليو
+1025,,,,حسين,Al-Shami,,أربعون,F,حسينalshami227@gmail.c0m,+967732655866,Dhamar,,23/12/2022,"Mar 07, 2024",5,-408.2,Groceries,FALSE,غير متاح,"Hadda, Sana'a"
+1796,,Mona,,,Al-Mutairi,Mona Al-Mutairi,26,Male,monaalmutairi833@gmail.com,+967705537346,Aden,اليمن,2022-10-12,2020-09-02,4,1383.27 USD,sports ,1,—,Ibb City
+1327,علي,,,,Al-Mutairi,علي Al-Mutairi,34,أنثى,عليalmutairi384@outlookcom,+9677-18029744,Aden,اليمن,07 March 2023,15/01/2021,999,$1139.35,Toys,0,—,Aden-Khor Maksar
+1200,,,,Hassan,Saeed,Hassan Saeed,34,F,hassansaeed793@outlook.com,+9677-61920968,Sanaa,,2025-01-24,"Aug 26, 2024",1,-171.97,sports ,✔️, ,Shibam/ Hadhramaut
+1206,,,Salem,,Al-Balushi,Salem Al-Balushi,51,M,salemalbalushi342@gmail.c0m,+967797226871,Taiz ,YE,2021-11-07T00:00:00Z,"Mar 03, 2025",15,969.36💲,Sports,✔️,غير متاح,Ibb City
+1321,,أسامة,,,Fahd,أسامة Fahd,44,أنثى,أسامةfahd504gmail.c0m,967725832275,Ta'izz,YE,2020-07-06,2023-01-29T00:00:00Z,3,119.55 USD,Clothng,TRUE,N/A,Taiz - Hawban
+1484,,Hassan,,,Hamad,Hassan Hamad,46,N/A,hassanhamad891@hotmail.com,+967777470671,Dhamer,,06-22-2021,29 August 2020,100,1386.02💲,Clothing,y,غير متاح,Ibb City
+1521,حسين,,,,AL-Hakim,حسين AL-Hakim,-5,Male,حسينalhakim989@yahoo.com,+967761842562,Aden,,2020-09-06,2020-10-11,999,free,Electro,Yes,??,Taiz - Hawban
+1683,,,,عادل,Mahdi,عادل Mahdi,43,M,عادلmahdi261@yahoo.com,+96774824650,Mukalla,YE,08-05-2024,"Jan 10, 2022",15,328.12 ,Home&Kitchen,No,,
+1588,أسامة,,,,Qasem,أسامة Qasem,20,أنثى,أسامةqasem224@0utl00k.c0m,+967715114735,Aadin,Yemen,2022-04-26,02-26-2021,2,-1178.93,Beauti,1,??,Marib ١٦ يوليو
+1880,,,,رامي,Fahd,رامي Fahd,31,M,راميfahd3@example.com,+9677-01826627,Mukalla,Republic of Yemen,2020-02-03,22 September 2022,15,$1360.51,Electronics,n,,Shibam/ Hadhramaut
+1312,,,,Farah,Al-Mutairi,Farah Al-Mutairi,42,F,farahalmutairi133@yahoo.com,+967764189781,Ibb,YE,17/11/2024,04 June 2022,100,453275 YER,Toyz,FALSE,لا يوجد,Ibb City
+1259,,,,Mona,Al-Yemeni,,28,M,monaalyemeni155@0utl00k.c0m,+967740302318,Aden,YE,09-28-2024,13/08/2024,2,902.85 USD,Groceries,TRUE,N/A,"Street 60, Sanaa"
+1923,,,Farah,,Fahd,Farah Fahd,N/A,ذكر,farahfahd88@outlook.com,967778154594,Aden,Republic of Yemen,04-13-2021,12-31-2022,100,$1200.78,Groceries,✔️,🙂,"Hadda, Sana'a"
+1642,Yahya,,,,AbuBakr,Yahya AbuBakr,63,Male,yahyaabubakr426@gmail.com,+967721495076 ext 80,Sanaa,,04 December 2020,04-07-2022,1,-267.47,Home,0,🙂,
+1265,,Yahya,,,Al-Yemeni,,N/A,Female,yahyaalyemeni187@gmail.com,+967750643036,Ib,Yemen,2025-04-25,"Feb 17, 2023",100,135.74 USD,Books,TRUE,,Shibam/ Hadhramaut
+1581,نور,,,,Fahd,نور Fahd,28,ذكر,نورfahd933@hotmail.com,+967711599659,Marib,YE,05 December 2022,2022-12-31,100,511.92 USD,Toys,No,لا يوجد,Shibam/ Hadhramaut
+1493,,Dina,,,Al-Balushi,Dina Al-Balushi,-5,Male,dinaalbalushi510@outlook.com,+967751364639 ext 72,Dhamar,Republic of Yemen,2024-03-25,11/12/2020,1,$467.52,Books,✔️,لا يوجد,Aden-Khor Maksar
+1712,علي,,,,Qasem,,61,أنثى,عليqasem135@yahoo.com.com,+967758909058,Adeen,Yemen,14/05/2021,2021-02-01,2,314175 YER,Beuaty,y,??,Taiz - Hawban
+1309,,,علي,,Fahd,علي Fahd,-5,F,عليfahd13@example.com,+967768806311,Ma'rib,YE,09 April 2021,03-05-2021,20,830.04 ,Sports,n,—,
+1296,,,,حسن,Al-Yemeni,,28,N/A,حسنalyemeni285@0utl00k.c0m,+9677-66305077,Shibam,,2023-03-03,2023-04-19,1,$1400.51,Home&Kitchen,y,N/A,"Street 60, Sanaa"
+1943,Ali,,,,Mahdi,Ali Mahdi,999,أنثى,alimahdi228h0tmail.c0m,+967750744107,Amrn,YE,2021-06-17,12-05-2023,1,7.64 usd,Beuaty,1,لا يوجد,"Street 60, Sanaa"
+1380,,,يحيى,,Mahdi,يحيى Mahdi,28,ذكر,يحيىmahdi827@yahoo.com,+967734960996,Taiz,Yemen,2024-15-40,2024-11-10,15,free,Books,TRUE,—,"Hadda, Sana'a"
+1572,رامي,,,,AbuBakr,,ثلاثون,Male,راميabubakr34@gmail.com.com,+967749226631,Marib ,,2020-06-28,02/01/2025,1,$875.34,Toyz,Yes,N/A,Aden-Khor Maksar
+1283,يحيى,,,,AbuBakr,,N/A,ذكر,يحيىabubakr908@hotmail.com,+967774304333,Hodeida,Republic of Yemen,2020-01-17T00:00:00Z,01-17-2025,2,-670.67,Sports,n,??,Taiz - Hawban
+1833,رامي,,,,Qasem,رامي Qasem,999,Female,راميqasem306@hotmail.com,+967775593067,Amran,اليمن,15/07/2022,2021-11-09T00:00:00Z,15,830.56 usd,Beauty,❌,🙂,
+1893,,,,نور,AL-Hakim,,43,F,نورalhakim583@0utl00k.c0m,+967757673347,Sanaa,YE,12-18-2023,07-06-2024,5,1191.31 ,Clothng,1,—,
+1149,ليلى,,,,Al-Balushi,ليلى Al-Balushi,-5,أنثى,ليلىalbalushi56hotmail.com,+967733734435 ext 66,Marib ,,24 January 2023,06 February 2021,3,268.2 USD,Grocery,TRUE,لا يوجد,"Hadda, Sana'a"
+1379,,,عمّار,,Kareem,عمّار Kareem,24,ذكر,عمارkareem804@gmail.com,+967784197247,Taiz ,Republic of Yemen,2021-02-21,02-22-2020,100,231.69💲,Home&Kitchen,No,??,"Street 60, Sanaa"
+1618,,,,عمر,Qasem,عمر Qasem,999,Female,عمرqasem368@outlook.com,+967719677965,Mukalla,اليمن,19/03/2023,"Apr 13, 2022",3,$724.19,Clothing,FALSE,لا يوجد,
+1506,,عادل,,,AL-Hakim,عادل AL-Hakim,أربعون,أنثى,عادلalhakim924@example.com,+967727498028,Ibb ,اليمن,2023-11-14,08-13-2024,4,286.27💲,Clothng,❌,,Shibam/ Hadhramaut
+1935,,حسين,,,Al-Shami,,58,F,حسينalshami211@outlook.com,+967736726260,Sanaa,,22 January 2023,2021-06-27,0,free,Beauty,Yes,—,
+1106,,علي,,,Nasser,,ثلاثون,F,عليnasser881@example.com,+9677-13484199,Amran,Republic of Yemen,05-26-2025,2024-06-08,4,374.13 ,sports ,❌,,"Street 60, Sanaa"
+1072,,,نور,,Saeed,,34,أنثى,نورsaeed501@yahoo.com,+967746815569,Ibb ,Republic of Yemen,"Sep 06, 2020",17/01/2023,10,1432.03💲,Clothng,Yes,,"Hadda, Sana'a"
+1115,مها,,,,Qasem,,19,أنثى,مهاqasem179hotmail.com,+967754276605,Mukalla,YE,07-12-2020,04 July 2024,1,$1245.98,Grocery,FALSE,??,
+1235,,,ليلى,,Kareem,ليلى Kareem,29,N/A,ليلىkareem344@gmail.com,+967707356698,Marib ,Yemen,15/08/2020,"Aug 11, 2022",5,973.14 USD,Home&Kitchen,FALSE, ,
+1102,فرح,,,,AbuBakr,,19,M,فرحabubakr136@@yahoo.com,+96779548180,Amran,اليمن,"Oct 18, 2020","Jul 04, 2021",10,475680 YER,Electro,1,لا يوجد,
+1750,عمّار,,,,Qasem,عمّار Qasem,40,Female,عمارqasem702@outlook.com,+967779336448,Ibb,YE,24 February 2024,11-18-2023,3,436.62 USD,Electronics,y,لا يوجد,Marib ١٦ يوليو
+1667,حسن,,,,Al-Yemeni,حسن Al-Yemeni,21,N/A,حسنalyemeni364@@example.com,+96776635126,Taiz ,اليمن,"Aug 04, 2021","Jul 13, 2024",20,1084.99 USD,Sports,❌,??,Aden-Khor Maksar
+1653,حسن,,,,Kareem,حسن Kareem,47,M,حسنkareem635gmail.com,+967796481203,Amran,,02-15-2020,2020-09-23,4,708935 YER,Home,y, ,"Street 60, Sanaa"
+1647,,حسن,,,Saeed,,51,F,حسنsaeed703@example.com,+967769608534,Dhamer,Republic of Yemen,01/11/2023,24 February 2024,5,-537.65,Toys,Yes,,Taiz - Hawban
+1403,,,,Omar,Mahdi,Omar Mahdi,23,ذكر,omarmahdi3110utl00k.c0m,+967787298206,San3a,Republic of Yemen,2025-05-25,12 December 2024,4,$239.58,Beauty,n,لا يوجد,Shibam/ Hadhramaut
+1473,نادية,,,,Al-Shami,نادية Al-Shami,58,M,ناديةalshami299@@example.com,+96771885323,Marib,Republic of Yemen,27 January 2025,2024-03-10T00:00:00Z,2,343.45 USD,Beauty,y,,"Street 60, Sanaa"
+1510,,,Ammar,,Al-Balushi,Ammar Al-Balushi,30,Male,ammaralbalushi60@0utl00k.c0m,+9677-76095382,Sanaa,,2023-01-22,2023-08-21T00:00:00Z,15,free,Toys,0,N/A,Ibb City
+1822,Laila,,,,AbuBakr,Laila AbuBakr,999,N/A,lailaabubakr235gmail.com,+967713547132,Dhamar,Republic of Yemen,12 April 2024,2024-15-40,999,1070.09 USD,Home,FALSE,,Marib ١٦ يوليو
+1050,,,,مها,Qasem,مها Qasem,33,ذكر,مهاqasem76@gmail.com,967760654852,Hodeidah,Yemen,2023-08-13T00:00:00Z,2024-10-17,50,347705 YER,Electronics,0,N/A,
+1006,فرح,,,,AbuBakr,فرح AbuBakr,39,N/A,فرحabubakr247@@hotmail.com,96771057059,Aden,,2024-04-17,09-13-2023,20,$792.69,Clothes,✔️,N/A,
+1303,,,,عادل,Al-Shami,,20,M,عادلalshami146@gmail.com,+967726092388,Marib ,Yemen,2025-06-20,09/02/2021,3,1078.96 usd,Beauty,TRUE,N/A,"Street 60, Sanaa"
+1180,عمّار,,,,Al-Masri,عمّار Al-Masri,46,أنثى,عمارalmasri909hotmail.com,+967789482259 ext 24,Amran,Republic of Yemen,2020-01-31,"Jul 19, 2021",10,15.87💲,Sports,❌, ,
+1202,,,Ammar,,AbuBakr,Ammar AbuBakr,25,Female,ammarabubakr317@gmail.com,+96775989576,Taiz,YE,"Jan 08, 2020",2021-06-02,15,816.39 usd,Sports,FALSE,N/A,Ibb City
+1702,,Salem,,,Hamad,Salem Hamad,N/A,أنثى,salemhamad649@example.com,967745605075,Dhamar,Yemen,04-15-2024,2021-01-26T00:00:00Z,15,76.65 ,Home,Yes,N/A,"Hadda, Sana'a"
+1924,,,Adel,,Al-Masri,Adel Al-Masri,N/A,N/A,adelalmasri562@gmail.com,+9677-00308646,Shibam,YE,2024-15-40,2024-01-17,4,$1115.21,Electronics,Yes, ,Taiz - Hawban
+1232,,Karim,,,Mahdi,Karim Mahdi,N/A,أنثى,karimmahdi208@hotmail.com,+967704307663,Taiz,Yemen,10-10-2024,2022-05-06,5,444.5 USD,Clothing,❌,لا يوجد,Taiz - Hawban
+1451,,Sami,,,Qasem,Sami Qasem,21,M,samiqasem415@gmail.com,+9677-01640743,Mukalla,اليمن,11-06-2023,"Sep 22, 2022",100,578805 YER,Books,No,🙂,Marib ١٦ يوليو
+1900,,,,Farah,Nasser,Farah Nasser,999,N/A,farahnasser417@yahoo.com,967757149990,Hodeida,اليمن,2024-11-11,05-10-2020,3,35380 YER,Clothng,TRUE,N/A,Marib ١٦ يوليو
+1168,,,فرح,,Al-Yemeni,,65,Female,فرحalyemeni470@@hotmail.com,+96777876252,Hodeidah,Yemen,"Feb 22, 2022",29/07/2025,999,475.31 USD,Home&Kitchen,✔️,,
+1762,,,,رامي,Mahdi,رامي Mahdi,N/A,أنثى,راميmahdi172hotmail.com,+967772239506,Ibb ,YE,2024-04-26,09-17-2020,15,free,sports ,No,غير متاح,Shibam/ Hadhramaut
+1779,,Nadia,,,AL-Hakim,Nadia AL-Hakim,22,أنثى,nadiaalhakim420@gmail.com,+967738991508,Hodeidah,اليمن,21 July 2021,19 November 2022,4,1408.9 ,Toyz,0,غير متاح,Ibb City
+1568,,,,Salem,Al-Mutairi,Salem Al-Mutairi,16,Female,salemalmutairi199@yahoo.com,+967720353642,Ibb,Yemen,2025-07-22,2024-10-24,999,50735 YER,Clothing,0,—,"Hadda, Sana'a"
+1298,Nadia,,,,Fahd,Nadia Fahd,عشرون,Female,nadiafahd319yahoo.com,967783925634,Sanaa,,"Jun 20, 2024",2021-11-15T00:00:00Z,3,$359.44,Electronics,n,لا يوجد,Taiz - Hawban
+1868,Farah,,,,Qasem,,54,N/A,farahqasem205@yah00.c0m,+967725447599,Taiz,YE,2022-04-04,2020-01-10T00:00:00Z,4,979.43 USD,Boks,1, ,"Hadda, Sana'a"
+1126,,Hassan,,,Saeed,,26,Female,hassansaeed434yah00.c0m,+967791687548,Adeen,,12/06/2021,2024-15-40,1,$835.66,Books,✔️,🙂,"Street 60, Sanaa"
+1707,Ali,,,,Qasem,Ali Qasem,24,ذكر,aliqasem695@gmail.com,+967761275566,Shibm,,2024-15-40,12/07/2022,50,133.87 usd,Toys,y, ,Shibam/ Hadhramaut
+1832,,,منى,,Qasem,منى Qasem,51,Male,منىqasem577example.com,+967753378193,Sanaa,YE,09/12/2024,"Feb 01, 2024",20,1049.07 USD,Beauty,TRUE,🙂,Aden-Khor Maksar
+1021,يحيى,,,,Nasser,يحيى Nasser,عشرون,أنثى,يحيىnasser473@0utl00kc0m,+967734917589,Marib,Republic of Yemen,2024-04-07T00:00:00Z,23 July 2021,10,125.15 USD,Electronics,n,N/A,"Hadda, Sana'a"
+1786,,كريم,,,AL-Hakim,,27,F,كريمalhakim558@gmail.com,+967787262584,Ibb,Republic of Yemen,12-28-2020,12 February 2022,4,$1057.93,Electronics,No,🙂,
+1278,,,,Nadia,Al-Balushi,Nadia Al-Balushi,52,M,nadiaalbalushi915@example.c0m,+9677-63530347,Marib ,اليمن,11-29-2023,26/11/2020,3,329285 YER,Home,❌,🙂,Aden-Khor Maksar
+1546,Yahya,,,,Nasser,Yahya Nasser,45,M,yahyanasser948@example.com,967797218051,Mukalla,اليمن,2024-15-40,2021-08-23T00:00:00Z,0,498.79 USD,Clothing,No,N/A,Ibb City
+1257,,,,مها,Kareem,مها Kareem,60,أنثى,مهاkareem515@yahoo.com,+967789575241,Marib ,اليمن,02-17-2021,2024-15-40,1,804.91💲,Electronics,y,??,Taiz - Hawban
+1399,,Mona,,,Saeed,,24,ذكر,monasaeed516@outlook.com,+967795643352,Dhamar,اليمن,05-23-2025,2024-15-40,0,free,Toyz,y,N/A,Marib ١٦ يوليو
+1290,,عمر,,,Al-Masri,عمر Al-Masri,61,N/A,عمرalmasri827@@example.com,+96774300754,Sanaa,Republic of Yemen,2022-06-14,2020-02-19T00:00:00Z,5,138.81 USD,Home&Kitchen,TRUE,,Aden-Khor Maksar
+1212,,,مها,,Fahd,مها Fahd,38,F,مهاfahd290@outlook.com,+967781126594,Amran,Yemen,"Oct 29, 2021",25 May 2020,20,443415 YER,Beauty,✔️, ,Ibb City
+1615,Nadia,,,,Nasser,Nadia Nasser,17,أنثى,nadianasser597@outlook.com,+967754070291,Amrn,,18 March 2023,15 November 2024,4,963.52💲,sports ,0,—,Marib ١٦ يوليو
+1090,,,,Huda,Saeed,Huda Saeed,عشرون,N/A,hudasaeed253@example.com,+96771101095,Taiz,اليمن,10/10/2021,2020-07-06,4,571310 YER,Groceries,TRUE,??,Ibb City
+1405,,Ali,,,Hamad,Ali Hamad,59,F,alihamad791@hotmail.com,+967798334222,Taiz,اليمن,2024-15-40,2025-03-04,50,58.53 USD,Boks,n,,Aden-Khor Maksar
+1178,,Hussain,,,Qasem,Hussain Qasem,خمسة وعشرون,أنثى,hussainqasem329example.com@,+96770666150,Aden,Republic of Yemen,2021-07-05,16 June 2022,3,$24.55,Toys,y,🙂,
+1591,,,Farah,,Fahd,Farah Fahd,22,Female,farahfahd251@hotmail.com,+967789717427,Shibm,,2025-03-02,2024-15-40,0,$31.81,Home&Kitchen,1,غير متاح,"Street 60, Sanaa"
+1667,حسن,,,,Al-Yemeni,حسن Al-Yemeni,21,N/A,حسنalyemeni364@example.com,+967766351268,Taiz ,اليمن,"Aug 04, 2021","Jul 13, 2024",20,1084.99 USD,Sports,❌,??,Aden-Khor Maksar
+1773,,,Hussain,,Qasem,Hussain Qasem,60,N/A,hussainqasem759@example.c0m,+967717143066,Snnaa,اليمن,2024-15-40,2023-08-03,15,319915 YER,Beauty,❌,غير متاح,Marib ١٦ يوليو
+1475,,,,حسين,Nasser,,N/A,N/A,حسينnasser477@outlook.com,+9677-99178390,Taiz,,11-26-2021,"May 18, 2024",10,603.7 usd,Toys,Yes,,Taiz - Hawban
+1823,Ali,,,,Al-Hasani,,47,F,alialhasani160@hotmail.com,+967778545261,Aadin,Republic of Yemen,25/08/2022,21/11/2021,1,$1156.22,Boks,n,—,Aden-Khor Maksar
+1692,,,,Hussain,Nasser,Hussain Nasser,25,ذكر,hussainnasser602outlook.com,+967707166497,Ibb ,Republic of Yemen,2024-15-40,2020-08-03T00:00:00Z,5,-560.84,Electrnics,n,??,Marib ١٦ يوليو
+1028,سامي,,,,Al-Yemeni,,-5,Female,ساميalyemeni84@yahoocom,+967723328859,Amran,اليمن,"Nov 12, 2023",2021-08-19,4,-1055.22,Beauty,y,N/A,Shibam/ Hadhramaut
+1224,,,,عمر,Qasem,عمر Qasem,-5,أنثى,عمرqasem75h0tmail.c0m,+96779764945,Dhamar,YE,"Aug 30, 2023",2025-03-25,10,1050.83 USD,Toyz,Yes,لا يوجد,Ibb City
+1217,نادية,,,,Al-Hasani,نادية Al-Hasani,N/A,Male,ناديةalhasani708@example.com.com,+967798003834,Ibb ,اليمن,2022-11-24,"Dec 27, 2024",3,556585 YER,Electro,✔️,,"Street 60, Sanaa"
+1249,,,Noor,,Nasser,,N/A,ذكر,noornasser70@yahoo.com.com,+967777595788,Ibb,Republic of Yemen,2024-15-40,2023-01-05,999,$322.99,Sports,n, ,Ibb City
+1190,,,,Laila,Fahd,Laila Fahd,63,Male,lailafahd88@example.com,+967758316409,Taiz,اليمن,2023-02-19,"Mar 20, 2022",3,1495.63 ,Beauty,No,,Shibam/ Hadhramaut
+1392,,,,Adel,Al-Balushi,Adel Al-Balushi,33,ذكر,adelalbalushi444@example.com.com,+967706693632,Ib,Yemen,2020-04-18T00:00:00Z,24/03/2023,1,207500 YER,sports ,1,??,Shibam/ Hadhramaut
+1071,,Yahya,,,Kareem,,-5,N/A,yahyakareem532@gmail.com,+967743627409,Amran,Republic of Yemen,2025-05-13,02-11-2025,20,1158.55 USD,Sport,y,🙂,Taiz - Hawban
+1729,,,,Hassan,AbuBakr,,N/A,F,hassanabubakr664@yah00.c0m.com,+96770743859,Mokalla,Republic of Yemen,2020-08-02T00:00:00Z,01-13-2020,5,839.44 USD,Groceries,✔️,غير متاح,Aden-Khor Maksar
+1534,,,Adel,,AL-Hakim,Adel AL-Hakim,ثلاثين,Male,adelalhakim37@gmail.com,+967778213929,Aden,,10/12/2024,2025-01-14T00:00:00Z,10,805.5 USD,sports ,❌,,
+1930,,,سامي,,Qasem,سامي Qasem,61,N/A,ساميqasem607@outlookcom,+967713859021,Dhamar,اليمن,2025-05-01,07-04-2023,3,320.72 USD,Beuaty,✔️,غير متاح,Marib ١٦ يوليو
+1651,Laila,,,,Qasem,Laila Qasem,41,أنثى,lailaqasem346@example.c0m,+967777367064,Adeen,,10/08/2021,2020-02-05T00:00:00Z,50,$1270.69,Beauti,1,—,"Street 60, Sanaa"
+1670,,كريم,,,Al-Masri,,N/A,Male,كريمalmasri737@yahoo.com,+967700056964,San3a,Republic of Yemen,"Oct 19, 2021",07-12-2020,999,$250.45,Clothng,y,🙂,Aden-Khor Maksar
+1220,,,,سامي,Fahd,سامي Fahd,ثلاثون,ذكر,ساميfahd271@h0tmail.c0m,967715568500,Dhamar,Republic of Yemen,02 September 2022,2024-15-40,3,1059.15 USD,Clothing,✔️,??,"Street 60, Sanaa"
+1234,,,,Ali,Al-Balushi,Ali Al-Balushi,57,Male,alialbalushi313@gmailcom,+967761643898,Sanaaa,اليمن,07 August 2022,25 November 2024,2,557.2💲,Electronics,No,??,
+1415,,نور,,,Al-Mutairi,نور Al-Mutairi,18,ذكر,نورalmutairi676@hotmail.com,+967787648351,Aadin,Republic of Yemen,"Mar 10, 2023",08/09/2024,2,14180 YER,Electronics,n,🙂,Marib ١٦ يوليو
+1289,,,,مها,Al-Mutairi,,18,أنثى,مهاalmutairi662@outlook.com.com,+967722228439,Hodeidah,,2023-08-14,2023-02-19,50,568515 YER,Home&Kitchen,FALSE,🙂,Marib ١٦ يوليو
+1793,,,,Adel,Saeed,Adel Saeed,16,Female,adelsaeed712@example.com,+967707528345,Sanaa,Yemen,02/05/2023,10/06/2024,10,-107.44,Toys,✔️,,"Street 60, Sanaa"
+1665,,,Mona,,AL-Hakim,Mona AL-Hakim,999,N/A,monaalhakim951@gmail.com,+967734901404,Aden,اليمن,2025-04-23T00:00:00Z,12-30-2021,999,free,Home,0,,Marib ١٦ يوليو
+1367,,Maha,,,AL-Hakim,Maha AL-Hakim,54,Male,mahaalhakim207@hotmail.com,+967704344197 ext 20,Shibm,Yemen,2024-15-40,2022-09-17,5,$464.64,Clothng,1,لا يوجد,Taiz - Hawban
+1515,,,هدى,,Nasser,,61,Female,هدىnasser822@hotmail.com,+9677-20403362,Shibam,اليمن,"Nov 20, 2020",07-11-2023,4,-1355.72,Sport,TRUE,🙂,"Hadda, Sana'a"
+1658,,,,Osama,AL-Hakim,Osama AL-Hakim,-5,N/A,osamaalhakim544@hotmail.com,+967766039568,Taiz ,Yemen,2023-12-12,"Feb 05, 2020",2,1289.46 USD,Boks,1,??,
+1586,,Omar,,,Al-Yemeni,Omar Al-Yemeni,N/A,Male,omaralyemeni665@hotmail.com,+967794046021,Sanaaa,اليمن,23 March 2021,2020-09-16,100,742250 YER,Books,❌,N/A,Ibb City
+1788,,,أسامة,,Nasser,,52,N/A,أسامةnasser412@gmail.com,+967788486477,Sanaaa,,2020-12-21,03 January 2023,4,free,Beauti,n,—,Taiz - Hawban
+1104,حسن,,,,AL-Hakim,,26,F,حسنalhakim982@@0utl00k.c0m,+96779242123,Hodaydah,YE,2024-15-40,2021-07-15,5,559.34 USD,Grocery,Yes,??,
+1732,,,Hussain,,Qasem,Hussain Qasem,61,F,hussainqasem545@example.com,+967760921858,Mukalla,اليمن,2021-03-17,05-23-2022,15,1197.34 USD,Grocery,TRUE,🙂,Shibam/ Hadhramaut
+1334,,,,عمر,Al-Yemeni,عمر Al-Yemeni,40,Male,عمرalyemeni734@hotmail.com,+967798335705,Sanaa,YE,10-20-2024,13/03/2022,100,free,Toys,n,??,Ibb City
+1663,,,رامي,,Mahdi,,N/A,F,راميmahdi706@yahoo.com,+967789889840,Shibam,Yemen,"Aug 01, 2025",2024-07-10,999,398.01💲,Sport,TRUE,,Taiz - Hawban
+1105,أسامة,,,,Kareem,أسامة Kareem,24,ذكر,أسامةkareem456yahoo.com,+967793361463,Amran,YE,2022-09-05,2022-02-23,1,$552.92,Toys,TRUE, ,"Hadda, Sana'a"
+1129,,,هدى,,AL-Hakim,هدى AL-Hakim,47,N/A,هدىalhakim234@gmail.com.com,+967799820897,Ibb ,اليمن,"May 23, 2023",01-19-2021,10,-1139.84,Electrnics,✔️, ,"Hadda, Sana'a"
+1730,,,,Hussain,Al-Shami,Hussain Al-Shami,34,أنثى,hussainalshami849@outlook.com,+967788161045,Hodeidah,اليمن,02/04/2020,"May 29, 2021",2,free,Toys,y,—,"Hadda, Sana'a"
+1564,,,,Osama,AbuBakr,Osama AbuBakr,N/A,M,osamaabubakr426@yahoo.com,+967732932467,Aadin,Republic of Yemen,2022-02-05,2024-15-40,100,119.49 usd,Sports,Yes,🙂,"Hadda, Sana'a"
+1931,أسامة,,,,Al-Masri,أسامة Al-Masri,N/A,Female,أسامةalmasri605@hotmail.com,+967782666190,Shbam,Yemen,2022-04-30,28/10/2024,20,$591.99,Sport,FALSE,🙂,"Hadda, Sana'a"
+1242,,,,منى,Al-Balushi,منى Al-Balushi,999,F,منىalbalushi602@0utl00k.c0m,+967719278938 ext 70,Mukala,Republic of Yemen,2024-15-40,24 April 2023,1,$959.11,Clothing,✔️,🙂,Aden-Khor Maksar
+1775,,,Rami,,Al-Shami,Rami Al-Shami,44,N/A,ramialshami874@example.com,+967715050502,Aadin,Republic of Yemen,04/04/2023,2024-15-40,15,$435.85,Clothes,Yes,غير متاح,Taiz - Hawban
+1007,,,,Huda,Mahdi,Huda Mahdi,53,ذكر,hudamahdi8yahoo.com,967784705205,Sanaa,Republic of Yemen,05-25-2020,"Jul 24, 2021",3,542860 YER,Toyz,0,N/A,Ibb City
+1620,,حسين,,,Al-Mutairi,حسين Al-Mutairi,-5,N/A,حسينalmutairi68@gmail.c0m,+967707514347,Hodeidah,,2020-05-29T00:00:00Z,2021-10-20,10,1294.69💲,Sports,1, ,"Street 60, Sanaa"
+1404,,عمّار,,,Al-Masri,,61,N/A,عمارalmasri781@yahoo.com,967752872219,Mokalla,اليمن,05-25-2025,2023-09-11,999,free,Clothing,n,غير متاح,Shibam/ Hadhramaut
+1782,,,حسين,,Al-Yemeni,,55,أنثى,حسينalyemeni171@example.com,+967759766468,Marib,YE,2023-02-21T00:00:00Z,03-08-2025,3,1184.5 USD,Home,✔️,لا يوجد,"Street 60, Sanaa"
+1550,,حسين,,,Qasem,حسين Qasem,N/A,F,حسينqasem75@example.com,+967733160881,Marib,YE,22/08/2024,02 May 2020,0,1171.5 usd,Home,1,🙂,Taiz - Hawban
+1626,,,,رامي,Fahd,رامي Fahd,999,N/A,راميfahd118@example.com,+967723785610,Amrn,Yemen,24/11/2021,03-16-2024,999,$1178.95,Toys,1,—,Ibb City
+1627,,,,Hassan,Kareem,Hassan Kareem,N/A,Female,hassankareem3@gmail.com,967719277622,Taiz ,YE,12/07/2023,2023-10-12,10,-990.18,Home,✔️,🙂,"Hadda, Sana'a"
+1062,,Hussain,,,Nasser,Hussain Nasser,ثلاثون,Male,hussainnasser512@gmail.com,+9677-75386435,Dhamer,YE,07/06/2023,2024-15-40,3,$1279.61,Sports,No,غير متاح,
+1527,,,كريم,,Qasem,كريم Qasem,ثلاثون,M,كريمqasem65example.com,+967749661702,Marib,YE,2025-02-06T00:00:00Z,"Oct 02, 2021",15,833.61💲,Home,FALSE, ,
+1446,,Salem,,,Al-Yemeni,Salem Al-Yemeni,58,أنثى,salemalyemeni479@yahoo.com,+967749966944,San3a,Republic of Yemen,2023-12-07,2022-01-04T00:00:00Z,0,$714.56,Groceries,TRUE,غير متاح,
+1063,,,دينا,,Saeed,,N/A,أنثى,ديناsaeed521@yahoo.com,+967726975128,Dhamar,Yemen,"Jan 09, 2022",01-25-2022,20,$1326.66,Toys,0,لا يوجد,Shibam/ Hadhramaut
+1038,,,Dina,,AbuBakr,,999,M,dinaabubakr303@outlook.com,+967745461591,Aden,YE,2024-15-40,"Oct 27, 2024",100,free,Beauti,No,??,"Street 60, Sanaa"
+1099,,,Omar,,Qasem,Omar Qasem,24,ذكر,omarqasem499@@outlook.com,+96779307099,Taiz ,,12-07-2020,2020-10-14,15,1298.62 ,Boks,TRUE,N/A,Shibam/ Hadhramaut
+1669,,علي,,,Saeed,علي Saeed,ثلاثون,ذكر,عليsaeed141@gmail.com,+967753041305,Mukala,اليمن,"May 17, 2023",2022-05-20,1,$113.09,Electro,❌,N/A,
+1166,,,عادل,,Nasser,عادل Nasser,-5,N/A,عادلnasser450yahoo.com,+967788165507,Ibb,Yemen,"May 24, 2024","Nov 22, 2022",50,$56.5,Electronics,TRUE,—,
+1691,,Huda,,,Mahdi,Huda Mahdi,16,N/A,hudamahdi143@example.com,+967761872428,Aden,اليمن,09-23-2022,2023-12-17,999,$446.95,Electro,No,لا يوجد,Marib ١٦ يوليو
+1892,فرح,,,,Al-Balushi,فرح Al-Balushi,46,Male,فرحalbalushi572@0utl00k.c0m,+967731949215,Shibam,Republic of Yemen,"Dec 13, 2020",18/06/2024,100,1092.57 USD,Sports,y,,Aden-Khor Maksar
+1551,,,,يحيى,Mahdi,,54,ذكر,يحيىmahdi77@hotmail.com,+967704149208,Taiz,Yemen,26/01/2022,07-29-2021,5,804.1 USD,Books,0,لا يوجد,Ibb City
+1741,,,,Maha,Kareem,Maha Kareem,-5,ذكر,mahakareem210@h0tmail.c0m,+9677-24637969,Taiz,Yemen,23/10/2024,09-26-2021,2,313.85 USD,Books,FALSE,🙂,Shibam/ Hadhramaut
+1401,,,,دينا,Al-Balushi,,ثلاثون,M,ديناalbalushi960hotmail.com,+967765089577,Aden,Yemen,"Nov 09, 2020",09-04-2020,3,711.93 USD,Boks,1,,"Hadda, Sana'a"
+1835,,ليلى,,,AbuBakr,ليلى AbuBakr,18,ذكر,ليلىabubakr161@yahoo.com,+967725827317 ext 32,Taiz,YE,2022-01-02,11 November 2020,100,517.72💲,Electro,❌,N/A,
+1603,,,عادل,,Al-Hasani,,25,F,عادلalhasani242@outlook.com,+967736159501,Marib ,Yemen,19/01/2022,14 December 2020,10,-829.93,Sports,Yes,??,Taiz - Hawban
+1013,يحيى,,,,Saeed,يحيى Saeed,24,Male,يحيىsaeed956@hotmail.com,+967705354599,Ibb,Yemen,25 December 2021,2024-12-15T00:00:00Z,50,-1388.83,Clothing,TRUE,??,"Street 60, Sanaa"
+1881,,Adel,,,Kareem,Adel Kareem,62,ذكر,adelkareem440@gmail.com,+967701075659,Sanaa,YE,2023-04-16,2024-15-40,0,357.79💲,Home,TRUE,,
+1626,,,,رامي,Fahd,رامي Fahd,999,N/A,راميfahd118@@example.com,+96772378561,Amrn,Yemen,24/11/2021,03-16-2024,999,$1178.95,Toys,1,—,Ibb City
+1440,Ammar,,,,AbuBakr,Ammar AbuBakr,53,M,ammarabubakr378@h0tmail.c0m,+967767483781,San3a,Republic of Yemen,08-07-2023,2024-15-40,999,938.84 USD,Electrnics,0,🙂,Ibb City
+1287,,,,رامي,Al-Balushi,,999,Male,راميalbalushi34@yahoo.com,+967775031292,Amrn,Yemen,04/09/2020,2021-08-16,2,$459.12,Books,0,,Aden-Khor Maksar
+1145,,,ليلى,,Saeed,ليلى Saeed,24,N/A,ليلىsaeed626@0utl00kc0m,+967716206227,Dhamar,YE,07/01/2024,03-30-2024,100,884.24💲,Boks,0,لا يوجد,Aden-Khor Maksar
+1679,,,علي,,AbuBakr,,32,N/A,عليabubakr436yahoo.com,+9677-98038918,Ibb,,29/05/2021,2024-04-04T00:00:00Z,5,520.21 USD,Toys,✔️,,Ibb City
+1284,,,حسين,,AL-Hakim,,999,ذكر,حسينalhakim96@@example.com,+96774190980,Taiz ,Yemen,2020-02-27T00:00:00Z,"Jan 10, 2023",3,457.65💲,Groceries,Yes,غير متاح,
+1414,,,,Karim,Kareem,,N/A,N/A,karimkareem976@gmail.com,+96779099552,Shbam,اليمن,"May 18, 2022",09 March 2023,4,$573.48,Clothes,TRUE,,
+1737,,,Maha,,Fahd,,30,M,mahafahd811@hotmail.com,+9677-82139466,Shibam,,15 May 2021,2021-05-11T00:00:00Z,4,677.71 USD,Books,1,,"Street 60, Sanaa"
+1690,,,,فرح,Al-Shami,فرح Al-Shami,عشرون,F,فرحalshami677@example.com,967782458705,Shibam,اليمن,04/01/2021,2024-09-24,15,37.5 usd,Clothing,Yes,—,Aden-Khor Maksar
+1478,,,,Salem,Al-Mutairi,Salem Al-Mutairi,-5,F,salemalmutairi93@yahoo.com,+967748299387,Dhamar,Yemen,15/01/2020,05-10-2022,1,1418.73 USD,Beuaty,y,N/A,"Hadda, Sana'a"
+1841,,,,علي,Al-Yemeni,علي Al-Yemeni,ثلاثين,Female,عليalyemeni776@yahoocom,+967779130447,Aden,Republic of Yemen,"Nov 22, 2024",2020-04-27,15,-999.1,Clothng,Yes,لا يوجد,
+1026,,عمّار,,,Al-Shami,عمّار Al-Shami,64,ذكر,عمارalshami103@example.com,+967739761527 ext 32,Mukalla,YE,2021-07-15,"Apr 21, 2020",999,free,Electro,Yes,,Ibb City
+1590,Ali,,,,Mahdi,Ali Mahdi,أربعون,Female,alimahdi987@hotmail.com,+967721536347,Taiz,Yemen,18/05/2024,22/09/2022,20,700565 YER,Home,✔️,,"Hadda, Sana'a"
+1082,,Yahya,,,Al-Masri,Yahya Al-Masri,53,أنثى,yahyaalmasri438@yahoo.com,+967706292676,Ma'rib,,"Oct 14, 2021",2022-04-16,10,$808.05,Beauty,y, ,Ibb City
+1362,,يحيى,,,Al-Hasani,,N/A,F,يحيىalhasani438@gmail.c0m,+9677-37376435,Taiz,YE,20/04/2024,10-15-2021,15,-622.38,Beauti,TRUE,N/A,Shibam/ Hadhramaut
+1134,,عمّار,,,Hamad,عمّار Hamad,N/A,أنثى,عمارhamad188@example.com,+967745047826,Ibb,Republic of Yemen,11 May 2022,09/11/2021,50,1277.19 USD,Groceries,0,N/A,Marib ١٦ يوليو
+1002,,,Adel,,Al-Mutairi,Adel Al-Mutairi,999,أنثى,adelalmutairi997@outlook.com,+967710576383,Marib ,,28 January 2021,"Apr 03, 2020",4,free,Beuaty,y,🙂,
+1705,,Yahya,,,Al-Balushi,Yahya Al-Balushi,53,أنثى,yahyaalbalushi22hotmail.com,+967765870908,Taiz ,Republic of Yemen,2021-11-02,"Nov 25, 2020",0,$320.74,Books,TRUE,??,Aden-Khor Maksar
+1020,,,,Salem,Hamad,,-5,Male,salemhamad7@example.com,+967740079111,Amrn,,10 March 2024,"Jun 26, 2024",3,205610 YER,Toys,n,??,Aden-Khor Maksar
+1030,Nadia,,,,Nasser,Nadia Nasser,18,N/A,nadianasser668@yahoo.com,+9677-37333543,Dhamar,Yemen,20/08/2022,13/11/2021,1,496.38 usd,Clothng,1,لا يوجد,"Street 60, Sanaa"
+1335,عادل,,,,Kareem,عادل Kareem,ثلاثون,أنثى,عادلkareem135@example.com,+967777897778,Hodeidah,اليمن,2023-09-02,10-08-2020,15,219.37 USD,Beauty,Yes,غير متاح,"Hadda, Sana'a"
+1502,,عمر,,,Al-Hasani,عمر Al-Hasani,28,ذكر,عمرalhasani943@yahoo.com,+967761024383,Amran,اليمن,2025-04-17,2023-02-09,3,361.08 USD,Clothes,1,,
+1916,,,,Hussain,AbuBakr,,-5,Male,hussainabubakr4@0utl00k.c0m,+967721684479,Aden,اليمن,"Mar 02, 2023",2023-08-15T00:00:00Z,4,150.58 usd,Clothng,y,🙂,Shibam/ Hadhramaut
+1584,,,حسين,,Saeed,حسين Saeed,17,Male,حسينsaeed729@hotmail.com.com,+967718444834,Aadin,Republic of Yemen,2020-08-20,25 June 2021,5,275.97 usd,Groceries,FALSE,,
+1351,,فرح,,,Nasser,,ثلاثون,Female,فرحnasser40@gmail.c0m,+967725793612,Shibam,YE,2020-07-05T00:00:00Z,02-17-2022,4,-1470.24,Toys,0,,Marib ١٦ يوليو
+1084,,Ali,,,Al-Shami,Ali Al-Shami,-5,F,alialshami721@yahoo.com,+967732122457,Ma'rib,اليمن,"Dec 28, 2022",23/09/2021,20,700.34 usd,sports ,0,غير متاح,Taiz - Hawban
+1496,,,Osama,,Al-Hasani,Osama Al-Hasani,60,Female,osamaalhasani99@example.com,+967768109300,Aden,,11 April 2021,09 January 2024,20,337.89💲,Electronics,0,🙂,Ibb City
+1331,,,,Hussain,Al-Yemeni,Hussain Al-Yemeni,58,ذكر,hussainalyemeni175@yahoo.com,+967788549488,Sanaa,YE,2024-15-40,22/01/2025,4,388.3 USD,Groceries,TRUE,لا يوجد,Ibb City
+1054,,,Osama,,Mahdi,,31,M,osamamahdi199@outlook.com,+967776560394,Hodeidah,اليمن,10-26-2022,2025-06-01,3,209.75💲,Sports,n,لا يوجد,"Hadda, Sana'a"
+1950,,Mona,,,Al-Shami,Mona Al-Shami,18,Male,monaalshami455@outlook.com,+967729886356,Hodeidah,,"Jan 14, 2025",13/10/2020,100,$422.33,Toys,❌, ,Shibam/ Hadhramaut
+1174,,حسين,,,Al-Mutairi,حسين Al-Mutairi,خمسة وعشرون,ذكر,حسينalmutairi456@outlook.com,+967748743159,Dhamar,اليمن,2020-12-08,2020-02-17,3,-1410.8,Electro,FALSE, ,Shibam/ Hadhramaut
+1437,,Dina,,,AbuBakr,Dina AbuBakr,34,N/A,dinaabubakr314@outlook.com,+967754125762,Ibb,Yemen,2023-04-28,05/02/2024,2,155.73 USD,Toyz,1,غير متاح,
+1489,منى,,,,Qasem,,N/A,M,منىqasem913@gmail.com,+967784140870,Dhamar,Republic of Yemen,04-05-2021,2024-15-40,50,free,Sports,1,??,"Street 60, Sanaa"
+1571,,,,يحيى,Kareem,يحيى Kareem,35,Female,يحيىkareem504@outlook.com,+967753196481,Ibb,Republic of Yemen,"May 13, 2021",03/12/2020,50,566.83 USD,Groceries,No,,Aden-Khor Maksar
+1810,,,Maha,,Al-Shami,,-5,M,mahaalshami451@yahoo.com,+967729361875,Sanaa,Yemen,2023-06-27,2021-04-29,15,-1198.33,sports ,y,🙂,Aden-Khor Maksar
+1870,,Yahya,,,AL-Hakim,,47,F,yahyaalhakim820@outlook.com.com,+967735033347,Adeen,,2024-15-40,05-09-2024,0,1286.32 ,Clothing,Yes,—,Ibb City
+1587,,حسن,,,Kareem,حسن Kareem,999,M,حسنkareem998@@h0tmail.c0m,+9677776223,Aden,اليمن,"Jun 06, 2021",2022-10-16,1,144385 YER,Clothing,❌, ,"Hadda, Sana'a"
+1467,,حسين,,,AbuBakr,حسين AbuBakr,53,N/A,حسينabubakr101@example.com,+967706856217,Ta'izz,اليمن,08-26-2020,2022-09-01,20,898.44 ,Electronics,❌,??,"Hadda, Sana'a"
+1895,,سامي,,,Al-Yemeni,,-5,M,ساميalyemeni104@0utl00kc0m,+967773558381,Shbam,Yemen,2023-09-14T00:00:00Z,01/08/2020,4,510.8 ,Electronics,No, ,Ibb City
+1754,,,,Yahya,Al-Masri,Yahya Al-Masri,64,Female,yahyaalmasri78@@gmail.com,+96773479043,Mukalla,Republic of Yemen,2020-07-17,2024-01-22,100,638685 YER,Beauty,TRUE,—,"Hadda, Sana'a"
+1424,Noor,,,,Nasser,Noor Nasser,29,ذكر,noornasser29@example.com,+967705334488,Ibb,Yemen,2022-09-27T00:00:00Z,22/02/2020,4,free,Home&Kitchen,TRUE,🙂,
+1932,,Ali,,,Mahdi,Ali Mahdi,26,N/A,alimahdi281@gmail.com,+967756856278,Sanaaa,,2025-01-09,07/02/2024,3,$1468.87,Beuaty,FALSE,,Ibb City
+1150,,,Sami,,Al-Yemeni,Sami Al-Yemeni,37,F,samialyemeni951@yah00.c0m,+967706825701,Hodaydah,اليمن,"Jun 05, 2024",2022-01-03,999,331.89 USD,Groceries,✔️, ,Shibam/ Hadhramaut
+1428,,,,عمر,Al-Hasani,,47,ذكر,عمرalhasani30@@outlook.com,+967768113806 ext 6,Marib,Republic of Yemen,14/10/2023,12 March 2022,10,1368.77 USD,Beauty,n,,
+1219,,,Farah,,Al-Mutairi,Farah Al-Mutairi,32,Male,farahalmutairi932@gmail.com,+967720285078,Taiz,Republic of Yemen,21 May 2024,2022-09-20,20,515.91 usd,Clothing,❌, ,Ibb City
+1914,,,,كريم,Al-Hasani,كريم Al-Hasani,عشرون,M,كريمalhasani375@example.com,+967721497245,Adeen,اليمن,2021-04-23,2024-15-40,999,59.02 USD,Groceries,n,لا يوجد,
+1495,,أسامة,,,Al-Shami,,34,Female,أسامةalshami495@gmail.com,+967755636716,Ta'izz,اليمن,2021-01-16T00:00:00Z,04/04/2023,50,1468.75 usd,sports ,n,,Shibam/ Hadhramaut
+1640,,Osama,,,Nasser,Osama Nasser,عشرون,N/A,osamanasser71@hotmail.com,+967743483402,Ibb,اليمن,11 February 2023,2023-10-28,4,780.91 USD,Beuaty,❌,🙂,Aden-Khor Maksar
+1465,,,,رامي,Qasem,رامي Qasem,-5,M,راميqasem230@yahoocom,+967781690443,Ta'izz,Republic of Yemen,10-18-2022,"Feb 12, 2025",0,1269.0💲,Home&Kitchen,FALSE,N/A,
+1144,Dina,,,,AL-Hakim,,ثلاثين,ذكر,dinaalhakim468@yahoo.com,+967748767001,Dhamer,Republic of Yemen,21 February 2023,05-13-2023,100,680.17 USD,Beauty,Yes,غير متاح,
+1127,,,,كريم,Nasser,كريم Nasser,53,N/A,كريمnasser577@gmail.com,+967738398732,Amrn,Republic of Yemen,"Feb 23, 2022","Mar 17, 2023",0,$605.95,Sport,1,,Shibam/ Hadhramaut
+1153,Maha,,,,AL-Hakim,Maha AL-Hakim,20,ذكر,mahaalhakim418@yahoo.com,+967784586329,Amran,Yemen,2022-12-31,"Jan 15, 2024",999,1052.07 ,Groceries,y,,"Hadda, Sana'a"
+1239,,Ammar,,,Hamad,Ammar Hamad,-5,ذكر,ammarhamad379@yahoocom,+967775495759,Marib ,YE,02-02-2022,2025-06-20,4,$39.83,Grocery,0,غير متاح,Aden-Khor Maksar
+1593,,Hussain,,,Al-Mutairi,,42,ذكر,hussainalmutairi562@gmail.c0m,+967718216197 ext 37,Aden,Yemen,2021-06-09,04-18-2023,4,1334.98 ,Electro,n,N/A,"Hadda, Sana'a"
+1630,,,,أسامة,AbuBakr,أسامة AbuBakr,58,Female,أسامةabubakr463@gmail.com,+967710467889,Dhamar,اليمن,06-04-2023,02-26-2022,50,656.11 ,Clothing,TRUE,غير متاح,Marib ١٦ يوليو
+1536,,,Osama,,Nasser,Osama Nasser,27,N/A,osamanasser970@hotmail.com,+967796632640,Taiz ,اليمن,"Sep 10, 2022",07 August 2021,100,374.66 usd,Electrnics,Yes,,"Street 60, Sanaa"
+1836,,,,Hassan,Al-Shami,,999,M,hassanalshami774@yahoo.com,+967725870212,Ibb,اليمن,2025-02-25,2022-05-23,20,$847.59,Sport,FALSE,—,Aden-Khor Maksar
+1248,سامي,,,,Al-Balushi,,N/A,Male,ساميalbalushi813@yah00.c0m,967779614758,Hodeidah,Yemen,15/05/2020,22 January 2020,1,free,Grocery,n,,"Hadda, Sana'a"
+1574,,عادل,,,Kareem,,ثلاثون,Female,عادلkareem1590utl00k.c0m,+967707885034,Aden,اليمن,2020-09-15,30/05/2020,5,-869.96,Beuaty,1,—,Marib ١٦ يوليو
+1109,,أسامة,,,AL-Hakim,أسامة AL-Hakim,54,Male,أسامةalhakim674@hotmail.com,967716031369,Sanaa,YE,2024-15-40,12-07-2022,999,559.37 USD,Clothng,No,,
+1384,,,,فرح,Al-Yemeni,,ثلاثين,M,فرحalyemeni185@0utl00k.c0m,+967757631320,Aden,YE,07/09/2023,24 October 2020,1,$1033.22,Clothes,0,غير متاح,Taiz - Hawban
+1338,,,,دينا,Fahd,,57,Male,ديناfahd920@yahoo.com.com,+967780410190,Dhamar,Republic of Yemen,2020-09-08,23/03/2023,2,$387.0,Electro,No,لا يوجد,
+1928,Noor,,,,Qasem,Noor Qasem,43,N/A,noorqasem485@outlook.com,+96773254819,Marib,YE,06-27-2023,20/04/2021,1,268.4 USD,Toys,n,غير متاح,"Hadda, Sana'a"
+1605,,Osama,,,Saeed,,20,F,osamasaeed690hotmail.com,+967793502047,Taiz ,,"Mar 16, 2023",27 September 2023,10,33.51 USD,sports ,TRUE,غير متاح,Marib ١٦ يوليو
+1045,,,حسن,,Al-Yemeni,حسن Al-Yemeni,58,F,حسنalyemeni359@yahoo.com,+9677-49333209,Ibb,اليمن,"Sep 26, 2024",20 April 2024,50,-836.22,Sport,y,,Aden-Khor Maksar
+1268,,Maha,,,AbuBakr,Maha AbuBakr,ثلاثين,أنثى,mahaabubakr517@@gmail.c0m,+96774060184,Adeen,,"Mar 25, 2020",2021-06-17,15,free,Home,✔️,??,Aden-Khor Maksar
+1406,,Mona,,,Kareem,Mona Kareem,32,F,monakareem231@outlook.com,+967721755295,Ibb,Yemen,2023-04-07,"May 19, 2025",3,$212.99,Toys,❌,لا يوجد,"Hadda, Sana'a"
+1758,دينا,,,,Al-Shami,دينا Al-Shami,52,N/A,ديناalshami884@gmail.c0m,+967720592253,Shibam,,"Jun 23, 2025","Mar 24, 2023",1,-771.75,Electronics,Yes,N/A,Shibam/ Hadhramaut
+1507,,Mona,,,Qasem,Mona Qasem,47,Male,monaqasem172@yahoo.com,+967734426734,Ma'rib,Republic of Yemen,03/01/2023,"Oct 18, 2024",1,593.87💲,Clothes,No,لا يوجد,Ibb City
+1048,,,Osama,,Saeed,,17,F,osamasaeed590@@gmail.com,+96775428072,Aden,اليمن,2024-15-40,17 December 2020,50,517595 YER,Toys,No,N/A,Shibam/ Hadhramaut
+1845,,Salem,,,Saeed,Salem Saeed,21,ذكر,salemsaeed6@yahoo.com,+967756354268,Adeen,اليمن,"Sep 22, 2022",18/10/2021,10,$1028.42,Electronics,0,??,Aden-Khor Maksar
+1169,,,Hussain,,Kareem,,38,Female,hussainkareem970@example.com,+967725523849,Ibb,Republic of Yemen,27/02/2021,05/09/2024,50,1168.96 USD,Groceries,0,,Marib ١٦ يوليو
+1138,كريم,,,,AL-Hakim,كريم AL-Hakim,أربعون,F,كريمalhakim259@0utl00k.c0m,+967720552371 ext 97,Hodaydah,اليمن,2023-09-17,01/12/2022,50,-629.69,Home&Kitchen,❌,—,
+1423,Rami,,,,Al-Hasani,,43,M,ramialhasani776@hotmailcom,967719219517,Ta'izz,اليمن,29/11/2022,"Dec 06, 2024",1,250.47 USD,Sports,0,N/A,Aden-Khor Maksar
+1221,,,Mona,,Kareem,Mona Kareem,50,أنثى,monakareem443@hotmail.com,+967787518806,Hodeidah,Yemen,"Jun 06, 2021",03-12-2022,100,-1102.13,Beauty,✔️,غير متاح,Aden-Khor Maksar
+1680,,,عمّار,,Al-Hasani,عمّار Al-Hasani,58,ذكر,عمارalhasani900@yahoo.com,967736017965,Amrn,Republic of Yemen,"Sep 17, 2021","Aug 07, 2021",5,-1305.13,Electro,No, ,Taiz - Hawban
+1226,,,عمر,,Al-Masri,,28,Female,عمرalmasri738@gmail.com,+967732008932,Mukalla,Republic of Yemen,10-20-2022,04 September 2024,0,$86.44,Electrnics,1,—,Taiz - Hawban
+1455,,,نادية,,Al-Yemeni,نادية Al-Yemeni,N/A,أنثى,ناديةalyemeni485@gmail.com,+96775864585,Taiz ,Republic of Yemen,"Oct 24, 2022",23/05/2023,2,-410.84,Electronics,1, ,
+1520,,,,مها,Al-Hasani,مها Al-Hasani,-5,أنثى,مهاalhasani501@hotmail.com,+967711181158,Snnaa,Republic of Yemen,10-30-2024,2020-08-20,2,162.81💲,Home,No, ,Taiz - Hawban
+1806,Yahya,,,,Al-Yemeni,,21,أنثى,yahyaalyemeni142@example.com,+967768899184,Hodaydah,Yemen,2024-15-40,2022-03-11,20,1331.15 USD,Home,TRUE,🙂,Taiz - Hawban
+1628,,عادل,,,Nasser,عادل Nasser,N/A,Female,عادلnasser143@gmail.com,+967753409319,San3a,,04-24-2023,28/10/2023,10,813.93 ,Electrnics,TRUE, ,"Street 60, Sanaa"
+1580,Ammar,,,,Al-Hasani,Ammar Al-Hasani,-5,أنثى,ammaralhasani79@example.com,+967716299519,Ibb,Yemen,13 May 2024,2024-15-40,2,$678.31,Sports,✔️,—,Ibb City
+1356,,,Yahya,,AbuBakr,Yahya AbuBakr,N/A,أنثى,yahyaabubakr216@yahoo.com,+967700187899,Marib ,Republic of Yemen,2024-15-40,12-15-2024,999,$1347.76,Electronics,Yes,غير متاح,Taiz - Hawban
+1734,Ammar,,,,Al-Mutairi,Ammar Al-Mutairi,40,M,ammaralmutairi468@hotmail.com,+967738130237,Sanaaa,YE,2024-15-40,08/08/2022,4,572185 YER,Books,❌,🙂,Ibb City
+1137,,,Hassan,,Al-Yemeni,Hassan Al-Yemeni,43,أنثى,hassanalyemeni924@yahoo.com,+9677-25290114,Ma'rib,Yemen,12/04/2021,2025-07-10,999,$758.19,Electronics,1,,Marib ١٦ يوليو
+1744,,,Mona,,Fahd,,N/A,Female,monafahd157@yah00.c0m,967731376497,Marib,اليمن,2024-15-40,17/03/2021,0,331.14 USD,Sports,0,—,"Hadda, Sana'a"
+1813,سالم,,,,Al-Yemeni,سالم Al-Yemeni,N/A,F,سالمalyemeni114@examplecom,+967745134525,Hodeidah,,20 February 2024,01/12/2020,50,28.24💲,Books,y,—,"Hadda, Sana'a"
+1717,,سامي,,,Qasem,,N/A,أنثى,ساميqasem390@example.com,+967726979534,Adeen,Republic of Yemen,04-23-2025,2025-05-15,5,-548.59,Beauty,y,N/A,"Street 60, Sanaa"
+1867,,,,Mona,AbuBakr,,53,ذكر,monaabubakr755@yahoo.com,+967798517961,Mukalla,اليمن,2024-15-40,02-12-2023,999,458675 YER,Toys,Yes,,"Hadda, Sana'a"
+1829,,فرح,,,Al-Yemeni,فرح Al-Yemeni,999,أنثى,فرحalyemeni212@yahoocom,+9677-94780071,Adeen,اليمن,2020-07-30,2020-06-02T00:00:00Z,5,-736.42,Boks,No,??,Aden-Khor Maksar
+1777,,,سامي,,Qasem,سامي Qasem,60,M,ساميqasem677@outlook.com,+967743947932,Mukalla,Yemen,07-26-2020,2024-11-03,10,-284.02,Toys,0,—,Ibb City
+1906,,,,Yahya,AbuBakr,,42,ذكر,yahyaabubakr24@example.com,+967720503442 ext 68,Ib,اليمن,08-31-2020,2024-15-40,0,free,Electronics,Yes,??,
+1294,,,Farah,,Fahd,,أربعون,M,farahfahd330@yahoo.com,+967761713222,Taiz,Yemen,05-31-2023,2025-01-20,2,671580 YER,Beuaty,✔️,—,"Hadda, Sana'a"
+1898,Dina,,,,Al-Shami,,28,F,dinaalshami557gmail.c0m,+967718885625,Taiz,Yemen,07-21-2020,2024-15-40,999,380540 YER,Beauti,0,لا يوجد,Shibam/ Hadhramaut
+1865,Sami,,,,Al-Yemeni,,N/A,N/A,samialyemeni995@hotmail.com,+967753701561,Mukalla,,2020-10-27,25 November 2024,15,free,Toys,1, ,Taiz - Hawban
+1011,,,,Hussain,AL-Hakim,Hussain AL-Hakim,50,Female,hussainalhakim956@example.com,+967709233013,Taiz,اليمن,09-03-2024,"Sep 11, 2021",100,501315 YER,Groceries,TRUE,,"Hadda, Sana'a"
+1915,,ليلى,,,Al-Masri,ليلى Al-Masri,21,F,ليلىalmasri356@h0tmail.c0m,+967734130157,Amran,Yemen,04-22-2025,28/02/2021,10,1064.26💲,Groceries,n,غير متاح,Marib ١٦ يوليو
+1541,,,يحيى,,Nasser,,52,Female,يحيىnasser406@yahoo.com.com,+967756234015,Shbam,Yemen,2022-11-30,09/01/2020,20,-249.14,Home,0,—,
+1252,,عادل,,,Al-Mutairi,,61,N/A,عادلalmutairi775@example.com,+967786413557,Shibam,اليمن,07-15-2025,2021-07-25,15,$377.91,Clothing,Yes,—,"Street 60, Sanaa"
+1208,مها,,,,Al-Balushi,مها Al-Balushi,999,M,مهاalbalushi310@outlook.com,+9677-40576475,Sanaa,YE,2025-02-13,2022-11-02,15,free,Sports,✔️,,
+1394,عمّار,,,,Al-Masri,,47,N/A,عمارalmasri47@yahoo.com,+967776137251,Ibb,,2022-10-27,27 October 2020,1,1104.94 USD,Home,✔️,,Ibb City
+1637,Adel,,,,Nasser,Adel Nasser,54,أنثى,adelnasser7@yahoo.com,+967717418225 ext 75,Marib,اليمن,2020-11-29T00:00:00Z,30/03/2025,10,716715 YER,Toyz,✔️,??,Ibb City
+1070,هدى,,,,Al-Hasani,هدى Al-Hasani,N/A,أنثى,هدىalhasani272@gmail.com,+967777641510,Shibm,اليمن,12-15-2020,"Jan 16, 2024",10,$1021.89,Groceries,FALSE,,Ibb City
+1674,,,سالم,,Kareem,,عشرون,ذكر,سالمkareem382@example.com,+967750866227,Shibam,,08 September 2021,09-03-2021,50,72.82 USD,Beuaty,y,لا يوجد,Shibam/ Hadhramaut
+1195,,,,Adel,Al-Shami,,-5,F,adelalshami191@examplecom,+967761469875,San3a,YE,03-03-2025,11-14-2021,999,$521.8,Books,FALSE,لا يوجد,
+1650,Adel,,,,Kareem,Adel Kareem,62,Male,adelkareem352@0utl00k.c0m,+967771022010,Ta'izz,,09 March 2024,16/03/2020,3,253815 YER,Clothing,0,,Marib ١٦ يوليو
+1573,,,رامي,,Al-Mutairi,رامي Al-Mutairi,55,M,راميalmutairi621@yah00.c0m,+967721125070,Aadin,اليمن,27/05/2023,2021-08-04,5,-1043.13,Beauti,✔️,,
+1724,,عمّار,,,Al-Balushi,عمّار Al-Balushi,28,Male,عمارalbalushi309@0utl00k.c0m,+967776995914,Ibb,اليمن,19 December 2022,2023-11-22,2,free,Home,n, ,Marib ١٦ يوليو
+1113,,,,أسامة,Kareem,,33,Male,أسامةkareem919@gmail.com,+967755439545,Aden,,07-14-2020,29 July 2023,1,95.77 ,Grocery,FALSE,,
+1326,عادل,,,,Kareem,عادل Kareem,43,M,عادلkareem546@hotmail.com,+967751377017,Snnaa,Yemen,"Jul 26, 2023",21/06/2024,2,316.26 USD,sports ,y,,Aden-Khor Maksar
+1613,,علي,,,Kareem,علي Kareem,-5,Female,عليkareem787@gmail.com,+967745705619,Mukala,,01-10-2021,08-10-2020,15,421575 YER,Toyz,FALSE,لا يوجد,
+1313,,,,Ali,Qasem,Ali Qasem,999,ذكر,aliqasem901@hotmail.com,+967762101932,Hodaydah,اليمن,11 December 2021,28 December 2023,10,1215.45 ,Beauty,TRUE,??,Ibb City
+1433,,,,Ali,Mahdi,,N/A,F,alimahdi26@yahoo.com,+967731154021,Aden,Republic of Yemen,2021-11-11,2024-15-40,1,313.5 ,Toyz,FALSE,—,Aden-Khor Maksar
+1503,Rami,,,,Fahd,Rami Fahd,ثلاثين,ذكر,ramifahd535@example.com,+967773334032,Taiz,اليمن,2024-04-12,"Apr 17, 2025",10,62940 YER,Groceries,n,لا يوجد,Ibb City
+1342,,,ليلى,,Saeed,,64,F,ليلىsaeed760@yahoo.com,+967771361168,Ma'rib,اليمن,2023-04-28,"Jan 20, 2020",999,$191.74,Books,Yes,غير متاح,Taiz - Hawban
+1719,,,Nadia,,Mahdi,,48,F,nadiamahdi928@gmail.com,+9677-10613757,Sanaa,,2024-15-40,18/03/2023,50,free,Home,TRUE,??,Aden-Khor Maksar
+1612,سامي,,,,Al-Balushi,سامي Al-Balushi,N/A,M,ساميalbalushi405@yahoo.com,967799825394,Aadin,YE,23 May 2022,2024-15-40,3,85.44 usd,Beauti,1,??,"Hadda, Sana'a"
+1842,,هدى,,,Al-Balushi,هدى Al-Balushi,-5,M,هدىalbalushi490@outlook.com.com,967723072173,Amran,اليمن,"Sep 13, 2020",2024-05-14,4,free,Beauti,n,—,Shibam/ Hadhramaut
+1508,,,,Farah,AL-Hakim,Farah AL-Hakim,40,Female,farahalhakim826gmail.com,+967758512034,Taiz,اليمن,07 May 2023,2024-15-40,3,1088.05💲,Electronics,TRUE,غير متاح,
+1623,,نور,,,Al-Mutairi,نور Al-Mutairi,24,M,نورalmutairi176@hotmail.com,+9677-53863225,Aden,اليمن,22/01/2020,2024-15-40,100,$905.38,Groceries,FALSE,??,Taiz - Hawban
+1442,,يحيى,,,Al-Balushi,يحيى Al-Balushi,23,Male,يحيىalbalushi64@outlook.com,+96777302564,Sanaaa,Republic of Yemen,"Sep 10, 2024",16/01/2025,999,$1479.44,Beauti,✔️,,Shibam/ Hadhramaut
+1282,,سامي,,,Al-Hasani,,30,Female,ساميalhasani420@outlook.com,+967769277190,Sanaa,اليمن,25 October 2020,09 January 2024,1,$473.92,Grocery,1,,Shibam/ Hadhramaut
+1408,,Huda,,,Al-Mutairi,Huda Al-Mutairi,49,ذكر,hudaalmutairi634example.com,+967793619268,Hodeidah,Yemen,07/03/2020,18/06/2021,0,$821.76,Sport,Yes,N/A,Ibb City
+1188,,,Yahya,,Al-Yemeni,Yahya Al-Yemeni,35,Male,yahyaalyemeni940@example.com,+967710361818,Taiz ,اليمن,2024-08-18T00:00:00Z,"Dec 10, 2023",1,452.34 ,Toyz,1,—,"Street 60, Sanaa"
+1443,,Hassan,,,Al-Mutairi,Hassan Al-Mutairi,N/A,Male,hassanalmutairi283@yahoo.com,+967792437991,Sanaa,Republic of Yemen,"Jul 14, 2021",29/08/2020,50,131.43💲,Electro,No,—,Aden-Khor Maksar
+1635,,,حسين,,Hamad,حسين Hamad,45,Male,حسينhamad208@hotmail.com.com,+9677-97835660,Ta'izz,اليمن,01 September 2022,04-30-2025,3,672.37💲,Electronics,❌,,Aden-Khor Maksar
+1759,,Ali,,,Al-Balushi,Ali Al-Balushi,28,أنثى,alialbalushi199@yahoo.com,+967725307028,Sanaa,Republic of Yemen,2024-07-16,2021-05-15T00:00:00Z,3,2680 YER,Clothing,1, ,"Street 60, Sanaa"
+1460,,,,كريم,Nasser,كريم Nasser,52,أنثى,كريمnasser975@outlook.com,+967799719124,Ma'rib,,2022-11-13T00:00:00Z,2024-15-40,15,1312.29 USD,Beauty,n, ,
+1093,Yahya,,,,Al-Yemeni,Yahya Al-Yemeni,خمسة وعشرون,F,yahyaalyemeni844@hotmail.com,+9677-79778067,Ibb,اليمن,2021-10-05,2024-15-40,4,-950.27,Clothes,n,??,
+1411,,Yahya,,,Mahdi,Yahya Mahdi,ثلاثون,M,yahyamahdi491@yahoo.com,967788126056,Mukalla,YE,10 October 2022,23/07/2024,3,227910 YER,Books,FALSE,لا يوجد,
+1652,,,سالم,,Al-Balushi,سالم Al-Balushi,17,N/A,سالمalbalushi465@gmail.com.com,+9677-36971875,Shbam,Republic of Yemen,10/01/2023,20 September 2021,2,43.0 USD,sports ,TRUE,,Aden-Khor Maksar
+1708,,Osama,,,Kareem,,39,M,osamakareem262@example.com,+967762192105,Adeen,Yemen,02-01-2025,05 July 2020,2,1128.52 USD,Beauty,1, ,"Hadda, Sana'a"
+1575,,ليلى,,,AbuBakr,ليلى AbuBakr,41,Female,ليلىabubakr33@h0tmail.c0m,+967733847289,Dhamer,اليمن,24 May 2024,10-24-2021,5,-1061.81,Toyz,TRUE,,Aden-Khor Maksar
+1933,,,Maha,,Al-Masri,,-5,أنثى,mahaalmasri720@yahoo.com,+967754419851 ext 34,Dhamar,YE,2024-15-40,28 October 2024,100,19.49 usd,Books,✔️,—,"Hadda, Sana'a"
+1504,,,ليلى,,Mahdi,ليلى Mahdi,18,Female,ليلىmahdi602@gmail.com,+967776675220,San3a,,2020-02-27,12/09/2021,5,free,Beuaty,✔️,لا يوجد,Aden-Khor Maksar
+1687,,,ليلى,,Al-Shami,ليلى Al-Shami,62,Female,ليلىalshami327@example.com,+967786054136,Sanaa,اليمن,07-19-2021,18 March 2024,20,294.49 ,Home,No,,"Street 60, Sanaa"
+1476,,Yahya,,,Al-Yemeni,,57,أنثى,yahyaalyemeni589@yahoo.com,+967795952852,Taiz,YE,2021-09-23,02-23-2020,0,811.26💲,Beauti,n,N/A,Taiz - Hawban
+1859,حسين,,,,Mahdi,حسين Mahdi,-5,F,حسينmahdi278@outlook.com,+9677-90972887,Mukala,,03 November 2024,2024-15-40,1,1276.74 USD,Toyz,TRUE,لا يوجد,"Hadda, Sana'a"
+1558,,,,عادل,Hamad,عادل Hamad,N/A,ذكر,عادلhamad414@outlook.com,+967742172791,Hodeidah,YE,"Feb 16, 2022",2024-15-40,100,free,Boks,Yes,??,
+1659,Salem,,,,Al-Mutairi,,999,N/A,salemalmutairi161@yahoo.com,+967758985501,Ma'rib,اليمن,2024-08-12,"Dec 24, 2021",20,209.49 USD,Electrnics,Yes,,
+1131,,,Ammar,,Hamad,Ammar Hamad,40,Male,ammarhamad799@yahoo.com,+967729709238,Ibb ,اليمن,2022-11-17,2024-15-40,100,$1367.49,Toyz,Yes,N/A,
+1903,,Sami,,,AL-Hakim,Sami AL-Hakim,18,N/A,samialhakim363@yahoo.com,+967780592995,Mukalla,Republic of Yemen,2023-06-04T00:00:00Z,02-05-2020,4,$342.97,Sports,0,🙂,
+1563,,,,عمّار,Saeed,عمّار Saeed,39,N/A,عمارsaeed926@h0tmail.c0m,+96775045837,Dhamar,YE,2024-03-16,10 June 2022,2,443335 YER,Grocery,y,??,Taiz - Hawban
+1610,,عمر,,,Saeed,عمر Saeed,60,F,عمرsaeed720@hotmail.com,+96779787977,Aadin,اليمن,2025-02-20,"Jun 25, 2023",10,1188.64 USD,Electronics,No,,"Hadda, Sana'a"
+1198,,,Ammar,,AL-Hakim,Ammar AL-Hakim,30,أنثى,ammaralhakim705@gmail.com,+967717996802,Marib ,YE,11/10/2024,2022-08-28,3,614.36 USD,Clothng,1,N/A,Taiz - Hawban
+1216,,,,Ali,Qasem,,24,أنثى,aliqasem916@outlook.com,+967781125155,Dhamer,,"May 18, 2022",10/07/2022,3,$907.85,Beauty,✔️,,Shibam/ Hadhramaut
+1476,,Yahya,,,Al-Yemeni,,57,أنثى,yahyaalyemeni589@@yahoo.com,+96779595285,Taiz,YE,2021-09-23,02-23-2020,0,811.26💲,Beauti,n,N/A,Taiz - Hawban
+1802,,علي,,,AbuBakr,علي AbuBakr,51,ذكر,عليabubakr299@outlook.com,+967754130831,Shibam,Yemen,01-07-2020,16 March 2023,50,free,Electronics,Yes,—,Shibam/ Hadhramaut
+1944,,عمر,,,Mahdi,عمر Mahdi,28,ذكر,عمرmahdi892@gmail.c0m,+9677-21654388,Taiz,YE,"Dec 24, 2020",2021-08-04,4,649915 YER,Home,❌,,"Street 60, Sanaa"
+1501,,,Nadia,,Nasser,,55,F,nadianasser354@@yahoo.com.com,+96779169501,Shibam,YE,12-30-2024,2024-09-28T00:00:00Z,2,611005 YER,Electronics,✔️,—,
+1482,,,,Rami,Mahdi,Rami Mahdi,54,N/A,ramimahdi481@gmail.com,+9677-34475383,Marib ,,30 September 2023,09-05-2022,50,$330.92,Clothing,FALSE,—,"Hadda, Sana'a"
+1576,,,,سامي,Al-Mutairi,سامي Al-Mutairi,24,Female,ساميalmutairi981@example.com,+967727146258,Sanaa,Republic of Yemen,27/12/2023,13/06/2023,0,$1157.92,Clothes,FALSE, ,
+1472,نادية,,,,Mahdi,نادية Mahdi,-5,أنثى,ناديةmahdi622@outlook.com,+9677-07961369,Ibb ,,01-26-2022,2021-08-05,2,113.3 usd,sports ,1, ,Aden-Khor Maksar
+1015,Dina,,,,Al-Hasani,,32,Male,dinaalhasani354@@gmail.com,+96774210105,Aadin,اليمن,"Jan 16, 2025",2021-06-05,10,$1388.55,Beauty,n,??,"Hadda, Sana'a"
+1785,Karim,,,,AL-Hakim,Karim AL-Hakim,-5,N/A,karimalhakim649@0utl00k.c0m,+967760446666,Marib,اليمن,07/08/2024,04-12-2023,2,1185.31 USD,Toys,y,N/A,Shibam/ Hadhramaut
+1682,,,,Hussain,Nasser,,61,أنثى,hussainnasser624@yah00.c0m,+967730808928,Taiz,Republic of Yemen,2023-07-02T00:00:00Z,2021-11-08T00:00:00Z,4,$1287.11,Sport,No,لا يوجد,"Hadda, Sana'a"
+1760,,,,Adel,Saeed,Adel Saeed,31,N/A,adelsaeed570@yahoo.com,+967727757450,Amran,YE,15 March 2021,2024-15-40,1,476705 YER,Home&Kitchen,1, ,Shibam/ Hadhramaut
+1258,حسين,,,,Al-Balushi,حسين Al-Balushi,49,F,حسينalbalushi815outlook.com,+967740513220,Mukalla,Republic of Yemen,02-13-2021,"May 29, 2021",15,-822.47,Sport,✔️, ,Ibb City
+1764,,,Osama,,Nasser,Osama Nasser,44,أنثى,osamanasser594@hotmail.com,+967703016518,Adeen,,04-23-2022,2024-15-40,1,862.21💲,Electronics,✔️,,Marib ١٦ يوليو
+1429,,Osama,,,Nasser,,55,ذكر,osamanasser553h0tmail.c0m,967796935898,Marib,Republic of Yemen,19 April 2024,"May 09, 2020",20,804.37 USD,Home&Kitchen,1,N/A,
+1910,,,,Yahya,Al-Shami,Yahya Al-Shami,51,ذكر,yahyaalshami928@yahoo.com,+967788953284,Hodeidah,,01-21-2025,04/04/2020,5,$737.52,Toys,✔️,N/A,Taiz - Hawban
+1498,,,يحيى,,Fahd,,64,M,يحيىfahd73@example.c0m,+967771104791,Ibb,YE,"Jun 29, 2025",2024-15-40,2,$1393.42,Beauti,No,—,Shibam/ Hadhramaut
+1363,,,,Rami,Saeed,,53,أنثى,ramisaeed796@@outlook.com,+96772943850,Sanaa,YE,2025-07-28T00:00:00Z,"Jan 12, 2022",2,free,Clothing,y,🙂,Aden-Khor Maksar
+1491,,عمر,,,Fahd,عمر Fahd,-5,F,عمرfahd41@outlook.com,+967759088694,Mukalla,Yemen,09/04/2025,"Jul 07, 2024",10,-40.9,Electronics,n,—,
+1666,Ali,,,,Al-Yemeni,Ali Al-Yemeni,ثلاثون,N/A,alialyemeni88@yahoo.com,967754120548,Snnaa,YE,2022-11-12T00:00:00Z,13 October 2023,4,900.85💲,Clothing,0,??,Ibb City
+1461,,,,Ali,Al-Shami,Ali Al-Shami,31,N/A,alialshami513@yahoo.com,+967781068419,Taiz ,YE,04 August 2022,2020-05-23,0,-611.0,Sports,1,—,Shibam/ Hadhramaut
+1077,,,Noor,,Al-Hasani,Noor Al-Hasani,39,أنثى,nooralhasani122@yah00.c0m,+967721436829,Hodeidah,Yemen,2024-15-40,27/08/2021,3,202.52 USD,Home,1,لا يوجد,Ibb City
+1553,,Sami,,,Al-Masri,,65,أنثى,samialmasri703@hotmail.com,+967772850150,Dhamar,,2022-12-01,23 January 2024,4,310.59 ,Beauti,TRUE,🙂,
+1834,نادية,,,,Al-Hasani,نادية Al-Hasani,999,F,ناديةalhasani429@hotmail.com,+967748773102,Sanaaa,YE,04-01-2020,24 September 2023,1,1264.0 ,Electronics,TRUE, ,"Hadda, Sana'a"
+1840,Yahya,,,,Al-Mutairi,Yahya Al-Mutairi,44,F,yahyaalmutairi144@example.com,+967781264086,Hodeidah,YE,2024-15-40,10-24-2022,999,943.35💲,sports ,✔️,—,Aden-Khor Maksar
+1066,,,دينا,,Al-Yemeni,,خمسة وعشرون,F,ديناalyemeni162@gmail.com,+967764995086,Taiz,Republic of Yemen,30 October 2024,2024-15-40,5,free,Groceries,n,N/A,Ibb City
+1909,,,Karim,,AL-Hakim,Karim AL-Hakim,999,Male,karimalhakim663@yahoo.com,+967770195166,Aadin,,2024-04-19,2024-07-13,15,$604.18,Toyz,Yes,—,"Street 60, Sanaa"
+1207,سامي,,,,AbuBakr,سامي AbuBakr,N/A,M,ساميabubakr214@example.com,+967744522609,Marib ,Yemen,2025-06-08,2024-09-17,10,1264.0 ,Toys,TRUE,—,
+1009,,,,أسامة,Qasem,أسامة Qasem,19,Female,أسامةqasem400@0utl00k.c0m,+96776107018,Shbam,اليمن,2020-11-13,2024-15-40,50,-93.78,Electronics,❌,🙂,Marib ١٦ يوليو
+1078,,سالم,,,Fahd,سالم Fahd,N/A,ذكر,سالمfahd371outlook.com,+9677-75721444,Mukala,YE,03-18-2023,02/12/2020,20,510620 YER,Boks,No,لا يوجد,Ibb City
+1920,عادل,,,,Hamad,عادل Hamad,24,F,عادلhamad599@yah00.c0m,+967747876025,Hodeida,Republic of Yemen,08 April 2023,2023-08-02,100,638290 YER,Groceries,y,,"Street 60, Sanaa"
+1059,,,,عمّار,Hamad,عمّار Hamad,24,Male,عمارhamad2070utl00k.c0m,+967726772387,Hodeidah,,2024-15-40,01-17-2023,0,288.68💲,Electronics,n,,"Hadda, Sana'a"
+1763,,دينا,,,Al-Masri,دينا Al-Masri,ثلاثون,أنثى,ديناalmasri842@gmail.com,+967794153092,Amran,,26 February 2022,2023-06-06T00:00:00Z,50,209.7💲,Books,❌,لا يوجد,Aden-Khor Maksar
+1473,نادية,,,,Al-Shami,نادية Al-Shami,58,M,ناديةalshami299@example.com,+967718853237,Marib,Republic of Yemen,27 January 2025,2024-03-10T00:00:00Z,2,343.45 USD,Beauty,y,,"Street 60, Sanaa"
+1425,,,,عمر,Mahdi,عمر Mahdi,33,أنثى,عمرmahdi823gmail.com,+967729855629,Mukalla,Republic of Yemen,07-19-2021,02-15-2024,1,-473.93,Beuaty,No,لا يوجد,
+,,,,,,, ,,,,,,,, ,,,, ,
+1481,,علي,,,Mahdi,علي Mahdi,-5,M,عليmahdi803example.com,+967703824787,Taiz,اليمن,04-05-2020,"Apr 10, 2024",20,$152.42,Beauty,No,??,"Hadda, Sana'a"
+1497,حسين,,,,Qasem,حسين Qasem,38,F,حسينqasem363yah00.c0m,+96779648493,Sanaa,,10-02-2022,2024-15-40,10,679.54 USD,Books,n,N/A,Marib ١٦ يوليو
+1632,,,,Farah,Kareem,Farah Kareem,55,M,farahkareem650@yahoo.com,+967791741251,Hodeidah,اليمن,2024-08-27T00:00:00Z,2024-15-40,20,free,Beauti,1, ,
+1917,,,حسن,,Al-Balushi,حسن Al-Balushi,44,M,حسنalbalushi132@gmail.com,+967796497923,Hodeidah,YE,11/06/2025,2025-03-28,2,639740 YER,Electronics,❌,??,Aden-Khor Maksar
+1320,كريم,,,,Al-Mutairi,كريم Al-Mutairi,40,Female,كريمalmutairi743@gmail.com,+967759555922,Hodeidah,Republic of Yemen,11 August 2023,03-22-2020,10,434.46 ,Home,n,N/A,Taiz - Hawban
+1365,,,فرح,,Al-Balushi,,57,أنثى,فرحalbalushi160gmail.com,967786228754,Mukala,YE,23/01/2020,"May 17, 2022",15,1244.7 ,Home&Kitchen,y,N/A,Shibam/ Hadhramaut
+1413,,,حسين,,AL-Hakim,حسين AL-Hakim,40,F,حسينalhakim211@0utl00k.c0m,+967788573727,Hodeidah,Yemen,14 January 2023,2025-04-03,50,505.99💲,Clothng,❌,N/A,"Street 60, Sanaa"
+1142,Sami,,,,Mahdi,Sami Mahdi,59,ذكر,samimahdi230@example.com,+967789904987,Shibam,Yemen,"Jun 05, 2022",05-24-2021,100,-578.85,Home&Kitchen,❌,,"Street 60, Sanaa"
+1089,عادل,,,,AbuBakr,عادل AbuBakr,40,أنثى,عادلabubakr774@example.com,+967792517694,Marib,Yemen,07-19-2020,2024-09-13,50,1432.4💲,Home,Yes,,Ibb City
+1648,,,,Laila,Al-Shami,,999,ذكر,lailaalshami69@h0tmail.c0m,+967721878126,Shibm,Yemen,16 February 2020,"Aug 09, 2023",999,free,Electro,y,N/A,Ibb City
+1324,,عمر,,,Kareem,عمر Kareem,64,أنثى,عمرkareem501@hotmail.com,+967749416355,Amrn,YE,05-11-2021,02 March 2025,100,-44.81,Grocery,y,🙂,Aden-Khor Maksar
+1767,,علي,,,Saeed,,35,أنثى,عليsaeed634@example.com,+96776358253,Aadin,,12-12-2021,07/11/2024,2,free,Electronics,Yes,,Taiz - Hawban
+1322,,,Karim,,Al-Shami,Karim Al-Shami,خمسة وعشرون,N/A,karimalshami996@0utl00k.c0m,+9677-50696383,Mukalla,,02-14-2024,15 November 2020,15,$573.68,Clothng,❌,لا يوجد,Aden-Khor Maksar
+1061,,,,Huda,Nasser,,-5,Male,hudanasser821@outlook.com,+967721473054,Shibam,اليمن,2020-03-12,28 April 2021,5,1424.33 USD,Clothing,0,غير متاح,
+1487,,,,نور,AL-Hakim,,-5,F,نورalhakim739@outlook.com,967700047461,Hodaydah,YE,05 March 2025,2024-15-40,0,212.6💲,Clothing,FALSE,??,Aden-Khor Maksar
+1386,,,,Nadia,AL-Hakim,,50,ذكر,nadiaalhakim17gmail.com,+967712766765,Hodeidah,Republic of Yemen,11 October 2021,2022-03-30,5,36495 YER,Sports,0,—,
+1420,Huda,,,,Saeed,Huda Saeed,أربعون,N/A,hudasaeed848@outlook.com,+967716814965,Amran,,2023-09-25,17 June 2021,5,124.56 USD,Clothing,❌,🙂,Taiz - Hawban
+1647,,حسن,,,Saeed,,51,F,حسنsaeed703@@example.com,+96776960853,Dhamer,Republic of Yemen,01/11/2023,24 February 2024,5,-537.65,Toys,Yes,,Taiz - Hawban
+1434,,Rami,,,Saeed,Rami Saeed,63,M,ramisaeed706@yah00.c0m,+967754564107,Ibb,,06-15-2024,20/10/2022,100,693.4 USD,Groceries,No,??,"Hadda, Sana'a"
+1302,,Salem,,,Al-Masri,Salem Al-Masri,أربعون,ذكر,salemalmasri580@hotmail.com,+96778269196,Aden,اليمن,29 November 2024,03-27-2020,0,1040.6 ,Beauty,FALSE,🙂,
+1929,,,Adel,,Qasem,,55,F,adelqasem273@outlook.com,+967749589949 ext 61,Marib ,YE,2021-08-13T00:00:00Z,2024-15-40,4,free,Sport,FALSE,غير متاح,Taiz - Hawban
+1297,,,دينا,,Nasser,,43,أنثى,ديناnasser331@gmail.com,+96775460995,Dhamer,اليمن,01-10-2022,2020-03-30T00:00:00Z,3,$1377.79,Home,Yes,??,Taiz - Hawban
+1316,Ali,,,,Nasser,Ali Nasser,N/A,Female,alinasser12@gmail.com,+967720601948,Sanaa,,03-18-2021,2020-04-07T00:00:00Z,20,1075.32 ,Beuaty,y,🙂,"Street 60, Sanaa"
+1884,,,Rami,,AL-Hakim,Rami AL-Hakim,42,Male,ramialhakim318@outlook.com,+967704091407,Taiz,اليمن,2024-15-40,2020-02-02,5,96.67💲,Electronics,No,غير متاح,Taiz - Hawban
+1047,,,,رامي,Nasser,رامي Nasser,38,F,راميnasser695@gmail.com,+967770723898,Amran,,2020-04-22,2024-15-40,2,435.95💲,Sports,1, ,Aden-Khor Maksar
+1087,دينا,,,,Al-Yemeni,دينا Al-Yemeni,27,Male,ديناalyemeni247@gmailcom,+96777065972,Amran,Yemen,2024-15-40,"Jul 29, 2022",999,1026.85 USD,Sport,Yes,—,Shibam/ Hadhramaut
+1110,نور,,,,Saeed,,أربعون,F,نورsaeed512@example.com,+967722398441,Aden,,12 October 2023,12 April 2021,0,$1294.74,Sports,n,??,Aden-Khor Maksar
+1361,,,أسامة,,Al-Mutairi,أسامة Al-Mutairi,21,Male,أسامةalmutairi439@example.com,+9677-80478491,Hodeidah,,01/08/2024,2024-11-27,15,-1399.49,sports ,No,,Aden-Khor Maksar
+1646,Ammar,,,,Mahdi,Ammar Mahdi,ثلاثين,F,ammarmahdi737@example.com.com,+967765810642,Adeen,,"May 02, 2025",02-16-2025,2,$1218.95,Electro,TRUE,غير متاح,Shibam/ Hadhramaut
+1017,,,,Salem,Saeed,,N/A,أنثى,salemsaeed680@gmail.com,967744988206,Ib,Republic of Yemen,05 April 2021,2020-10-28,3,free,Boks,1,N/A,Shibam/ Hadhramaut
+1494,Hussain,,,,Al-Shami,Hussain Al-Shami,999,F,hussainalshami349@h0tmail.c0m,+9677-53251788,Hodeidah,,2024-15-40,2024-15-40,15,370.74💲,Books,Yes,🙂,Taiz - Hawban
+1816,,Hassan,,,Al-Balushi,Hassan Al-Balushi,999,ذكر,hassanalbalushi51@example.com.com,967737047110,Hodeidah,اليمن,2024-07-23,07 August 2020,15,-885.57,Toys,Yes,—,Shibam/ Hadhramaut
+1194,,,سالم,,Al-Shami,سالم Al-Shami,-5,أنثى,سالمalshami928@gmail.com,+96770583605,Ibb,,2021-07-09,2024-15-40,1,408.79 USD,Sport,n,—,"Street 60, Sanaa"
+1908,,,Nadia,,Al-Mutairi,Nadia Al-Mutairi,39,ذكر,nadiaalmutairi643@example.com,+967754356439,Hodeidah,,11-14-2022,02-24-2021,2,free,Clothing,FALSE,??,"Hadda, Sana'a"
+1629,,حسن,,,Nasser,حسن Nasser,-5,ذكر,حسنnasser299@hotmail.com,+967740015306,Shibam,,"Feb 07, 2023",2023-08-18,5,409835 YER,Electronics,0,—,
+1402,,Rami,,,Qasem,Rami Qasem,999,أنثى,ramiqasem632@outlook.com.com,+967719628855,Ibb,YE,13 November 2022,24/01/2023,15,1002.13 USD,Boks,n,,Shibam/ Hadhramaut
+1807,,هدى,,,Al-Masri,هدى Al-Masri,-5,M,هدىalmasri302@0utl00k.c0m.com,967783182100,Adeen,,07/12/2023,2023-01-29,10,free,Beauti,n,,
+1540,,Huda,,,Kareem,Huda Kareem,-5,N/A,hudakareem689@h0tmail.c0m,+967766372099,Amran,Yemen,18/05/2023,08/10/2020,5,677.53 ,Clothing,Yes,غير متاح,Marib ١٦ يوليو
+1439,Farah,,,,Al-Hasani,,-5,أنثى,farahalhasani861@hotmail.com,+967759276832,Aadin,,01-16-2025,2021-12-14,5,1156.69 usd,Toys,FALSE,لا يوجد,Taiz - Hawban
+1141,,,Adel,,Mahdi,Adel Mahdi,42,أنثى,adelmahdi713@yah00.c0m,+9677-21393688,Mokalla,,10-21-2023,05/06/2023,5,1294.21 ,sports ,TRUE,🙂,Ibb City
+1199,,,,حسين,Qasem,حسين Qasem,45,Female,حسينqasem43@outlook.com,+967751052956,Shibam,,01-03-2023,28 November 2024,0,339395 YER,Electrnics,FALSE,لا يوجد,Marib ١٦ يوليو
+1468,,منى,,,Fahd,منى Fahd,N/A,Male,منىfahd616@hotmail.com,+9677-84708592,Mukalla,Republic of Yemen,"May 02, 2025",2021-06-25T00:00:00Z,3,1017.57 USD,Sports,No, ,Ibb City
+1015,Dina,,,,Al-Hasani,,32,Male,dinaalhasani354@gmail.com,+967742101056,Aadin,اليمن,"Jan 16, 2025",2021-06-05,10,$1388.55,Beauty,n,??,"Hadda, Sana'a"
+1088,Dina,,,,Mahdi,,43,أنثى,dinamahdi879@hotmail.com,+967770888325,Shibam,اليمن,2021-07-09,"Jun 01, 2020",4,846.36 usd,Home,Yes,N/A,Aden-Khor Maksar
+1266,,كريم,,,Al-Yemeni,كريم Al-Yemeni,-5,Male,كريمalyemeni446@gmail.com,+967760895638,Ibb,YE,2024-15-40,23 July 2024,4,-574.66,Beauty,❌,N/A,
+1263,Huda,,,,AbuBakr,Huda AbuBakr,16,F,hudaabubakr959@hotmail.com,+96773160296,Taiz ,اليمن,17/07/2023,21 July 2024,10,412.87💲,Sports,0,??,
+1223,,,,نور,Al-Yemeni,نور Al-Yemeni,33,N/A,نورalyemeni684@outlook.com,+96774340656,Ibb ,Yemen,22/02/2022,2025-08-01,4,$106.42,Clothes,❌,??,Aden-Khor Maksar
+1756,,,,عمّار,Nasser,عمّار Nasser,36,ذكر,عمارnasser983@hotmail.com,+96775391883,Hodaydah,Yemen,05-05-2023,21/09/2020,100,$916.75,Beuaty,TRUE, ,"Hadda, Sana'a"
+1260,,,,Laila,Mahdi,Laila Mahdi,عشرون,Female,lailamahdi30@yahoo.com,+967737281925,Sanaa,اليمن,2024-05-21,2024-10-26T00:00:00Z,5,1301.09 ,Beuaty,n,—,Shibam/ Hadhramaut
+1004,,,,عادل,AbuBakr,عادل AbuBakr,N/A,ذكر,عادلabubakr439@hotmail.com,+967753606628,Adeen,,2022-10-07,2020-04-06T00:00:00Z,2,1188.64 ,Groceries,1,??,Ibb City
+1355,,فرح,,,Al-Mutairi,فرح Al-Mutairi,40,F,فرحalmutairi189example.com,+967776758847 ext 99,Mukalla,اليمن,28 October 2022,11/12/2022,3,404.6 USD,Beauty,Yes,لا يوجد,Taiz - Hawban
+1490,,,نور,,Hamad,نور Hamad,58,N/A,نورhamad86hotmail.com,+967795710073,Dhamar,YE,04-25-2023,2021-06-28,999,455470 YER,Toys,Yes,—,"Hadda, Sana'a"
+1616,,,Dina,,Fahd,Dina Fahd,25,M,dinafahd22@example.c0m,+967741552908,Ta'izz,YE,2024-12-28,2021-01-13T00:00:00Z,3,214.09 USD,Beuaty,❌,لا يوجد,"Street 60, Sanaa"
+1474,,,,Sami,Kareem,,999,Male,samikareem580@example.com,+967704306243,Hodeida,,04/10/2022,"Nov 14, 2021",999,$140.48,Groceries,✔️, ,Marib ١٦ يوليو
+1662,,,حسن,,Fahd,حسن Fahd,41,N/A,حسنfahd505@example.com,967786976700,Dhamar,Yemen,07-24-2024,"May 19, 2023",4,$1362.34,Grocery,FALSE,🙂,
+1140,,,أسامة,,Mahdi,أسامة Mahdi,999,N/A,أسامةmahdi369@gmail.com,+967741970837,Sanaa,Yemen,2024-10-10,2023-08-18,5,1432.75 usd,Groceries,n,غير متاح,Aden-Khor Maksar
+1068,,,,Laila,Mahdi,Laila Mahdi,24,M,lailamahdi375hotmail.com,+967706866268,Mukalla,Republic of Yemen,30/05/2020,11 July 2022,4,935.8💲,Grocery,No,??,
+1516,,,,يحيى,AbuBakr,يحيى AbuBakr,N/A,ذكر,يحيىabubakr599@hotmail.com,+967760040074,Shibm,Republic of Yemen,18/12/2024,2020-06-23T00:00:00Z,1,$936.99,Grocery,No,N/A,
+1343,,,,سامي,Al-Balushi,,N/A,ذكر,ساميalbalushi439@hotmail.com,+967796430982,Hodaydah,Yemen,24/04/2025,27/04/2024,1,117.35 ,Groceries,TRUE,,"Hadda, Sana'a"
+1023,,سالم,,,Al-Mutairi,,999,ذكر,سالمalmutairi580@@gmail.com,+96774660090,Snnaa,,19/08/2023,10-05-2024,15,$1441.28,Boks,TRUE,??,Aden-Khor Maksar
+1305,,Omar,,,Al-Hasani,Omar Al-Hasani,999,أنثى,omaralhasani819@yahoo.com,+967758212652,Taiz,YE,2024-06-15,26/12/2022,5,645.74 USD,Electrnics,❌,N/A,Marib ١٦ يوليو
+1746,,Yahya,,,AL-Hakim,Yahya AL-Hakim,-5,N/A,yahyaalhakim817@example.com,967702199227,Taiz ,YE,2021-08-22,2022-02-03,999,623705 YER,Home&Kitchen,0,—,Ibb City
+1052,,,عادل,,Al-Yemeni,عادل Al-Yemeni,-5,N/A,عادلalyemeni597@yahoo.com,+967746952151,Ma'rib,YE,03 May 2023,22/06/2020,10,494.39 ,Groceries,1,لا يوجد,
+1514,,Maha,,,Mahdi,Maha Mahdi,-5,M,mahamahdi628@example.com,+967784300224,Snnaa,Yemen,2020-02-13,2024-10-31T00:00:00Z,5,471.66 usd,Clothes,TRUE,N/A,
+1466,عادل,,,,Al-Masri,عادل Al-Masri,50,N/A,عادلalmasri994@example.com,+967759946046,Hodeidah,YE,2024-15-40,22/10/2024,999,-268.2,Clothng,✔️,,"Hadda, Sana'a"
+1531,,Mona,,,Fahd,Mona Fahd,44,N/A,monafahd281@h0tmail.c0m,+967726545674,Taiz,,20/09/2020,2020-02-04,5,554.81 ,Toys,✔️,,Shibam/ Hadhramaut
+1781,,,Maha,,Fahd,Maha Fahd,22,N/A,mahafahd212@hotmail.com,+967721458188,Mukalla,Yemen,2020-06-18,"Mar 21, 2021",3,257110 YER,Groceries,No,N/A,Ibb City
+1306,,Yahya,,,Al-Hasani,,999,N/A,yahyaalhasani908@example.com,967797616358,Shibam,Yemen,12-08-2020,2024-03-18T00:00:00Z,20,779.54 USD,Home,✔️,🙂,Ibb City
+1825,,,,Salem,AL-Hakim,Salem AL-Hakim,57,F,salemalhakim771@example.com,+967789198346,Dhamar,Republic of Yemen,2024-15-40,2022-12-21,2,446.52 usd,Books,✔️,غير متاح,Ibb City
+1435,Ali,,,,Qasem,Ali Qasem,-5,Male,aliqasem642@outlook.com,+9677-65389988,Amrn,اليمن,19/01/2020,2024-15-40,999,free,Home,❌, ,Aden-Khor Maksar
+1538,,Omar,,,Al-Mutairi,,خمسة وعشرون,M,omaralmutairi492gmail.com,+9677-92852028,Amran,Yemen,03-17-2020,08-27-2024,2,free,Groceries,y,,Ibb City
+1696,,,حسين,,AbuBakr,حسين AbuBakr,57,Female,حسينabubakr424@example.com,+967776918079 ext 62,Shibam,Republic of Yemen,2024-15-40,2024-04-17,999,$937.55,Grocery,0,N/A,
+1358,,,,Rami,Al-Mutairi,Rami Al-Mutairi,999,Female,ramialmutairi747@examplecom,967737855338,Taiz,اليمن,"Nov 08, 2023",2020-05-22,10,1363.92 USD,Electro,✔️, ,"Street 60, Sanaa"
+1187,,,Dina,,AbuBakr,Dina AbuBakr,-5,Male,dinaabubakr611gmail.com,+967718130896,Hodeidah,YE,2021-03-15T00:00:00Z,14 February 2020,999,1378.87💲,Clothing,No,,Ibb City
+1556,,,Karim,,Nasser,Karim Nasser,17,ذكر,karimnasser226@examplecom,+967751441896 ext 88,Taiz,Yemen,15 March 2023,2024-15-40,15,$371.17,Beauty,0, ,Aden-Khor Maksar
+1130,,Farah,,,Kareem,Farah Kareem,27,Female,farahkareem256yahoo.com,+967706785951,Ibb ,Republic of Yemen,08-13-2024,"Mar 23, 2022",1,-364.8,Sports,TRUE,🙂,Marib ١٦ يوليو
+1360,,,Osama,,AL-Hakim,Osama AL-Hakim,999,Male,osamaalhakim524@example.com,+9677-55738565,Sanaaa,YE,24/05/2022,"Dec 24, 2021",3,free,sports ,No,🙂,Aden-Khor Maksar
+1245,,,,نور,Al-Masri,,62,ذكر,نورalmasri167@gmail.com,+967719614192,Adeen,Republic of Yemen,2020-11-30,01-09-2022,5,$439.27,Electro,✔️,N/A,Aden-Khor Maksar
+1256,Huda,,,,Al-Hasani,Huda Al-Hasani,43,M,hudaalhasani58@hotmail.com,+967733234179 ext 49,Aden,Republic of Yemen,22/08/2020,02-10-2020,0,647695 YER,Toys,y,,Ibb City
+1783,منى,,,,Al-Balushi,منى Al-Balushi,59,F,منىalbalushi125@gmail.com.com,+967732364070,Ibb,,2020-09-14T00:00:00Z,07-09-2025,2,474.44 ,Toys,Yes,,Marib ١٦ يوليو
+1391,Laila,,,,Hamad,,N/A,Female,lailahamad192@gmail.com,+967763919907,Hodeidah,Yemen,"Mar 13, 2025",12-26-2021,2,647.7 USD,Sports,y,غير متاح,"Hadda, Sana'a"
+1721,,,عمر,,Al-Yemeni,عمر Al-Yemeni,999,F,عمرalyemeni674@example.com,+9677-30333941,Sanaaa,Yemen,"Dec 29, 2022",2024-02-05,20,1379.83💲,Groceries,No,غير متاح,Marib ١٦ يوليو
+1155,,Farah,,,Qasem,Farah Qasem,23,Female,farahqasem872@example.com,+967773665549,Hodeidah,Yemen,2021-05-28,"Jan 26, 2024",5,1007.77 USD,Books,❌,—,Taiz - Hawban
+1372,,,,Omar,AbuBakr,Omar AbuBakr,36,M,omarabubakr720@example.com,+96771534463,Taiz,اليمن,"Oct 25, 2020","Oct 17, 2021",50,95.94💲,Beuaty,0,N/A,"Street 60, Sanaa"
+1949,,,دينا,,Al-Hasani,,35,أنثى,ديناalhasani285@gmailcom,967798860856,Amran,,2023-07-29,02/09/2021,2,601000 YER,Toys,No,,Shibam/ Hadhramaut
+1583,Omar,,,,Nasser,Omar Nasser,51,أنثى,omarnasser831h0tmail.c0m,+967785641687,Amran,Republic of Yemen,2020-03-20T00:00:00Z,2024-15-40,100,free,Toys,TRUE,,
+1905,,,Sami,,AL-Hakim,Sami AL-Hakim,خمسة وعشرون,Female,samialhakim493@outlook.com,+967769303825 ext 66,Sanaa,اليمن,2022-04-05,24/04/2023,100,free,Groceries,0,لا يوجد,Marib ١٦ يوليو
+1159,,,,هدى,Kareem,,57,M,هدىkareem534@gmail.com,+967736707919,Mukalla,,22/12/2020,14/02/2022,100,119.06 usd,Beauty,✔️,??,
+1766,Laila,,,,Al-Hasani,Laila Al-Hasani,أربعون,Male,lailaalhasani122@hotmail.com,+9677-04214307,Dhamar,Yemen,03-23-2022,"Feb 06, 2023",0,$817.69,Books,n,لا يوجد,"Hadda, Sana'a"
+1899,,,,Huda,AbuBakr,,46,F,hudaabubakr54@h0tmail.c0m,+967759916247,Amrn,,2024-10-18,2023-10-31,1,265485 YER,Clothing,TRUE,,
+1272,,Nadia,,,Qasem,,19,أنثى,nadiaqasem617@gmail.com,+96775353388,Amran,Yemen,2020-02-12T00:00:00Z,29/11/2020,10,1129.46 USD,Electro,y,🙂,Shibam/ Hadhramaut
+1485,منى,,,,Al-Masri,منى Al-Masri,20,N/A,منىalmasri27@hotmail.com,967716942058,Aadin,Yemen,01 February 2023,2020-09-15T00:00:00Z,4,415530 YER,Home&Kitchen,TRUE,??,Marib ١٦ يوليو
+1147,,,Farah,,Al-Yemeni,,ثلاثون,Female,farahalyemeni704@example.com,+9677-90244472,Taiz ,,"Jan 16, 2023",22 October 2021,5,875.25 ,sports ,1,لا يوجد,
+1718,أسامة,,,,Al-Mutairi,أسامة Al-Mutairi,أربعون,F,أسامةalmutairi737@gmail.com,+967762666858,Shibam,Republic of Yemen,19/10/2022,07-17-2022,999,1196.74 usd,Home,FALSE,غير متاح,Taiz - Hawban
+1791,,,كريم,,AL-Hakim,كريم AL-Hakim,33,Male,كريمalhakim707@gmail.c0m,+967779398528,Shibam,YE,22/11/2020,18/05/2024,20,91.6 ,Books,No, ,Aden-Khor Maksar
+1395,,,Mona,,AL-Hakim,Mona AL-Hakim,58,N/A,monaalhakim277@example.com,+967797739435,Amran,YE,2024-15-40,01-01-2022,3,1044.47 ,Beauty,No,N/A,Shibam/ Hadhramaut
+1827,,,,عادل,Mahdi,عادل Mahdi,49,F,عادلmahdi622example.com,+967790170412,Mukala,,27/07/2025,23/10/2023,0,-1170.81,Clothng,Yes,غير متاح,"Street 60, Sanaa"
+1419,,,,دينا,Al-Balushi,دينا Al-Balushi,999,N/A,ديناalbalushi676@gmail.com,+967759192355,Shibam,Republic of Yemen,08/02/2025,12 May 2021,5,473.94 USD,sports ,FALSE,🙂,Shibam/ Hadhramaut
+1844,,,,كريم,Al-Balushi,,24,F,كريمalbalushi941@0utl00k.c0m,+967745995226,Shibam,Republic of Yemen,2022-05-31,05-16-2020,4,30.6 ,Groceries,Yes,—,Taiz - Hawban
+1577,,,,فرح,Al-Yemeni,,ثلاثين,Female,فرحalyemeni749@outlook.com,+967761062690,Hodeidah,,03-27-2024,05/08/2021,10,1447.72 ,Toys,0,N/A,
+1838,نور,,,,Al-Masri,,22,ذكر,نورalmasri458yahoo.com,967730746598,Amran,YE,04-17-2025,01/05/2025,5,$1279.94,Beuaty,y,??,"Hadda, Sana'a"
+1942,,Karim,,,Al-Yemeni,Karim Al-Yemeni,56,أنثى,karimalyemeni357@hotmail.com,+967753940820 ext 56,Hodaydah,YE,2024-15-40,"Jul 07, 2022",1,293050 YER,Home,1,غير متاح,"Street 60, Sanaa"
+1681,,,,Mona,Al-Yemeni,Mona Al-Yemeni,999,Male,monaalyemeni793@outlook.com,+967727686424 ext 47,Taiz ,اليمن,2020-12-13,2024-11-11T00:00:00Z,20,256.65 USD,Sports,n,,Marib ١٦ يوليو
+1589,,منى,,,Al-Masri,منى Al-Masri,28,N/A,منىalmasri972@yahoo.com,+96770656773,Taiz,Yemen,2024-05-19T00:00:00Z,02 May 2020,20,621.57 USD,Grocery,y,,Aden-Khor Maksar
+1291,,,Hussain,,Qasem,Hussain Qasem,36,Female,hussainqasem306@gmail.com,+9677-42955238,Ibb ,اليمن,2025-04-12T00:00:00Z,2020-09-04,3,880.08💲,Toys,No,,"Street 60, Sanaa"
+1412,Dina,,,,Saeed,,N/A,ذكر,dinasaeed209@outlook.com,+967769926758 ext 80,Marib,YE,2024-15-40,12-01-2023,15,free,Clothng,y,??,
+1863,,يحيى,,,Al-Yemeni,يحيى Al-Yemeni,17,ذكر,يحيىalyemeni160@gmail.com,+967761542767,Mukalla,Republic of Yemen,03-13-2023,12 August 2024,999,$916.04,Boks,Yes, ,
+1631,رامي,,,,Al-Balushi,رامي Al-Balushi,عشرون,F,راميalbalushi812@yahoo.com,+967706962144,Marib ,اليمن,19 February 2022,"Nov 10, 2021",50,$1010.33,Clothing,n,غير متاح,
+1214,Yahya,,,,AbuBakr,Yahya AbuBakr,34,F,yahyaabubakr201@example.com,+96774249302,Hodaydah,اليمن,2024-15-40,2024-15-40,50,$1479.67,Clothing,y,,
+1866,أسامة,,,,Kareem,,ثلاثين,ذكر,أسامةkareem76@outlook.com.com,+967778044498,Taiz ,YE,2024-03-12,2021-06-09,20,250.76 USD,Clothing,Yes,??,Shibam/ Hadhramaut
+1359,عادل,,,,Kareem,عادل Kareem,999,Male,عادلkareem86@yahoo.com,+967784206105,Sanaaa,Yemen,15 January 2023,2021-11-24T00:00:00Z,1,721.94 USD,Sports,TRUE,,
+1181,,,,أسامة,Qasem,أسامة Qasem,-5,N/A,أسامةqasem661@gmailc0m,+967771988124,Ibb,Republic of Yemen,"Jul 03, 2025",13 August 2023,15,-34.48,Clothing,y,,Ibb City
+1861,علي,,,,Al-Masri,علي Al-Masri,خمسة وعشرون,ذكر,عليalmasri479@yahoo.com,967711920858,Amran,,2023-11-04,2023-05-13T00:00:00Z,10,259.31 usd,Toys,TRUE,,Marib ١٦ يوليو
+1381,,Huda,,,AbuBakr,Huda AbuBakr,20,F,hudaabubakr430@gmail.com,+967742088657,Taiz,YE,2021-09-03,"Dec 31, 2020",100,49.6 ,Beauti,0,لا يوجد,"Street 60, Sanaa"
+1100,,,,فرح,Al-Masri,فرح Al-Masri,N/A,F,فرحalmasri579outlook.com,+96772959896,Mukalla,Republic of Yemen,10 December 2020,04 March 2023,15,86015 YER,Home,✔️,,Ibb City
+1874,,,,كريم,Al-Mutairi,,خمسة وعشرون,Male,كريمalmutairi985@outlook.com,+967772237712,Marib,اليمن,2024-15-40,"Mar 16, 2020",1,532.64 ,Home,✔️,—,"Hadda, Sana'a"
+1136,,,,حسين,Qasem,حسين Qasem,-5,F,حسينqasem205@gmail.c0m,+967701889398,Mukala,YE,"Feb 06, 2020",07 July 2023,3,-518.16,Toys,✔️,,Aden-Khor Maksar
+1177,,,,Rami,Fahd,,N/A,ذكر,ramifahd562@yahoo.com,+967755262252,Ibb,YE,04 January 2024,2022-03-09T00:00:00Z,3,634.8 USD,Books,y,لا يوجد,
+1505,,حسن,,,AbuBakr,,999,أنثى,حسنabubakr209@h0tmail.c0m,+967776657828,Amran,YE,"Jan 17, 2025",07/03/2025,3,-1373.08,Clothing,1,N/A,
+1560,,,Farah,,AbuBakr,Farah AbuBakr,999,M,farahabubakr320@yahoocom,+967708962912 ext 21,Shibm,YE,08-13-2021,04-13-2025,2,1212.07 USD,Groceries,No,—,
+1597,,سالم,,,Al-Mutairi,سالم Al-Mutairi,ثلاثون,M,سالمalmutairi906@example.com,+967779414336,Hodeida,اليمن,2020-11-18T00:00:00Z,05-02-2023,50,674.97 USD,Sports,y,غير متاح,
+1947,,,Hussain,,AL-Hakim,Hussain AL-Hakim,999,M,hussainalhakim628@yahoo.com,+967716944674,Aden,Republic of Yemen,08-12-2021,19 April 2022,4,-944.14,Clothing,No,لا يوجد,Marib ١٦ يوليو
+1040,,,,Mona,Al-Hasani,,999,أنثى,monaalhasani631@gmail.com,967737546086,Dhamar,اليمن,30/04/2025,2022-01-12,100,1352.79 USD,Electrnics,1,,Taiz - Hawban
+1341,Omar,,,,Saeed,Omar Saeed,21,M,omarsaeed150@hotmail.com,+96773030172,Ibb,اليمن,2025-05-03,2025-03-10,20,-461.56,Boks,No,لا يوجد,
+1003,,,Huda,,Al-Shami,Huda Al-Shami,56,Female,hudaalshami168@example.com,+967736231783,Shbam,YE,03/11/2023,22 April 2024,3,1208.06💲,Groceries,FALSE,غير متاح,Taiz - Hawban
+1452,,,Rami,,Al-Balushi,,27,F,ramialbalushi892@example.com,967720184631,Shibm,Republic of Yemen,02-08-2021,12 June 2023,15,349240 YER,Sports,0,غير متاح,"Street 60, Sanaa"
+1824,,,,Huda,Fahd,Huda Fahd,40,N/A,hudafahd832@gmail.com,+967721579010 ext 59,Hodeidah,Republic of Yemen,10 June 2022,2024-15-40,4,347605 YER,Home,No,🙂,"Hadda, Sana'a"
+1818,منى,,,,Saeed,,19,أنثى,منىsaeed969@yahoo.com,967757277680,Aadin,,2024-15-40,2020-11-12,3,-1318.98,Toys,y,🙂,Ibb City
+1069,,,مها,,Saeed,مها Saeed,48,Male,مهاsaeed731@gmail.c0m,+967763584863,Mukalla,YE,2024-15-40,2021-10-14,50,-450.6,Sports,❌,,Ibb City
+1209,,Omar,,,Hamad,Omar Hamad,49,Male,omarhamad46@gmail.com,+967779763928,Sanaa,Yemen,02 December 2022,06/03/2024,50,959.18💲,Beauty,FALSE,,
+1609,Maha,,,,Al-Shami,,N/A,Male,mahaalshami509@example.com,+967743948395,Mukalla,اليمن,"May 14, 2024",11-04-2024,0,$279.28,Electrnics,❌,—,
+1421,,منى,,,AL-Hakim,منى AL-Hakim,46,أنثى,منىalhakim35@gmail.c0m,+967703212026,Adeen,,11-10-2024,2024-15-40,5,$1046.15,Books,No,غير متاح,
+1046,,,Laila,,AbuBakr,Laila AbuBakr,58,F,lailaabubakr649@@gmail.c0m,+96771231550,Amran,اليمن,2021-11-29,30 September 2021,50,1325.3 ,Electronics,No,,Ibb City
+1847,,Mona,,,Qasem,Mona Qasem,999,أنثى,monaqasem690@yahoo.com.com,+967726605629,Shibam,Republic of Yemen,02 August 2021,05-30-2025,2,free,Books,y,—,Taiz - Hawban
+1340,,,,نور,Qasem,نور Qasem,26,F,نورqasem261@0utl00k.c0m,+9677-93216275,Hodeidah,YE,03/01/2024,"Sep 08, 2023",20,630.98 ,Toys,1,,Taiz - Hawban
+1410,,,,حسن,Kareem,حسن Kareem,24,Male,حسنkareem631@0utl00k.c0m,+967749353022,Sanaa,YE,2021-04-20,21/01/2020,999,1212.08💲,Electronics,Yes,N/A,"Street 60, Sanaa"
+1112,,,Laila,,Nasser,Laila Nasser,47,N/A,lailanasser560@yahoo.com,+9677-32900372,Sanaaa,YE,14/01/2023,"Sep 15, 2024",0,free,sports ,y,—,Taiz - Hawban
+1225,Adel,,,,Hamad,Adel Hamad,-5,N/A,adelhamad549@0utl00k.c0m,+967748173202,Sanaa,Yemen,01-18-2022,21/05/2025,15,436.71💲,Electronics,1,N/A,
+1545,,,عمر,,Kareem,عمر Kareem,-5,F,عمرkareem778@gmail.com,+96776373621,Ibb,Yemen,20/07/2022,21/11/2021,15,$466.45,Boks,FALSE,??,"Hadda, Sana'a"
+1074,,,ليلى,,Al-Hasani,,52,Female,ليلىalhasani871@example.com,+967723496796,San3a,اليمن,06-01-2024,02 April 2025,4,16.38 usd,Groceries,n,,Ibb City
+1048,,,Osama,,Saeed,,17,F,osamasaeed590@gmail.com,+967754280720,Aden,اليمن,2024-15-40,17 December 2020,50,517595 YER,Toys,No,N/A,Shibam/ Hadhramaut
+1315,Hassan,,,,Mahdi,Hassan Mahdi,N/A,F,hassanmahdi877@@hotmailcom,96770507002,Taiz,Republic of Yemen,04 October 2023,09-19-2022,1,182665 YER,Grocery,0,,Aden-Khor Maksar
+1114,,,عادل,,Al-Balushi,عادل Al-Balushi,28,Female,عادلalbalushi109@examplec0m,+967762552858,Marib,YE,14/07/2022,2021-06-26T00:00:00Z,1,$1029.87,sports ,❌,,Taiz - Hawban
+1097,,,Omar,,AL-Hakim,Omar AL-Hakim,63,Female,omaralhakim164@example.com,+967757226329,Amran,YE,"Jan 16, 2021",04/06/2022,999,297.99 ,Toys,Yes,N/A,Taiz - Hawban
+1738,,دينا,,,Qasem,دينا Qasem,24,ذكر,ديناqasem224@outlook.com,+967789792714,Mukala,,2024-15-40,23/07/2020,1,free,Boks,TRUE,,Aden-Khor Maksar
+1215,,,حسن,,AL-Hakim,حسن AL-Hakim,43,أنثى,حسنalhakim326@example.com,+967754496780,Taiz,اليمن,2020-10-11,2022-02-26T00:00:00Z,5,233.52💲,Sport,TRUE, ,"Street 60, Sanaa"
+1570,,,ليلى,,Fahd,ليلى Fahd,30,Female,ليلىfahd949@outlook.com.com,+967772774096,Amran,اليمن,06/03/2023,15/06/2020,50,696395 YER,Home,Yes,??,Shibam/ Hadhramaut
+1124,,,,Adel,Nasser,Adel Nasser,34,N/A,adelnasser100example.com,+967722928708,Mokalla,Yemen,23 September 2021,08-22-2022,100,963.69 USD,Home,1,غير متاح,Aden-Khor Maksar
+1107,,ليلى,,,Al-Shami,ليلى Al-Shami,31,F,ليلىalshami512@0utl00k.c0m,+967709531069,Marib ,Republic of Yemen,27/09/2020,"Sep 14, 2024",5,130610 YER,Groceries,Yes,—,"Street 60, Sanaa"
+1596,,Salem,,,Al-Shami,Salem Al-Shami,55,Female,salemalshami935@gmail.c0m,+967749209911,Hodaydah,اليمن,"Nov 11, 2020",2024-15-40,15,259.13 USD,Clothing,1,—,"Hadda, Sana'a"
+1018,Osama,,,,Qasem,,999,N/A,osamaqasem824@outlook.com,+967769519112,Aden,اليمن,30 September 2020,09-29-2023,20,1425.18 ,Toyz,✔️,??,Marib ١٦ يوليو
+1743,,,Yahya,,Nasser,Yahya Nasser,57,Male,yahyanasser293outlook.com,+9677-35365829,Ibb,Republic of Yemen,2020-04-29,03 January 2023,5,free,Toyz,y,??,Shibam/ Hadhramaut
+1099,,,Omar,,Qasem,Omar Qasem,24,ذكر,omarqasem499@outlook.com,+967793070991,Taiz ,,12-07-2020,2020-10-14,15,1298.62 ,Boks,TRUE,N/A,Shibam/ Hadhramaut
+1323,,,,عمّار,Al-Yemeni,عمّار Al-Yemeni,54,F,عمارalyemeni733@gmail.com,+967720766764,Mukalla,Republic of Yemen,10-03-2022,2024-15-40,999,735.6 USD,Toyz,No,??,"Street 60, Sanaa"
+1383,,نور,,,Qasem,,41,Male,نورqasem602@example.com,+967727626276,Dhamar,اليمن,06 May 2023,28/07/2024,1,645.4 ,Home,No,🙂,Aden-Khor Maksar
+1366,,,,نور,Al-Mutairi,نور Al-Mutairi,55,Male,نورalmutairi843@yahoo.com,+967775067208,Dhamar,اليمن,"Oct 03, 2021",2022-04-09T00:00:00Z,2,$558.79,Books,No,—,"Hadda, Sana'a"
+1511,,,,هدى,Al-Masri,,39,Female,هدىalmasri749@yahoocom,+967752137114,Marib ,Yemen,03 June 2022,2020-10-21,10,-813.39,Toys,TRUE,غير متاح,Taiz - Hawban

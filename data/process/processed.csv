@@ -1,0 +1,718 @@
+CustomerID,LastName,FullName,Age,Gender,Email,Phone,City,Country,SignUpDate,LastPurchaseDate,OrderCount,TotalRevenue,PreferredCategory,IsActive,Address,FirstName
+1162.0,AbuBakr,Maha AbuBakr,24,ذكر,mahaabubakr881@gmail.com,+967791854295,Aadin,Yemen,2024/15/40,2023/05/13,20,89240.0,Clothing,False,Street 60,Maha
+1771.0,Al-Yemeni,ليلى Al-Yemeni,33,أنثى,alyemeni573@hotmail.com,+967753803762,Hodaydah,Yemen,2022/02/12,2024/05/12,5,0.0,Sports,True,Shibam/ Hadhramaut,ليلى
+1432.0,AbuBakr,كريم AbuBakr,54,غير محدد,abubakr436@@hotmail.com,+96770314498,Aadin,Yemen,"08,/06/2025",23/08/2022,10,1450.41,Sports,True,Marib ١٦ يوليو,كريم
+1523.0,Fahd,Maha Fahd,54,غير محدد,mahafahd224@example.com,+967746272775,Hodaydah,Yemen,2024/03/24,2020/05/06,5,0.0,Beuaty,False,Street 60,Maha
+1755.0,Al-Mutairi,Yahya Al-Mutairi,58,ذكر,yahyaalmutairi891@hotmail.com,+967755989780,Hodaydah,Yemen,31/07/2020,08/12/2020,4,90.09,Books,True,Street 60,Yahya
+1774.0,Saeed,Maha Saeed,59,غير محدد,mahasaeed880@h0tmail.c0m,+9677-54503164,Dhamar,Yemen,2023/06/13,2020/05/16,0,478005.0,Groceries,True,Ibb City,Maha
+1314.0,Al-Balushi,Ammar Al-Balushi,26,غير محدد,ammaralbalushi939example.com,+967797514246,Dhamar,Yemen,25/07/2025,2024/15/40,1,757.83,Beuaty,False,غير موجود,Ammar
+1201.0,AL-Hakim,Mona AL-Hakim,999,غير محدد,monaalhakim709@gmail.com,+967795491852,Aadin,Yemen,21/08/2020,22/07/2023,20,1090.99,Toyz,True,Marib ١٦ يوليو,Mona
+1600.0,AL-Hakim,مها AL-Hakim,40,أنثى,alhakim741gmail.com,+9677-43284762,Shibam,Yemen,"18,/06/2020",2024/15/40,1,670855.0,Electronics,False,Aden-Khor Maksar,مها
+1008.0,Al-Mutairi,سالم Al-Mutairi,62,ذكر,almutairi746@gmail.c0m,+967714665841,Taiz,Yemen,10/01/2021,2021/05/26T00:00:00Z,1,646185.0,Electronics,False,Hadda,سالم
+1132.0,Al-Balushi,ليلى Al-Balushi,32,ذكر,albalushi534@outlook.com,+967753304911,Marib,,"18,/08/2023",01/08/2021,1,253040.0,Home,True,غير موجود,ليلى
+1854.0,Mahdi,Osama Mahdi,17,غير محدد,osamamahdi682@outlook.com,+967754297985,Aadin,,2025/03/25,2024/02/14,10,714.37,Books,False,Marib ١٦ يوليو,Osama
+1912.0,Saeed,Farah Saeed,46,ذكر,farahsaeed959@gmail.com,+967786996788,Taiz,Yemen,2024/15/40,21/08/2020,10,1165.23,Sports,False,Ibb City,Farah
+1501.0,Nasser,Nadia Nasser,55,غير محدد,nadianasser354@yahoo.com.com,+967791695012,Shibam,Yemen,12/30/2024,2024/09/28T00:00:00Z,2,611005.0,Electronics,False,غير موجود,Nadia
+1448.0,AbuBakr,ليلى AbuBakr,58,غير محدد,abubakr317@gmail.com,+967718986566,Taiz,Yemen,"Jan 02, 2020",2021/02/14T00:00:00Z,4,278.93,Beuaty,False,Aden-Khor Maksar,ليلى
+1211.0,Qasem,Adel Qasem,999,أنثى,adelqasem945@example.c0m,+967762504573,Dhamar,Yemen,22/07/2022,12/08/2023,15,710650.0,Books,False,Aden-Khor Maksar,Adel
+1210.0,Al-Masri,منى Al-Masri,55,ذكر,almasri556@example.c0m,+96774274632,Hodaydah,,2021/05/16,"29,/09/2021",5,39230.0,Electronics,False,Street 60,منى
+1873.0,Al-Balushi,Laila Al-Balushi,44,غير محدد,lailaalbalushi799@example.com,967757881652,Shibam,Yemen,2024/11/08,06/04/2021,1,0.0,Books,True,Hadda,Laila
+1948.0,AL-Hakim,أسامة AL-Hakim,-5,ذكر,alhakim233@gmail.com,+967778541908,Aadin,Yemen,"14,/08/2024",2024/15/40,15,1376.77,Toyz,False,غير موجود,أسامة
+1240.0,Saeed,Dina Saeed,999,غير محدد,dinasaeed819@example.com,+967759338400,Dhamar,Yemen,"12,/10/2020",27/08/2020,10,332.5,Home,False,Marib ١٦ يوليو,Dina
+1814.0,Mahdi,Karim Mahdi,31,ذكر,karimmahdi231@outlook.com,+967778753507,Mokalla,Yemen,2024/01/22,24/11/2022,10,744815.0,Electronics,False,Hadda,Karim
+1720.0,Nasser,Huda Nasser,31,ذكر,hudanasser283@outlook.com.com,+967749384436,Aadin,Yemen,06/01/2021,26/03/2025,0,0.0,Toyz,False,Aden-Khor Maksar,Huda
+1578.0,Mahdi,أسامة Mahdi,30,أنثى,mahdi272example.com,967730765501,Dhamar,Yemen,2022/03/24,2024/15/40,4,674745.0,Electronics,False,Street 60,أسامة
+1271.0,Kareem,عمّار Kareem,37,ذكر,عمارkareem697@hotmail.com.com,+967750138147,Hodaydah,Yemen,2020/02/29,28/08/2024,15,716455.0,Electronics,False,Ibb City,عمّار
+1714.0,Al-Yemeni,Ali Al-Yemeni,999,ذكر,alialyemeni167@examplecom,+967710893092,Aadin,Yemen,2022/09/24,24/04/2020,20,1453.34,Toyz,False,Shibam/ Hadhramaut,Ali
+1393.0,Mahdi,Noor Mahdi,40,غير محدد,noormahdi516@gmail.c0m,+967783499311,Ib,Yemen,"07,/10/2021",2020/12/07,15,21.57,Home,False,غير موجود,Noor
+1148.0,Fahd,سامي Fahd,58,ذكر,fahd805@yahoocom,+967738468887,Sanaa,Yemen,21/02/2021,07/03/2020,15,1302.38,Clothing,False,Taiz - Hawban,سامي
+1277.0,Al-Mutairi,Ali Al-Mutairi,47,غير محدد,alialmutairi600@@gmail.com,+96773957160,Sanaa,Yemen,2020/01/17,01/10/2024,10,1106.27,Books,False,Shibam/ Hadhramaut,Ali
+1918.0,Kareem,Salem Kareem,40,غير محدد,salemkareem80outlook.com,+967742070223,Ibb ,Yemen,2024/15/40,2020/03/06,2,1049.18,Electronics,False,Ibb City,Salem
+1606.0,Al-Yemeni,Omar Al-Yemeni,999,غير محدد,omaralyemeni969@outlook.com,+967739005267,Amran,Yemen,"Jan 16, 2024",11/27/2021,2,1438.93,Electronics,False,Shibam/ Hadhramaut,Omar
+1537.0,Al-Yemeni,علي Al-Yemeni,19,غير محدد,alyemeni995@@yahoo.com,96775003918,Sanaa,Yemen,2024/04/26,02/09/2020,4,699270.0,Clothing,False,Ibb City,علي
+1197.0,Al-Balushi,ليلى Al-Balushi,40,أنثى,albalushi326example.com,+967771532887,Marib,Yemen,2024/01/29,2021/10/14T00:00:00Z,10,0.0,Sports,True,Taiz - Hawban,ليلى
+1300.0,AL-Hakim,كريم AL-Hakim,999,ذكر,alhakim961@gmail.com,+967703485913,Ib,Yemen,2020/07/29,2023/12/31,3,0.0,Home,True,Ibb City,كريم
+1599.0,Saeed,كريم Saeed,50,ذكر,saeed563@hotmail.com.com,967723932371,Ib,Yemen,02/07/2024,"02,/12/2023",20,664.92,Groceries,False,Aden-Khor Maksar,كريم
+1186.0,Al-Balushi,سامي Al-Balushi,40,ذكر,albalushi564@yahoo.com,+967745300210,Shibam,Yemen,26/03/2025,"07,/10/2021",5,619.98,Sports,False,Marib ١٦ يوليو,سامي
+1676.0,Fahd,عمّار Fahd,56,غير محدد,عمارfahd235@example.com,+967701228910,Taiz ,Yemen,2020/08/30,2021/08/25,15,661165.0,Books,True,Aden-Khor Maksar,عمّار
+1852.0,Al-Balushi,سامي Al-Balushi,-5,ذكر,albalushi469hotmail.com,+967797675803,Dhamar,Yemen,12/04/2024,01/09/2025,15,1315.57,Beuaty,False,غير موجود,سامي
+1857.0,Al-Mutairi,رامي Al-Mutairi,999,ذكر,almutairi469@yahoo.com,+967700815480,Hodaydah,,2021/06/21,17/04/2023,0,1043.95,Beuaty,False,غير موجود,رامي
+1081.0,AL-Hakim,عمر AL-Hakim,999,ذكر,alhakim609yah00.c0m@,+96778023333,Ib,Yemen,04/03/2022,10/01/2023,0,1490.24,Home,False,Taiz - Hawban,عمر
+1878.0,Hamad,ليلى Hamad,999,ذكر,hamad99@outlook.com,+967737000747,Marib,Yemen,27/06/2024,"Jan 16, 2021",1,606.41,Sports,True,Street 60,ليلى
+1307.0,Kareem,Nadia Kareem,31,غير محدد,nadiakareem911@yahoo.com,+967721100279,Mokalla,Yemen,02/10/2020,08/27/2021,5,64.11,Home,True,Ibb City,Nadia
+1205.0,Al-Yemeni,مها Al-Yemeni,62,أنثى,alyemeni185@outlook.com,+967731235369,Sanaa,Yemen,02/19/2020,2024/06/19,3,1498.48,Home,False,Taiz - Hawban,مها
+1006.0,AbuBakr,فرح AbuBakr,39,غير محدد,abubakr247@hotmail.com,967710570592,Aadin,,2024/04/17,09/13/2023,20,792.69,Clothing,False,غير موجود,فرح
+1877.0,Al-Hasani,أسامة Al-Hasani,45,غير محدد,alhasani516@hotmail.com,+967707170147,Mokalla,Yemen,01/11/2022,"24,/('05', 'May')/2023",0,63.94,Electronics,False,Marib ١٦ يوليو,أسامة
+1163.0,Saeed,سامي Saeed,30,غير محدد,saeed391@outlook.com,+967799508223,Shibam,Yemen,2022/05/21,04/09/2022,1,1315.46,Beuaty,False,Marib ١٦ يوليو,سامي
+1350.0,Saeed,Huda Saeed,40,غير محدد,hudasaeed445@example.com,+967737879379,Ib,,08/11/2020,17/01/2021,1,1491.4,Toyz,False,Hadda,Huda
+1345.0,Al-Masri,عمّار Al-Masri,38,ذكر,عمارalmasri175@outlook.com,+967715197944,Shibam,Yemen,17/08/2021,24/08/2021,0,854.34,Books,False,Ibb City,عمّار
+1855.0,Kareem,Farah Kareem,40,غير محدد,farahkareem587@outlook.com,+967740893447,Mokalla,,2024/11/13T00:00:00Z,03/28/2024,10,1266.14,Sports,False,غير موجود,Farah
+1499.0,Fahd,عادل Fahd,999,ذكر,fahd182@gmail.com,+967733824764,Amran,Yemen,09/04/2021,"18,/08/2023",5,71655.0,Electronics,False,غير موجود,عادل
+1562.0,Al-Balushi,Ammar Al-Balushi,40,ذكر,ammaralbalushi295@0utl00k.c0m,+967765760850,Mokalla,Yemen,12/25/2024,"24,/('05', 'May')/2025",20,909.26,Sports,True,Marib ١٦ يوليو,Ammar
+1876.0,AL-Hakim,Dina AL-Hakim,63,أنثى,dinaalhakim381@gmail.com,+967773012855,Ibb ,Yemen,09/13/2023,2023/01/11,10,913.1,Toyz,True,Taiz - Hawban,Dina
+1549.0,Al-Shami,أسامة Al-Shami,39,ذكر,alshami116@example.com,+967735686818,Taiz,Yemen,28/02/2025,10/09/2022,3,718.72,Clothing,True,Marib ١٦ يوليو,أسامة
+1526.0,Al-Yemeni,Dina Al-Yemeni,43,غير محدد,dinaalyemeni682yahoo.com,967714228623,Dhamar,,2021/08/15,2024/15/40,3,10960.0,Clothing,False,Shibam/ Hadhramaut,Dina
+1292.0,Kareem,Dina Kareem,17,غير محدد,dinakareem692@example.com.com,+967774451573,Shibam,Yemen,2022/07/02,07/26/2023,2,1478.0,Home,True,Ibb City,Dina
+1049.0,Al-Mutairi,فرح Al-Mutairi,65,ذكر,almutairi117@gmail.com,+967726025314,Taiz,Yemen,2020/07/29,2021/02/08,2,984.12,Sports,False,غير موجود,فرح
+1789.0,Saeed,مها Saeed,28,ذكر,saeed983@outlook.com,+967716081719,Ibb ,Yemen,19/02/2021,"02,/03/2021",20,0.0,Sports,False,Marib ١٦ يوليو,مها
+1862.0,Hamad,Yahya Hamad,64,غير محدد,yahyahamad432@yahoocom,+96773550899,Shibam,Yemen,"14,/07/2023",07/08/2023,20,1312.88,Electronics,True,غير موجود,Yahya
+1247.0,Nasser,دينا Nasser,24,ذكر,nasser708@outlook.com,+967759315901,Marib,Yemen,24/12/2023,04/03/2024,3,1042.13,Clothing,True,Aden-Khor Maksar,دينا
+1559.0,Mahdi,Ali Mahdi,32,غير محدد,alimahdi934@yahoo.com,+9677-64227310,Shibam,,05/11/2023,2021/02/04T00:00:00Z,10,1141.66,Clothing,False,Street 60,Ali
+1236.0,Al-Masri,Omar Al-Masri,999,أنثى,omaralmasri780@yahoo.com,+967747340158,Amran,Yemen,2020/04/21,12/08/2021,20,93130.0,Sports,False,Ibb City,Omar
+1036.0,Al-Shami,يحيى Al-Shami,40,غير محدد,alshami453@example.com,+96777886253,Ibb ,Yemen,27/09/2024,2022/02/26T00:00:00Z,1,858.95,Books,False,غير موجود,يحيى
+1695.0,Nasser,علي Nasser,58,ذكر,nasser83@hotmail.com,+967705854522,Dhamar,Yemen,"08,/08/2024",2021/02/12,15,646.71,Electronics,False,غير موجود,علي
+1171.0,AL-Hakim,Ali AL-Hakim,32,ذكر,alialhakim276@example.com,+967782286747,Amran,Yemen,"08/('05', 'May')/2022",01/02/2022,10,271.88,Beuaty,False,Taiz - Hawban,Ali
+1701.0,Qasem,عمّار Qasem,-5,غير محدد,عمارqasem86@hotmail.com,+967700087245,Taiz ,Yemen,19/01/2025,2024/15/40,5,91.63,Toyz,False,غير موجود,عمّار
+1727.0,Qasem,Omar Qasem,-5,ذكر,omarqasem572@yahoo.com,+967784841711,Mokalla,Yemen,05/03/2025,06/20/2021,4,719.02,Books,True,Taiz - Hawban,Omar
+1768.0,Al-Balushi,Huda Al-Balushi,65,ذكر,hudaalbalushi18@hotmail.com,+967747974300,Hodaydah,,2021/01/27T00:00:00Z,06/27/2025,4,427650.0,Sports,False,Marib ١٦ يوليو,Huda
+1376.0,Kareem,Dina Kareem,27,ذكر,dinakareem447@example.com,+967788530765,Hodaydah,,2024/15/40,2024/10/21,1,157.96,Toyz,True,Ibb City,Dina
+1686.0,Al-Shami,نادية Al-Shami,52,ذكر,alshami125yahoo.com,967715699847,Sanaa,Yemen,"09,/('05', 'May')/2020",03/01/2022,10,1365.29,Sports,True,Street 60,نادية
+1051.0,Qasem,فرح Qasem,999,أنثى,qasem177gmail.com,+967794975377,Mokalla,,21/11/2020,22/02/2025,10,1019.15,Home,False,Hadda,فرح
+1871.0,Al-Masri,أسامة Al-Masri,49,غير محدد,almasri492@examplecom,+967787461289,Hodaydah,Yemen,26/09/2021,07/04/2025,4,247.14,Groceries,False,غير موجود,أسامة
+1611.0,Al-Masri,فرح Al-Masri,49,غير محدد,almasri601@hotmail.com.com,+9677-54664065,Taiz ,Yemen,"27,/('05', 'May')/2023",2020/10/29,15,508.2,Books,False,Aden-Khor Maksar,فرح
+1621.0,Al-Masri,أسامة Al-Masri,54,غير محدد,almasri732@outlook.com,+967718754310,Amran,Yemen,2023/05/06,"09,/02/2020",1,739.41,Books,True,Aden-Khor Maksar,أسامة
+1237.0,Al-Shami,حسين Al-Shami,20,ذكر,alshami714@yahoo.com.com,+967720199508,Sanaa,Yemen,2024/15/40,2024/15/40,15,667.18,Clothing,False,Street 60,حسين
+1417.0,Al-Yemeni,نور Al-Yemeni,61,ذكر,alyemeni112example.com,+9677-59567530,Ib,Yemen,14/03/2023,"11,/08/2024",1,1314.09,Home,False,غير موجود,نور
+1273.0,AbuBakr,ليلى AbuBakr,28,غير محدد,abubakr488@outlook.com,+967780576371,Marib ,,01/16/2021,2022/05/22,20,696.63,Clothing,False,Marib ١٦ يوليو,ليلى
+1945.0,AL-Hakim,Hussain AL-Hakim,22,أنثى,hussainalhakim356@gmail.com,+9677-42200544,Dhamar,Yemen,03/12/2020,"22,/12/2022",0,656.43,Home,False,Street 60,Hussain
+1831.0,AL-Hakim,Hussain AL-Hakim,64,ذكر,hussainalhakim83@yahoo.com,+967726040674,Hodaydah,Yemen,2025/04/11,2023/04/09,2,344805.0,Books,True,Hadda,Hussain
+1688.0,Mahdi,Ali Mahdi,999,غير محدد,alimahdi603@hotmail.com,+967710003633,Sanaa,Yemen,2024/15/40,30/09/2023,4,22.03,Beuaty,True,Hadda,Ali
+1058.0,Qasem,Sami Qasem,-5,ذكر,samiqasem520@example.com,+967752405812,Amran,Yemen,03/06/2021,01/01/2022,5,986.51,Home,True,غير موجود,Sami
+1799.0,Qasem,Hassan Qasem,50,ذكر,hassanqasem441@gmail.com,+967754304950,Shibam,Yemen,06/06/2021,"26/('05', 'May')/2022",20,192.54,Electronics,False,Marib ١٦ يوليو,Hassan
+1374.0,Al-Balushi,عمّار Al-Balushi,16,ذكر,عمارalbalushi741@example.com,+9677-82746890,Hodaydah,Yemen,2020/11/04T00:00:00Z,2025/03/27,5,1455.04,Electronics,False,Ibb City,عمّار
+1053.0,Qasem,Laila Qasem,24,ذكر,lailaqasem808@gmail.com.com,+967772446804,Sanaa,Yemen,29/11/2024,"25,/09/2020",2,1247.44,Groceries,False,Shibam/ Hadhramaut,Laila
+1753.0,AbuBakr,عمّار AbuBakr,41,غير محدد,عمارabubakr829@example.c0m,+967703728160,Taiz,Yemen,28/04/2023,26/05/2020,10,229.57,Toyz,False,Taiz - Hawban,عمّار
+1557.0,Al-Mutairi,نور Al-Mutairi,54,غير محدد,almutairi238@outlook.com.com,+967711005469,Taiz,Yemen,"08,/10/2024",2022/02/17,4,1010.78,Home,False,Ibb City,نور
+1029.0,Al-Masri,Osama Al-Masri,26,غير محدد,osamaalmasri845@hotmail.com,+967738736657,Hodaydah,Yemen,14/04/2025,01/10/2023,1,1334.41,Toyz,True,Hadda,Osama
+1459.0,Hamad,أسامة Hamad,999,غير محدد,hamad182@yahoo.com,+967700447935,Dhamar,Yemen,2024/15/40,"24,/02/2022",10,0.0,Toyz,False,Marib ١٦ يوليو,أسامة
+1509.0,Mahdi,هدى Mahdi,34,ذكر,mahdi643@gmailcom,+967788316904,Dhamar,Yemen,23/09/2024,18/12/2022,2,1446.35,Groceries,True,Marib ١٦ يوليو,هدى
+1104.0,AL-Hakim,حسن AL-Hakim,26,غير محدد,alhakim982@0utl00k.c0m,+967792421237,Hodaydah,Yemen,2024/15/40,2021/07/15,5,559.34,Groceries,False,غير موجود,حسن
+1896.0,Qasem,Ammar Qasem,40,غير محدد,ammarqasem847@outlook.com,+9677-85493329,Dhamar,,11/26/2023,10/01/2024,20,681860.0,Sports,False,Ibb City,Ammar
+1704.0,AbuBakr,Osama AbuBakr,40,ذكر,osamaabubakr987@gmail.c0m,967777525372,Shibam,Yemen,2024/15/40,08/15/2024,1,538200.0,Electronics,False,Marib ١٦ يوليو,Osama
+1189.0,Al-Hasani,مها Al-Hasani,999,ذكر,alhasani650@example.com,967751336531,Marib,,2023/03/02,"25,/10/2022",2,1098.04,Sports,False,Hadda,مها
+1675.0,AL-Hakim,Sami AL-Hakim,35,غير محدد,samialhakim502@outlook.com,+967745622852,Dhamar,Yemen,21/04/2024,2021/03/28,20,45.76,Home,True,Shibam/ Hadhramaut,Sami
+1811.0,Saeed,Huda Saeed,26,غير محدد,hudasaeed130@gmail.com,+967789681400,Sanaa,,2022/03/13T00:00:00Z,11/12/2023,5,0.0,Groceries,True,Ibb City,Huda
+1139.0,Mahdi,Omar Mahdi,999,ذكر,omarmahdi303@hotmailcom,+967773569939,Dhamar,Yemen,2021/04/25,2023/10/07,1,1004.36,Groceries,False,Hadda,Omar
+1055.0,Hamad,فرح Hamad,48,ذكر,hamad933@0utl00k.c0m,+967760549373,Amran,Yemen,03/22/2022,27/04/2021,1,44.71,Sports,False,Aden-Khor Maksar,فرح
+1118.0,Al-Shami,Karim Al-Shami,46,ذكر,karimalshami239@hotmail.com,+967713439803,Sanaa,Yemen,2023/03/25T00:00:00Z,21/06/2024,2,889.8,Sports,False,غير موجود,Karim
+1457.0,Kareem,نور Kareem,47,ذكر,kareem766@h0tmail.c0m,+967749552038,Dhamar,Yemen,2020/03/01,2023/04/12,5,624.55,Clothing,False,Taiz - Hawban,نور
+1281.0,Qasem,Omar Qasem,34,أنثى,omarqasem511@outlook.com,+9677-13327047,Taiz,Yemen,03/10/2024,06/08/2025,0,1214.19,Clothing,False,غير موجود,Omar
+1657.0,Saeed,سامي Saeed,40,ذكر,saeed529outlook.com,+967701762146,Marib ,Yemen,2020/08/07,2020/03/03T00:00:00Z,1,0.0,Beuaty,False,Shibam/ Hadhramaut,سامي
+1318.0,Al-Shami,كريم Al-Shami,38,غير محدد,alshami670@yah00.c0m,+967752235749,Hodaydah,,2022/01/25,18/12/2024,4,750.62,Sports,False,غير موجود,كريم
+1280.0,AL-Hakim,Farah AL-Hakim,51,ذكر,farahalhakim349@outlook.com,+967706264794,Taiz,,"22,/('05', 'May')/2023",2023/12/17,15,1444.06,Electronics,False,Marib ١٦ يوليو,Farah
+1037.0,AbuBakr,Hassan AbuBakr,40,ذكر,hassanabubakr225@example.com,+96778333460,Aadin,Yemen,"Jan 24, 2025",21/03/2020,15,548.88,Books,False,Aden-Khor Maksar,Hassan
+1364.0,AbuBakr,دينا AbuBakr,24,ذكر,abubakr27@yahoo.com,+967757003442,Shibam,Yemen,2022/09/03T00:00:00Z,2024/11/17,2,120.79,Toyz,True,Ibb City,دينا
+1875.0,Al-Yemeni,Mona Al-Yemeni,40,ذكر,monaalyemeni49@gmail.com,967763457455,Shibam,Yemen,2025/01/01T00:00:00Z,26/01/2020,5,178.05,Electronics,False,Aden-Khor Maksar,Mona
+1713.0,Al-Hasani,Hassan Al-Hasani,41,ذكر,hassanalhasani230@gmail.com.com,+967709534513,Sanaa,Yemen,2023/10/30T00:00:00Z,2024/15/40,1,284365.0,Groceries,False,Taiz - Hawban,Hassan
+1407.0,Mahdi,Farah Mahdi,38,غير محدد,farahmahdi874@example.com.com,+967709013348,Sanaa,,2020/06/09,25/11/2022,1,39795.0,Electronics,False,غير موجود,Farah
+1804.0,AL-Hakim,Hassan AL-Hakim,-5,ذكر,hassanalhakim256@hotmail.com,+967712989735,Dhamar,Yemen,2025/03/18,2024/12/12,1,834.06,Books,False,Aden-Khor Maksar,Hassan
+1101.0,Al-Mutairi,سامي Al-Mutairi,38,غير محدد,almutairi121@gmail.com,+967731802361,Amran,Yemen,2023/06/15,27/02/2021,0,799.59,Clothing,False,غير موجود,سامي
+1173.0,Saeed,Huda Saeed,59,ذكر,hudasaeed666@yahoo.com,+967723426205,Marib,,25/09/2022,2022/07/04T00:00:00Z,10,696.97,Groceries,False,Shibam/ Hadhramaut,Huda
+1276.0,Hamad,Adel Hamad,40,غير محدد,adelhamad139h0tmail.c0m,+967715020641,Taiz,Yemen,03/04/2021,"24,/10/2020",10,1287.64,Groceries,True,Aden-Khor Maksar,Adel
+1641.0,Kareem,Osama Kareem,40,غير محدد,osamakareem7@0utl00k.c0m.com,+967769164276,Marib ,Yemen,2024/15/40,05/22/2020,2,1212.07,Clothing,False,Aden-Khor Maksar,Osama
+1886.0,Al-Balushi,مها Al-Balushi,52,أنثى,albalushi955@gmail.com,+967777252876,Hodaydah,Yemen,04/04/2023,07/11/2021,1,294.23,Sports,True,Ibb City,مها
+1352.0,Al-Yemeni,Hassan Al-Yemeni,42,ذكر,hassanalyemeni187hotmail.com,+967706996855,Hodaydah,Yemen,2024/15/40,07/25/2020,4,0.0,Groceries,False,Aden-Khor Maksar,Hassan
+1079.0,Qasem,منى Qasem,35,أنثى,qasem837gmail.com,+967729246218,Marib,Yemen,2024/15/40,2025/03/29T00:00:00Z,15,614.78,Sports,True,Shibam/ Hadhramaut,منى
+1456.0,Fahd,Karim Fahd,40,ذكر,karimfahd746@gmail.com,+967761826611,Hodaydah,,03/07/2022,2023/02/16,5,1234.39,Sports,False,Aden-Khor Maksar,Karim
+1907.0,Al-Masri,دينا Al-Masri,45,غير محدد,almasri266example.com,+967759749709,Ib,,2022/12/10,2024/08/03T00:00:00Z,20,514510.0,Sports,False,Marib ١٦ يوليو,دينا
+1071.0,Kareem,Yahya Kareem,-5,غير محدد,yahyakareem532@@gmail.com,+96774362740,Amran,Yemen,2025/05/13,02/11/2025,20,1158.55,Sports,True,Taiz - Hawban,Yahya
+1080.0,Kareem,Adel Kareem,57,غير محدد,adelkareem551@h0tmail.c0m,+967717092236,Sanaa,Yemen,26/06/2025,11/10/2023,10,617740.0,Home,True,Taiz - Hawban,Adel
+1172.0,Al-Shami,عادل Al-Shami,16,ذكر,alshami915@outlook.com,+967769391501,Dhamar,Yemen,"28,/('05', 'May')/2021",2023/03/08,1,92.4,Books,False,غير موجود,عادل
+1178.0,Qasem,Hussain Qasem,40,أنثى,hussainqasem329example.com,+967706661503,Aadin,Yemen,2021/07/05,16/06/2022,3,24.55,Toyz,True,غير موجود,Hussain
+1250.0,Qasem,عمر Qasem,42,ذكر,qasem113@h0tmail.c0m,+967766547299,Shibam,Yemen,17/06/2020,24/08/2020,15,469.73,Books,False,Shibam/ Hadhramaut,عمر
+1236.0,Al-Masri,Omar Al-Masri,999,أنثى,omaralmasri780@@yahoo.com,+96774734015,Amran,Yemen,2020/04/21,12/08/2021,20,93130.0,Sports,False,Ibb City,Omar
+1592.0,Al-Mutairi,Ammar Al-Mutairi,40,ذكر,ammaralmutairi686@yahoo.com,+967780741671,Amran,Yemen,2023/07/03,16/05/2021,5,1138.99,Sports,False,Marib ١٦ يوليو,Ammar
+1092.0,Nasser,كريم Nasser,65,ذكر,nasser249@example.com,+967722761034,Hodaydah,Yemen,07/03/2021,2020/05/09,4,363820.0,Books,False,Taiz - Hawban,كريم
+1703.0,Al-Yemeni,Adel Al-Yemeni,60,ذكر,adelalyemeni357@gmail.c0m.com,+967704218828,Mokalla,,2024/15/40,2021/08/05,20,921.11,Beuaty,False,Marib ١٦ يوليو,Adel
+1728.0,Al-Balushi,سالم Al-Balushi,40,ذكر,albalushi300@gmail.com,+967720665324,Shibam,Yemen,09/01/2024,"22,/07/2025",2,1437.64,Toyz,True,Taiz - Hawban,سالم
+1849.0,AL-Hakim,Ammar AL-Hakim,65,غير محدد,ammaralhakim173@gmail.com,+967746352153,Ib,,14/08/2024,06/07/2021,0,1311.53,Beuaty,False,Aden-Khor Maksar,Ammar
+1373.0,Fahd,Ali Fahd,20,غير محدد,alifahd895@0utl00k.c0m,+967756334114,Ibb ,Yemen,2024/08/27,2024/15/40,5,0.0,Toyz,False,Marib ١٦ يوليو,Ali
+1817.0,Fahd,يحيى Fahd,40,ذكر,fahd596@example.com,+967785380264,Marib,Yemen,2023/07/11,2024/15/40,5,796.34,Electronics,False,Marib ١٦ يوليو,يحيى
+1853.0,Saeed,حسين Saeed,19,ذكر,saeed713@outlookcom,967714763486,Marib,Yemen,11/29/2023,2024/09/18T00:00:00Z,10,1464.5,Toyz,False,Street 60,حسين
+1253.0,Al-Masri,رامي Al-Masri,40,غير محدد,almasri779example.com,+967769786361,Taiz,Yemen,09/17/2023,30/10/2022,5,811.94,Electronics,True,Shibam/ Hadhramaut,رامي
+1837.0,Fahd,نور Fahd,65,غير محدد,fahd930@example.com,+967780684112,Aadin,Yemen,2024/15/40,2022/04/02,15,441515.0,Groceries,False,Aden-Khor Maksar,نور
+1784.0,Fahd,Dina Fahd,36,ذكر,dinafahd732@yahoo.com,967753748955,Mokalla,Yemen,25/02/2021,2022/04/03,15,1036.09,Toyz,False,Taiz - Hawban,Dina
+1230.0,Al-Shami,Osama Al-Shami,40,ذكر,osamaalshami642@yahoo.com,967737101348,Taiz,Yemen,2022/10/15,2024/15/40,0,429.38,Home,False,Street 60,Osama
+1672.0,Al-Mutairi,يحيى Al-Mutairi,22,غير محدد,almutairi638@yahoocom,+967752951530,Shibam,Yemen,"16,/06/2023",18/06/2023,3,873.7,Home,False,Marib ١٦ يوليو,يحيى
+1278.0,Al-Balushi,Nadia Al-Balushi,52,غير محدد,nadiaalbalushi915@@example.c0m,+9677-6353034,Marib ,Yemen,11/29/2023,26/11/2020,3,329285.0,Home,False,Aden-Khor Maksar,Nadia
+1375.0,Al-Mutairi,نادية Al-Mutairi,50,غير محدد,almutairi222@yahoo.com,+967725656926,Sanaa,Yemen,24/07/2024,2021/09/10T00:00:00Z,20,189.31,Sports,True,غير موجود,نادية
+1891.0,Al-Hasani,Mona Al-Hasani,51,ذكر,monaalhasani734@gmail.c0m,+967738164274,Taiz,Yemen,"03/('05', 'May')/2024","26,/07/2025",2,0.0,Beuaty,False,Shibam/ Hadhramaut,Mona
+1014.0,Fahd,Maha Fahd,999,غير محدد,mahafahd111@yahoo.com,+967705197528,Dhamar,Yemen,2021/09/17T00:00:00Z,19/11/2024,0,599.2,Groceries,True,Marib ١٦ يوليو,Maha
+1196.0,AbuBakr,نور AbuBakr,51,غير محدد,abubakr919@yahoo.com,967718422816,Shibam,Yemen,04/05/2022,11/08/2020,4,0.0,Beuaty,True,Taiz - Hawban,نور
+1684.0,Al-Mutairi,Karim Al-Mutairi,32,غير محدد,karimalmutairi824@example.com,+967777749608,Mokalla,Yemen,2024/12/17T00:00:00Z,"15,/11/2023",4,0.0,Clothing,False,غير موجود,Karim
+1449.0,AL-Hakim,هدى AL-Hakim,41,أنثى,alhakim685@yahoo.com,+967762207767,Aadin,Yemen,20/09/2020,2025/03/30,5,1230.14,Beuaty,False,Marib ١٦ يوليو,هدى
+1152.0,AL-Hakim,Laila AL-Hakim,34,أنثى,lailaalhakim85@yahoo.com,+967722467350,Shibam,Yemen,2023/07/07,"04,/10/2023",3,637.75,Toyz,False,Street 60,Laila
+1561.0,Saeed,عمّار Saeed,27,ذكر,عمارsaeed252@example.com,+967743684898,Mokalla,Yemen,10/22/2022,26/04/2020,2,235.97,Home,False,Ibb City,عمّار
+1012.0,Qasem,دينا Qasem,59,أنثى,qasem258@hotmail.com,967706818112,Hodaydah,Yemen,08/01/2020,"24,/09/2020",4,664.15,Home,False,Hadda,دينا
+1330.0,AL-Hakim,Maha AL-Hakim,40,أنثى,mahaalhakim497@outlook.com,+967782220752,Dhamar,Yemen,12/02/2024,2023/05/28,2,1314.66,Sports,False,Aden-Khor Maksar,Maha
+1850.0,AL-Hakim,Nadia AL-Hakim,62,أنثى,nadiaalhakim13@h0tmail.c0m,+967700431228,Marib,Yemen,13/09/2022,2021/07/02,10,353.6,Toyz,False,Taiz - Hawban,Nadia
+1569.0,Nasser,مها Nasser,51,ذكر,nasser335@hotmail.com,+967789624137,Mokalla,Yemen,"09,/07/2024",10/01/2025,0,205050.0,Clothing,False,Street 60,مها
+1336.0,Kareem,يحيى Kareem,38,غير محدد,kareem121@yahoo.com,+967787254650,Taiz,Yemen,2021/05/16,08/05/2021,4,1431.95,Beuaty,False,Shibam/ Hadhramaut,يحيى
+1096.0,Al-Shami,نادية Al-Shami,40,ذكر,alshami495@hotmail.com.com,+967755831276,Taiz,Yemen,30/09/2021,25/05/2024,15,148.69,Books,False,غير موجود,نادية
+1427.0,Kareem,كريم Kareem,40,غير محدد,kareem685@yahoo.com,+967784560859,Dhamar,Yemen,16/07/2020,2025/05/26T00:00:00Z,4,336070.0,Toyz,False,Ibb City,كريم
+1542.0,Saeed,هدى Saeed,38,أنثى,saeed109@outlook.com,+967786423099,Taiz,Yemen,03/01/2025,30/10/2022,15,110.63,Clothing,True,Taiz - Hawban,هدى
+1890.0,Al-Mutairi,علي Al-Mutairi,40,ذكر,almutairi218@hotmail.com,+967766389996,Mokalla,Yemen,"26,/12/2024","25,/06/2024",5,1293.37,Books,False,Shibam/ Hadhramaut,علي
+1267.0,Kareem,سالم Kareem,32,ذكر,kareem255@example.com,+967791840773,Dhamar,Yemen,19/11/2024,20/11/2023,3,1063.41,Clothing,False,Marib ١٦ يوليو,سالم
+1397.0,Al-Yemeni,فرح Al-Yemeni,40,ذكر,alyemeni290@0utl00k.c0m,967716567268,Amran,Yemen,2023/09/14T00:00:00Z,12/04/2020,5,1178.43,Clothing,False,Aden-Khor Maksar,فرح
+1787.0,Al-Hasani,سالم Al-Hasani,-5,ذكر,alhasani574@gmail.com,+967718168908,Hodaydah,Yemen,09/23/2022,2022/05/14,20,396.79,Books,False,Marib ١٦ يوليو,سالم
+1268.0,AbuBakr,Maha AbuBakr,40,أنثى,mahaabubakr517@gmail.c0m,+967740601849,Aadin,,"25,/03/2020",2021/06/17,15,0.0,Home,False,Aden-Khor Maksar,Maha
+1416.0,Nasser,Hassan Nasser,20,غير محدد,hassannasser806@yahoo.com,+9677-66428236,Aadin,,2023/09/05,"22,/08/2020",2,1291.2,Electronics,False,Street 60,Hassan
+1382.0,AbuBakr,Noor AbuBakr,48,غير محدد,noorabubakr374@yahoo.com.com,967729119581,Aadin,Yemen,02/07/2021,2024/15/40,5,978.76,Sports,True,Shibam/ Hadhramaut,Noor
+1812.0,Hamad,سامي Hamad,40,غير محدد,hamad83@outlook.com,967777602153,Sanaa,Yemen,2024/15/40,10/08/2020,4,363175.0,Clothing,True,غير موجود,سامي
+1488.0,Nasser,عادل Nasser,33,ذكر,nasser758@0utl00k.c0m,+9677-90236903,Hodaydah,Yemen,"Jan 23, 2020",02/12/2022,1,898.67,Sports,True,Marib ١٦ يوليو,عادل
+1349.0,AL-Hakim,Laila AL-Hakim,-5,ذكر,lailaalhakim983@yahoo.com,+9677-35675021,Dhamar,Yemen,27/10/2021,2024/05/17T00:00:00Z,20,1113.49,Groceries,False,Street 60,Laila
+1709.0,Al-Balushi,كريم Al-Balushi,23,ذكر,albalushi741example.com,+967749129335,Aadin,,13/06/2022,30/01/2022,20,883.84,Sports,False,Hadda,كريم
+1183.0,Hamad,دينا Hamad,40,ذكر,hamad420@example.com,967714826245,Sanaa,Yemen,2020/12/31T00:00:00Z,2021/02/17,3,857.59,Sports,False,غير موجود,دينا
+1369.0,Al-Masri,كريم Al-Masri,55,غير محدد,almasri730@0utl00k.c0m,+967752027391,Aadin,,2024/15/40,18/07/2020,2,466.04,Electronics,False,Ibb City,كريم
+1694.0,AL-Hakim,نور AL-Hakim,-5,غير محدد,alhakim706@example.com,+967760750160,Sanaa,Yemen,2024/15/40,2024/15/40,5,101.2,Home,False,Hadda,نور
+1927.0,Al-Hasani,Ammar Al-Hasani,29,ذكر,ammaralhasani261@yahoo.com,+967755260181,Ib,Yemen,01/15/2021,03/09/2021,4,643.72,Books,False,Shibam/ Hadhramaut,Ammar
+1098.0,Nasser,Hussain Nasser,28,غير محدد,hussainnasser884@gmail.com,+967785779702,Amran,,21/08/2020,09/27/2024,2,1059.72,Groceries,True,Hadda,Hussain
+1761.0,Kareem,Osama Kareem,-5,ذكر,osamakareem811@yahoocom,+967730280704,Mokalla,,2024/15/40,2021/12/16T00:00:00Z,15,1093.16,Sports,False,Shibam/ Hadhramaut,Osama
+1533.0,AL-Hakim,Dina AL-Hakim,21,غير محدد,dinaalhakim119@yahoo.com,+967734997902,Shibam,Yemen,"17,/04/2020",29/11/2023,0,1138.4,Groceries,False,غير موجود,Dina
+1044.0,Al-Hasani,سامي Al-Hasani,36,أنثى,alhasani157@hotmail.com,967763655158,Sanaa,Yemen,16/07/2020,02/02/2022,20,1435.05,Groceries,True,Shibam/ Hadhramaut,سامي
+1624.0,Qasem,مها Qasem,23,ذكر,qasem913@yahoo.com,+967739826179,Taiz,,2021/10/23,04/11/2024,20,1226.65,Books,False,Ibb City,مها
+1937.0,Al-Masri,نادية Al-Masri,26,ذكر,almasri851@yahoo.com,+967755967954,Mokalla,Yemen,2024/15/40,"29,/11/2024",0,218.71,Clothing,True,غير موجود,نادية
+1828.0,Fahd,كريم Fahd,40,غير محدد,fahd440@example.com,+967701185755,Hodaydah,Yemen,2022/07/11,08/28/2022,15,255075.0,Toyz,False,Taiz - Hawban,كريم
+1227.0,Mahdi,فرح Mahdi,63,ذكر,mahdi483@outlook.com,967782996496,Aadin,Yemen,"18,/12/2020",26/01/2025,1,129055.0,Groceries,False,Taiz - Hawban,فرح
+1157.0,AbuBakr,يحيى AbuBakr,20,ذكر,abubakr833@example.com,+967754376227,Sanaa,,06/17/2021,01/10/2023,2,336.9,Sports,True,Ibb City,يحيى
+1492.0,Al-Balushi,علي Al-Balushi,999,غير محدد,albalushi255@hotmail.com,+967706415488,Ibb ,Yemen,"04,/03/2021",11/03/2024,5,1130.6,Groceries,False,غير موجود,علي
+1347.0,Al-Mutairi,Huda Al-Mutairi,16,ذكر,hudaalmutairi87@outlook.com,+967720630696,Sanaa,Yemen,"24,/04/2024",04/08/2021,5,643.94,Books,False,Ibb City,Huda
+1819.0,Al-Shami,دينا Al-Shami,42,ذكر,alshami8@gmailcom,+967738493103,Shibam,Yemen,25/05/2024,2024/15/40,0,977.87,Clothing,False,Taiz - Hawban,دينا
+1270.0,Mahdi,Hassan Mahdi,47,ذكر,hassanmahdi727@outlook.com,+967761439467,Aadin,Yemen,2021/12/16,13/11/2024,2,1234.3,Beuaty,False,Marib ١٦ يوليو,Hassan
+1103.0,Mahdi,هدى Mahdi,40,أنثى,mahdi470@gmail.com,+967793588542,Mokalla,Yemen,2024/15/40,16/08/2024,4,427.18,Clothing,False,غير موجود,هدى
+1604.0,Hamad,Karim Hamad,55,غير محدد,karimhamad67example.com,+967706306434,Ibb ,,2020/09/11T00:00:00Z,02/17/2025,0,1100.59,Sports,True,Ibb City,Karim
+1315.0,Mahdi,Hassan Mahdi,40,غير محدد,hassanmahdi877@hotmailcom,967705070029,Taiz,Yemen,04/10/2023,09/19/2022,1,182665.0,Groceries,False,Aden-Khor Maksar,Hassan
+1337.0,Al-Hasani,Mona Al-Hasani,58,ذكر,monaalhasani587@yah00.c0m,+96776435718,Shibam,Yemen,02/25/2022,13/08/2023,4,151.41,Clothing,True,Shibam/ Hadhramaut,Mona
+1286.0,Mahdi,هدى Mahdi,21,ذكر,mahdi488@outlook.com,+967710478739,Shibam,,28/11/2022,20/11/2024,15,1494.78,Books,True,Aden-Khor Maksar,هدى
+1108.0,AbuBakr,Hassan AbuBakr,61,ذكر,hassanabubakr412@outlook.com.com,+967772016510,Aadin,Yemen,06/10/2020,2024/15/40,2,293810.0,Sports,False,Shibam/ Hadhramaut,Hassan
+1673.0,Al-Balushi,Laila Al-Balushi,-5,غير محدد,lailaalbalushi629@gmail.c0m.com,+967780410932,Dhamar,Yemen,"19,/('05', 'May')/2021",2022/02/20T00:00:00Z,0,107.9,Electronics,False,Marib ١٦ يوليو,Laila
+1808.0,Al-Mutairi,عادل Al-Mutairi,32,غير محدد,almutairi88@0utl00k.c0m.com,+967732521351,Sanaa,Yemen,2024/01/21T00:00:00Z,2025/02/01,2,1485.33,Electronics,False,Aden-Khor Maksar,عادل
+1535.0,Kareem,فرح Kareem,28,غير محدد,kareem667@hotmail.com,+967703867816,Mokalla,Yemen,2021/02/23,26/03/2020,1,1311.67,Books,False,غير موجود,فرح
+1601.0,Kareem,مها Kareem,34,غير محدد,kareem833@yah00.c0m.com,+967789676711,Dhamar,,07/02/2025,2020/11/04,4,591495.0,Sports,False,Shibam/ Hadhramaut,مها
+1678.0,Al-Mutairi,Omar Al-Mutairi,999,غير محدد,omaralmutairi655@example.com,967708048851,Shibam,Yemen,08/09/2020,2024/15/40,15,1487.48,Groceries,True,Ibb City,Omar
+1238.0,Hamad,أسامة Hamad,40,غير محدد,hamad543@example.com,+967759761289,Hodaydah,Yemen,04/06/2024,18/09/2022,4,73.36,Sports,True,Marib ١٦ يوليو,أسامة
+1913.0,AL-Hakim,دينا AL-Hakim,999,أنثى,alhakim525@hotmail.com,+967755299543,Hodaydah,Yemen,16/02/2025,19/04/2021,10,642.34,Electronics,False,Taiz - Hawban,دينا
+1869.0,Al-Balushi,ليلى Al-Balushi,40,ذكر,albalushi122gmail.com,+967769335025,Taiz,,2022/08/20,"26,/04/2023",10,1249.65,Clothing,True,Street 60,ليلى
+1843.0,Qasem,Ammar Qasem,27,غير محدد,ammarqasem905@outlook.com,+9677-60025138,Shibam,Yemen,2024/12/08,2020/01/27,2,370.41,Books,False,Street 60,Ammar
+1748.0,Al-Yemeni,Dina Al-Yemeni,31,غير محدد,dinaalyemeni463@yahoo.com,+967710242039,Aadin,Yemen,2025/06/28,12/23/2022,20,1046.09,Home,True,Hadda,Dina
+1241.0,Al-Shami,Noor Al-Shami,40,ذكر,nooralshami326@outlook.com,+967768659862,Marib ,Yemen,29/10/2020,25/05/2022,5,519.02,Sports,False,Taiz - Hawban,Noor
+1224.0,Qasem,عمر Qasem,-5,أنثى,qasem75h0tmail.c0m@,+9677976494,Dhamar,Yemen,"30,/08/2023",2025/03/25,10,1050.83,Toyz,False,Ibb City,عمر
+1555.0,Kareem,رامي Kareem,64,غير محدد,kareem72@gmail.c0m,+967773617175,Aadin,Yemen,2021/02/23,"14,/09/2023",0,1465.31,Clothing,True,Taiz - Hawban,رامي
+1179.0,Al-Hasani,Hassan Al-Hasani,65,غير محدد,hassanalhasani186@gmailcom,+967733565097,Aadin,Yemen,27/02/2022,26/06/2022,0,1103.65,Beuaty,False,غير موجود,Hassan
+1191.0,Al-Mutairi,Nadia Al-Mutairi,36,غير محدد,nadiaalmutairi789@@example.com,+96774693814,Dhamar,,10/25/2020,07/03/2025,3,236.1,Electronics,False,Taiz - Hawban,Nadia
+,,,40,غير محدد,,nan,, ,,,0,,,False,غير موجود, 
+1654.0,AL-Hakim,Laila AL-Hakim,41,غير محدد,lailaalhakim656@example.com,+967756799483,Aadin,Yemen,"25,/06/2022",2024/15/40,5,1265.65,Clothing,False,Aden-Khor Maksar,Laila
+1203.0,Al-Mutairi,Mona Al-Mutairi,40,غير محدد,monaalmutairi152yah00.c0m,967746844649,Shibam,,03/09/2021,2020/06/28,10,0.0,Clothing,False,Street 60,Mona
+1539.0,AL-Hakim,Noor AL-Hakim,40,أنثى,nooralhakim856@gmail.com,+967775020246,Ib,Yemen,09/08/2021,09/05/2023,15,280735.0,Sports,False,Aden-Khor Maksar,Noor
+1231.0,AbuBakr,Hassan AbuBakr,20,ذكر,hassanabubakr334@outlook.com,+967790845610,Aadin,Yemen,2021/04/11,02/19/2024,3,332.94,Sports,False,Aden-Khor Maksar,Hassan
+1587.0,Kareem,حسن Kareem,999,غير محدد,kareem998@h0tmail.c0m,+96777762236,Aadin,Yemen,"06,/06/2021",2022/10/16,1,144385.0,Clothing,False,Hadda,حسن
+1643.0,Saeed,Huda Saeed,999,ذكر,hudasaeed93@h0tmail.c0m,+967789896917,Mokalla,Yemen,2024/02/03,04/18/2020,2,1440.62,Groceries,False,Taiz - Hawban,Huda
+1430.0,Al-Hasani,هدى Al-Hasani,-5,ذكر,alhasani540@gmail.com.com,+967753410254,Hodaydah,Yemen,19/02/2020,"30,/04/2024",0,187.66,Sports,True,غير موجود,هدى
+1233.0,Mahdi,Farah Mahdi,62,غير محدد,farahmahdi445@yahoo.com,+967779426243,Sanaa,Yemen,2025/06/30,07/23/2025,20,797.85,Groceries,False,Taiz - Hawban,Farah
+1422.0,Al-Mutairi,كريم Al-Mutairi,-5,غير محدد,almutairi447@outlook.com,+967764036089,Shibam,,2020/06/20,"Jan 16, 2020",5,681.66,Clothing,False,Hadda,كريم
+1010.0,Qasem,فرح Qasem,54,ذكر,qasem965@yahoo.com,+967733046464,Aadin,Yemen,"08,/09/2023",06/12/2022,4,1075.0,Toyz,True,Ibb City,فرح
+1255.0,AbuBakr,ليلى AbuBakr,40,غير محدد,abubakr503@gmail.com,+967791989363,Mokalla,Yemen,2022/11/03,06/23/2021,10,530.76,Beuaty,False,Street 60,ليلى
+1921.0,Al-Hasani,Dina Al-Hasani,20,أنثى,dinaalhasani801@yahoo.com,+967738728311,Mokalla,Yemen,2022/09/12,2024/15/40,3,452.78,Clothing,False,غير موجود,Dina
+1083.0,Kareem,دينا Kareem,29,غير محدد,kareem868@gmail.com,+967771891784,Hodaydah,Yemen,"11,/10/2023",2020/03/21T00:00:00Z,3,882.41,Clothing,False,غير موجود,دينا
+1633.0,Qasem,Maha Qasem,37,غير محدد,mahaqasem176@yahoo.com,+967779070916,Mokalla,,"19,/('05', 'May')/2024",28/07/2020,20,1066.65,Electronics,False,غير موجود,Maha
+1885.0,Mahdi,حسين Mahdi,47,غير محدد,mahdi56@gmail.com,+967759060861,Taiz,Yemen,2021/09/10,"17,/('05', 'May')/2021",4,199930.0,Clothing,False,Hadda,حسين
+1547.0,Kareem,Ali Kareem,37,غير محدد,alikareem235@example.com,+967794057102,Taiz,Yemen,27/09/2020,"22,/04/2025",0,275800.0,Electronics,False,Marib ١٦ يوليو,Ali
+1370.0,Qasem,Laila Qasem,27,أنثى,lailaqasem485@outlook.com,+967759330327,Aadin,,2022/09/26,25/10/2024,10,1375.92,Home,False,غير موجود,Laila
+1723.0,Mahdi,منى Mahdi,28,ذكر,mahdi286@0utl00k.c0m,+967786665124,Marib ,Yemen,07/24/2024,2023/01/04,5,779.92,Electronics,False,Ibb City,منى
+,, ,40,غير محدد,,nan,,,,,0,,غير محدد,False,غير موجود, 
+1469.0,Mahdi,Farah Mahdi,35,ذكر,farahmahdi704@outlook.com,+9677-24515629,Ib,Yemen,09/21/2021,17/10/2021,15,451.84,Toyz,True,Aden-Khor Maksar,Farah
+1111.0,Saeed,Hassan Saeed,-5,غير محدد,hassansaeed586@hotmail.com,+967767382794,Ib,,2025/07/02,2022/04/01,15,1160.86,Groceries,False,Street 60,Hassan
+1445.0,Al-Balushi,نور Al-Balushi,38,غير محدد,albalushi647@example.com,967722880719,Marib,Yemen,"Jan 06, 2023",28/07/2025,5,1023.82,Home,False,غير موجود,نور
+1529.0,Al-Masri,Osama Al-Masri,25,غير محدد,osamaalmasri497@hotmail.com,+967781170992,Ib,,2023/05/24,2024/02/11,3,378715.0,Toyz,True,غير موجود,Osama
+1889.0,Al-Hasani,يحيى Al-Hasani,-5,غير محدد,alhasani608@outlook.com,+9677-34666735,Ib,,25/03/2025,03/04/2021,5,72.48,Clothing,False,غير موجود,يحيى
+,,,40,غير محدد,,nan,,,,,0,,,False,غير موجود, 
+1747.0,Al-Hasani,رامي Al-Hasani,999,غير محدد,alhasani52@yahoo.com,+967785875021,Dhamar,Yemen,"03,/06/2024",2023/07/12,20,98.47,Electronics,False,Shibam/ Hadhramaut,رامي
+1733.0,Mahdi,علي Mahdi,46,أنثى,mahdi243@example.com,+967727917940,Hodaydah,Yemen,"24,/08/2020",14/07/2023,5,48.74,Home,True,Hadda,علي
+1041.0,Al-Mutairi,منى Al-Mutairi,37,ذكر,almutairi211yahoo.com,+967774384510,Ib,Yemen,2024/05/04,"Jan 18, 2025",4,219.17,Books,True,Street 60,منى
+1308.0,Fahd,Huda Fahd,30,غير محدد,hudafahd85@gmail.com,+967767345747,Ibb ,Yemen,2020/07/20,2022/01/07,3,1013.47,Books,False,Marib ١٦ يوليو,Huda
+1749.0,Hamad,Hassan Hamad,40,ذكر,hassanhamad602@yahoo.com,+96778284596,Shibam,Yemen,2024/02/14T00:00:00Z,2024/04/14,1,215.3,Toyz,True,Taiz - Hawban,Hassan
+1158.0,Kareem,حسين Kareem,999,غير محدد,kareem776@example.com,+9677-59890694,Shibam,Yemen,16/02/2024,07/04/2025,3,349.55,Beuaty,False,Marib ١٦ يوليو,حسين
+1251.0,Al-Shami,Sami Al-Shami,-5,غير محدد,samialshami691@yah00.c0m,+967714115931,Aadin,Yemen,20/10/2020,"24,/11/2023",1,1338.91,Home,False,Taiz - Hawban,Sami
+1125.0,Mahdi,Noor Mahdi,25,غير محدد,noormahdi353@gmail.c0m,+967755564347,Mokalla,Yemen,17/09/2024,12/06/2022,20,1404.7,Beuaty,False,Hadda,Noor
+1919.0,Al-Shami,دينا Al-Shami,46,غير محدد,alshami336@outlook.com.com,+96774085978,Hodaydah,Yemen,"25,/02/2020",08/03/2021,5,457.81,Home,True,Aden-Khor Maksar,دينا
+1328.0,Kareem,Hussain Kareem,46,غير محدد,hussainkareem273@gmail.c0m,+967700969945,Sanaa,Yemen,03/08/2021,15/01/2020,20,0.0,Books,False,غير موجود,Hussain
+1170.0,Al-Hasani,رامي Al-Hasani,999,غير محدد,alhasani783@hotmail.com,+967737616749,Aadin,Yemen,12/12/2022,2024/15/40,0,296045.0,Groceries,False,Marib ١٦ يوليو,رامي
+1339.0,Qasem,Dina Qasem,18,ذكر,dinaqasem456@hotmail.com.com,+967765826121,Marib,,01/07/2023,2023/11/09,0,284.14,Beuaty,True,Taiz - Hawban,Dina
+1371.0,Saeed,Sami Saeed,40,أنثى,samisaeed251@gmail.com,967775269356,Hodaydah,Yemen,"20,/11/2020",2024/10/14,10,1004.55,Sports,False,Hadda,Sami
+1477.0,Kareem,Ammar Kareem,40,ذكر,ammarkareem968@yahoo.com,967750346941,Taiz,Yemen,04/10/2020,2022/03/28,10,189.16,Home,False,Hadda,Ammar
+1390.0,Hamad,منى Hamad,53,غير محدد,hamad321@example.com,+967741852500,Mokalla,Yemen,2025/02/15,20/02/2025,15,771.41,Clothing,False,Shibam/ Hadhramaut,منى
+1858.0,Al-Balushi,Karim Al-Balushi,42,غير محدد,karimalbalushi614@gmailcom,+967782802973,Ib,Yemen,23/01/2022,05/28/2023,4,1368.91,Clothing,False,Aden-Khor Maksar,Karim
+1164.0,Kareem,Ali Kareem,25,غير محدد,alikareem876@example.com,+967775788756,Amran,Yemen,"26,/04/2022",02/15/2023,5,726.93,Toyz,False,Aden-Khor Maksar,Ali
+1160.0,Mahdi,هدى Mahdi,999,غير محدد,mahdi527@yahoo.com,+9677-28389345,Shibam,Yemen,15/09/2023,19/07/2024,1,359760.0,Clothing,True,Taiz - Hawban,هدى
+1054.0,Mahdi,Osama Mahdi,31,غير محدد,osamamahdi199@@outlook.com,+96777656039,Hodaydah,Yemen,10/26/2022,2025/06/01,3,209.75,Sports,False,Hadda,Osama
+1883.0,Nasser,Dina Nasser,21,ذكر,diasser575@example.c0m.com,+967773554537,Marib,,08/03/2021,2024/09/14T00:00:00Z,5,610.7,Toyz,False,Hadda,Dina
+1537.0,Al-Yemeni,علي Al-Yemeni,19,غير محدد,alyemeni995@yahoo.com,967750039183,Sanaa,Yemen,2024/04/26,02/09/2020,4,699270.0,Clothing,False,Ibb City,علي
+1022.0,Fahd,حسن Fahd,25,ذكر,fahd118@yahoo.com,+967729254705,Marib,Yemen,"25,/('05', 'May')/2023",11/03/2024,2,0.0,Books,False,Shibam/ Hadhramaut,حسن
+1699.0,Al-Yemeni,دينا Al-Yemeni,-5,غير محدد,alyemeni142@hotmail.com,+967744405710,Dhamar,Yemen,2023/12/14,01/07/2022,5,547.92,Beuaty,False,Street 60,دينا
+1725.0,AbuBakr,عمّار AbuBakr,40,غير محدد,عمارabubakr353@outlook.com.com,+967750134200,Ib,Yemen,2020/10/30,"03,/08/2023",15,924.88,Toyz,False,Street 60,عمّار
+1284.0,AL-Hakim,حسين AL-Hakim,999,ذكر,alhakim96@example.com,+967741909809,Taiz ,Yemen,2020/02/27T00:00:00Z,"Jan 10, 2023",3,457.65,Groceries,False,غير موجود,حسين
+1458.0,Qasem,Dina Qasem,29,ذكر,dinaqasem183@gmail.com,+967798577647,Marib,Yemen,2024/15/40,25/07/2021,5,997.19,Sports,False,Marib ١٦ يوليو,Dina
+1161.0,Nasser,Nadia Nasser,999,ذكر,nadianasser945@gmailcom,+967754419425,Sanaa,Yemen,2025/04/23,"08,/07/2022",15,257.92,Toyz,True,Marib ١٦ يوليو,Nadia
+1385.0,Al-Yemeni,عادل Al-Yemeni,54,غير محدد,alyemeni662@gmail.com,+967758412302,Ib,Yemen,07/01/2024,2024/15/40,10,680.55,Toyz,True,Street 60,عادل
+1121.0,Al-Balushi,Ali Al-Balushi,27,ذكر,alialbalushi991@hotmail.com,+967785851936,Aadin,Yemen,2024/03/06,2024/15/40,2,1444.71,Sports,False,Street 60,Ali
+1353.0,Al-Balushi,Huda Al-Balushi,21,ذكر,hudaalbalushi617@yahoo.com.com,+967778726945,Taiz,Yemen,12/14/2023,2020/07/21,20,453.96,Beuaty,False,Street 60,Huda
+1061.0,Nasser,Huda Nasser,-5,ذكر,hudanasser821@@outlook.com,+96772147305,Shibam,Yemen,2020/03/12,28/04/2021,5,1424.33,Clothing,False,غير موجود,Huda
+1882.0,Fahd,Salem Fahd,40,ذكر,salemfahd845@gmailcom,967752670144,Shibam,Yemen,2020/03/29,06/03/2025,15,0.0,Books,False,Street 60,Salem
+1715.0,AbuBakr,Adel AbuBakr,39,ذكر,adelabubakr798@hotmail.com,+967734190049,Amran,Yemen,2025/06/29,"19,/09/2021",3,852.41,Books,False,Aden-Khor Maksar,Adel
+1081.0,AL-Hakim,عمر AL-Hakim,999,ذكر,alhakim609yah00.c0m,+967780233330,Ib,Yemen,04/03/2022,10/01/2023,0,1490.24,Home,False,Taiz - Hawban,عمر
+1736.0,Al-Balushi,Hassan Al-Balushi,38,ذكر,hassanalbalushi474@yahoo.com,+967727698521,Aadin,Yemen,11/06/2023,"10,/12/2022",20,1145.77,Beuaty,True,Shibam/ Hadhramaut,Hassan
+1398.0,Kareem,سالم Kareem,-5,ذكر,kareem991@outlook.com,+967735065845,Taiz,,"11,/06/2022",22/10/2021,2,301.26,Beuaty,True,Hadda,سالم
+1197.0,Al-Balushi,ليلى Al-Balushi,40,أنثى,albalushi326example.com@,+96777153288,Marib,Yemen,2024/01/29,2021/10/14T00:00:00Z,10,0.0,Sports,True,Taiz - Hawban,ليلى
+1023.0,Al-Mutairi,سالم Al-Mutairi,999,ذكر,almutairi580@gmail.com,+967746600900,Sanaa,,19/08/2023,10/05/2024,15,1441.28,Books,True,Aden-Khor Maksar,سالم
+1176.0,Al-Balushi,يحيى Al-Balushi,40,ذكر,albalushi655@outlook.com,+967746596140,Aadin,Yemen,22/09/2021,2021/06/16,0,1223.53,Beuaty,True,Marib ١٦ يوليو,يحيى
+1341.0,Saeed,Omar Saeed,21,غير محدد,omarsaeed150@@hotmail.com,+9677303017,Ib,Yemen,2025/05/03,2025/03/10,20,461.56,Books,False,غير موجود,Omar
+1123.0,Al-Mutairi,Omar Al-Mutairi,40,ذكر,omaralmutairi629@gmail.com,967794557013,Taiz ,,12/27/2024,2020/04/19,3,0.0,Books,True,Taiz - Hawban,Omar
+1815.0,Al-Mutairi,عمّار Al-Mutairi,63,غير محدد,عمارalmutairi191@gmail.com,+9677-03933599,Hodaydah,,2024/15/40,2022/05/18,3,76485.0,Home,True,Street 60,عمّار
+1438.0,Al-Masri,كريم Al-Masri,29,ذكر,almasri169@example.c0m,+967700033134,Sanaa,Yemen,13/11/2022,"21,/('05', 'May')/2022",5,1140.61,Toyz,True,Ibb City,كريم
+1213.0,Al-Shami,Maha Al-Shami,40,ذكر,mahaalshami686yahoo.com,+967795550784,Shibam,,06/08/2022,2020/07/18T00:00:00Z,2,610.18,Toyz,False,Street 60,Maha
+1067.0,Al-Shami,Mona Al-Shami,55,غير محدد,monaalshami924@yahoocom,+967743947691,Taiz,Yemen,2024/15/40,08/14/2022,4,68675.0,Sports,False,غير موجود,Mona
+1191.0,Al-Mutairi,Nadia Al-Mutairi,36,غير محدد,nadiaalmutairi789@example.com,+967746938140,Dhamar,,10/25/2020,07/03/2025,3,236.1,Electronics,False,Taiz - Hawban,Nadia
+1212.0,Fahd,مها Fahd,38,غير محدد,fahd290@@outlook.com,+96778112659,Amran,Yemen,"29,/10/2021","25/('05', 'May')/2020",20,443415.0,Beuaty,False,Ibb City,مها
+1156.0,Al-Hasani,Mona Al-Hasani,36,غير محدد,monaalhasani253@yah00.c0m,+967795589748,Marib,Yemen,23/10/2023,12/02/2024,15,459.94,Clothing,False,غير موجود,Mona
+1332.0,Hamad,Maha Hamad,40,غير محدد,mahahamad804@outlook.com,+967758648080,Aadin,Yemen,2020/06/28,27/11/2021,3,176.37,Home,True,غير موجود,Maha
+1839.0,Al-Balushi,يحيى Al-Balushi,65,ذكر,albalushi608@gmailc0m,+967799566293,Hodaydah,Yemen,2021/07/07,06/12/2020,1,347.33,Electronics,False,غير موجود,يحيى
+1801.0,Al-Yemeni,أسامة Al-Yemeni,-5,ذكر,alyemeni230@example.com,+967770837978,Taiz,Yemen,2024/01/03T00:00:00Z,2020/12/10,2,1090.96,Sports,True,غير موجود,أسامة
+1462.0,Al-Mutairi,دينا Al-Mutairi,41,غير محدد,almutairi734@gmail.com,+967784458947,Aadin,Yemen,2020/10/25T00:00:00Z,2024/04/01T00:00:00Z,1,551.28,Groceries,False,Taiz - Hawban,دينا
+1102.0,AbuBakr,فرح AbuBakr,19,غير محدد,abubakr136@yahoo.com,+967795481800,Amran,Yemen,"18,/10/2020","04,/07/2021",10,475680.0,Electronics,True,غير موجود,فرح
+1671.0,Al-Mutairi,Karim Al-Mutairi,34,غير محدد,karimalmutairi427@gmail.com,+967708479821,Sanaa,,16/09/2020,05/02/2023,20,821.19,Sports,False,Ibb City,Karim
+1450.0,Al-Masri,Rami Al-Masri,40,غير محدد,ramialmasri843hotmail.com,+967780419261,Ib,Yemen,2022/10/20,08/03/2021,1,981.93,Books,True,Ibb City,Rami
+1453.0,Al-Yemeni,هدى Al-Yemeni,999,ذكر,alyemeni366@hotmail.com,+967759964474,Aadin,Yemen,2024/02/07,21/02/2024,2,144.12,Sports,False,غير موجود,هدى
+1028.0,Al-Yemeni,سامي Al-Yemeni,-5,ذكر,alyemeni84@@yahoocom,+96772332885,Amran,Yemen,"12,/11/2023",2021/08/19,4,1055.22,Beuaty,True,Shibam/ Hadhramaut,سامي
+1095.0,Saeed,سامي Saeed,999,ذكر,saeed88@example.com.com,+967733316996,Shibam,Yemen,2024/15/40,"19,/10/2023",5,0.0,Books,False,Marib ١٦ يوليو,سامي
+1940.0,Nasser,سالم Nasser,56,غير محدد,nasser114@hotmail.com,+9677-50861919,Hodaydah,Yemen,"25,/('05', 'May')/2021",31/08/2020,0,358.11,Clothing,False,Shibam/ Hadhramaut,سالم
+1279.0,Kareem,عادل Kareem,999,ذكر,kareem768@yahoo.com.com,+9677-64812367,Shibam,Yemen,25/07/2020,2024/15/40,4,836.35,Beuaty,True,Aden-Khor Maksar,عادل
+1710.0,AL-Hakim,Farah AL-Hakim,-5,غير محدد,farahalhakim717@example.com,967728983946,Aadin,,"03,/02/2025",2025/01/15,20,1442.26,Electronics,False,Aden-Khor Maksar,Farah
+1246.0,Fahd,كريم Fahd,999,أنثى,fahd715@hotmail.com,+967712862542,Taiz,Yemen,10/07/2020,02/02/2022,10,1366.4,Clothing,False,Taiz - Hawban,كريم
+1333.0,Al-Shami,Dina Al-Shami,59,غير محدد,dinaalshami617@yahoo.com,+967714305720,Dhamar,Yemen,23/10/2020,2021/08/30T00:00:00Z,15,223.27,Electronics,False,غير موجود,Dina
+1625.0,Hamad,Noor Hamad,-5,غير محدد,noorhamad175@outlook.com,967710090296,Aadin,Yemen,2025/01/05T00:00:00Z,2023/01/03T00:00:00Z,1,393.49,Beuaty,True,غير موجود,Noor
+1364.0,AbuBakr,دينا AbuBakr,24,ذكر,abubakr27@@yahoo.com,+96775700344,Shibam,Yemen,2022/09/03T00:00:00Z,2024/11/17,2,120.79,Toyz,True,Ibb City,دينا
+1464.0,Qasem,ليلى Qasem,56,ذكر,qasem598@gmail.com,967778414664,Mokalla,,04/11/2022,2025/01/17,5,881.74,Home,True,Aden-Khor Maksar,ليلى
+1902.0,Saeed,Yahya Saeed,40,ذكر,yahyasaeed44@hotmail.com,+967747504684,Dhamar,Yemen,07/16/2025,2025/07/07,5,479820.0,Books,False,Marib ١٦ يوليو,Yahya
+1290.0,Al-Masri,عمر Al-Masri,61,غير محدد,almasri827@example.com,+967743007542,Sanaa,Yemen,2022/06/14,2020/02/19T00:00:00Z,5,138.81,Home,True,Aden-Khor Maksar,عمر
+1143.0,Saeed,عمّار Saeed,47,غير محدد,عمارsaeed285yahoo.com,+967729891163,Ib,Yemen,07/29/2022,03/19/2023,15,90130.0,Electronics,False,Shibam/ Hadhramaut,عمّار
+1803.0,Hamad,يحيى Hamad,-5,أنثى,hamad968@example.com,+967797543497,Sanaa,Yemen,01/19/2020,10/02/2024,20,0.0,Home,True,غير موجود,يحيى
+1293.0,Hamad,Mona Hamad,46,غير محدد,monahamad697@example.com,+967747166514,Mokalla,Yemen,2020/04/03,"29,/12/2022",4,1048.4,Sports,False,Shibam/ Hadhramaut,Mona
+1432.0,AbuBakr,كريم AbuBakr,54,غير محدد,abubakr436@hotmail.com,+967703144983,Aadin,Yemen,"08,/06/2025",23/08/2022,10,1450.41,Sports,True,Marib ١٦ يوليو,كريم
+1848.0,Mahdi,Mona Mahdi,64,ذكر,monamahdi214@outlook.com,+96778112188,Sanaa,Yemen,12/07/2024,05/22/2020,5,826.84,Groceries,False,Aden-Khor Maksar,Mona
+1925.0,Kareem,Farah Kareem,60,ذكر,farahkareem142@hotmailcom,967799441974,Taiz,Yemen,04/06/2022,2020/03/16,1,1108.46,Electronics,False,Shibam/ Hadhramaut,Farah
+1532.0,Qasem,عادل Qasem,40,ذكر,qasem524example.c0m,+967796270380,Aadin,Yemen,2020/11/06,2024/15/40,3,542.07,Groceries,True,Hadda,عادل
+1363.0,Saeed,Rami Saeed,53,أنثى,ramisaeed796@outlook.com,+967729438509,Sanaa,Yemen,2025/07/28T00:00:00Z,"Jan 12, 2022",2,0.0,Clothing,True,Aden-Khor Maksar,Rami
+1269.0,AL-Hakim,Maha AL-Hakim,39,غير محدد,mahaalhakim270@hotmail.com,+967735400991,Taiz,Yemen,2024/15/40,2024/15/40,20,986.99,Electronics,False,Street 60,Maha
+1064.0,Al-Mutairi,نادية Al-Mutairi,59,ذكر,almutairi849@h0tmail.c0m,+967785871687,Aadin,Yemen,2024/15/40,2020/04/23T00:00:00Z,20,249.07,Beuaty,False,غير موجود,نادية
+1525.0,Mahdi,منى Mahdi,17,غير محدد,mahdi391@yahoo.com,+9677-84851513,Amran,Yemen,"05,/11/2020",11/01/2021,0,226.97,Electronics,False,Aden-Khor Maksar,منى
+1926.0,Hamad,سالم Hamad,18,غير محدد,hamad602@yahoo.com.com,+9677-89233211,Taiz,Yemen,2024/15/40,"22,/02/2024",0,173.02,Books,False,Hadda,سالم
+1034.0,Saeed,يحيى Saeed,49,غير محدد,saeed420@gmail.com,967720718012,Ibb ,Yemen,"30,/06/2023",2023/08/23,5,1289.36,Home,False,Street 60,يحيى
+1518.0,Hamad,هدى Hamad,17,غير محدد,hamad54@hotmail.com,+967794021516,Amran,Yemen,23/03/2020,30/07/2025,15,501.05,Electronics,False,غير موجود,هدى
+1797.0,Saeed,Ammar Saeed,31,غير محدد,ammarsaeed149@gmail.com,+96774047125,Aadin,Yemen,2022/01/08,19/08/2023,2,323.97,Groceries,True,غير موجود,Ammar
+1790.0,Al-Shami,Osama Al-Shami,32,ذكر,osamaalshami620yahoo.com,+967715128630,Mokalla,Yemen,2025/06/08,2023/01/21,2,1181.82,Clothing,False,Taiz - Hawban,Osama
+1119.0,Qasem,نادية Qasem,-5,ذكر,qasem39@hotmail.com.com,+967731222178,Dhamar,Yemen,2024/15/40,16/02/2021,5,1378.37,Beuaty,False,Aden-Khor Maksar,نادية
+1016.0,Nasser,مها Nasser,-5,ذكر,nasser335@hotmail.com,+967739682169,Amran,Yemen,"14,/06/2023",04/11/2022,0,317.25,Toyz,False,Ibb City,مها
+1731.0,Al-Hasani,مها Al-Hasani,40,أنثى,alhasani217@outlook.com,+967760513308,Taiz,Yemen,04/09/2022,2024/07/19,4,1464.65,Electronics,False,Hadda,مها
+1043.0,Al-Balushi,رامي Al-Balushi,40,ذكر,albalushi600@hotmail.com,+967743645651,Hodaydah,Yemen,"01,/11/2022",22/07/2020,1,977.25,Sports,False,Ibb City,رامي
+1619.0,Al-Yemeni,عمر Al-Yemeni,53,غير محدد,alyemeni279@hotmail.com,+967705444149,Taiz ,Yemen,20/03/2024,"Jan 14, 2020",20,293765.0,Electronics,False,Shibam/ Hadhramaut,عمر
+1548.0,AL-Hakim,Rami AL-Hakim,21,غير محدد,ramialhakim520@hotmail.com,+9677-18458598,Shibam,Yemen,2023/09/23,2024/15/40,5,718.12,Sports,True,Hadda,Rami
+1428.0,Al-Hasani,عمر Al-Hasani,47,ذكر,alhasani30@outlook.com,+967768113806,Marib,Yemen,14/10/2023,12/03/2022,10,1368.77,Beuaty,False,غير موجود,عمر
+1175.0,AbuBakr,Hussain AbuBakr,64,ذكر,hussainabubakr160@gmail.com.com,+967752324272,Hodaydah,Yemen,2023/07/07,2022/12/14T00:00:00Z,0,536.87,Books,False,غير موجود,Hussain
+1668.0,AbuBakr,Hassan AbuBakr,40,ذكر,hassanabubakr959@yahoo.com,+96770343879,Taiz,Yemen,2022/06/28,22/02/2023,10,1471.89,Beuaty,True,Marib ١٦ يوليو,Hassan
+1608.0,Fahd,سالم Fahd,61,ذكر,fahd827@outlook.com.com,967713713785,Dhamar,,13/08/2022,2024/05/31,0,299.93,Beuaty,False,Aden-Khor Maksar,سالم
+1698.0,Fahd,Huda Fahd,34,ذكر,hudafahd537@hotmail.com,+967732474862,Amran,,05/03/2020,2024/15/40,10,645.33,Beuaty,True,Marib ١٦ يوليو,Huda
+1094.0,Al-Hasani,عادل Al-Hasani,-5,ذكر,alhasani745@example.c0m,+967795075416,Sanaa,Yemen,10/10/2023,21/07/2023,4,1073.57,Electronics,False,Shibam/ Hadhramaut,عادل
+1726.0,Al-Balushi,Rami Al-Balushi,43,ذكر,ramialbalushi36@example.com,+967712299448,Dhamar,Yemen,2022/11/13,05/28/2023,1,1210.87,Clothing,True,Hadda,Rami
+1141.0,Mahdi,Adel Mahdi,42,أنثى,adelmahdi713@@yah00.c0m,+9677-2139368,Mokalla,,10/21/2023,05/06/2023,5,1294.21,Sports,True,Ibb City,Adel
+1897.0,Hamad,Dina Hamad,20,أنثى,dinahamad262@yahoo.com,+967749671012,Shibam,,2024/15/40,06/06/2025,0,488.54,Sports,False,Shibam/ Hadhramaut,Dina
+1645.0,Al-Shami,دينا Al-Shami,47,أنثى,alshami904@outlook.com,+967721684442,Sanaa,,12/11/2021,"03,/06/2021",15,1088.23,Sports,False,Street 60,دينا
+1154.0,Kareem,Mona Kareem,30,ذكر,monakareem870@outlook.com,+9677-85100169,Marib ,Yemen,2023/02/07T00:00:00Z,2020/10/16,0,592.64,Groceries,True,غير موجود,Mona
+1117.0,AL-Hakim,Yahya AL-Hakim,999,غير محدد,yahyaalhakim393@gmail.c0m.com,+967726770773,Ib,,2024/06/15,22/02/2022,5,586350.0,Home,True,Aden-Khor Maksar,Yahya
+1409.0,AbuBakr,Nadia AbuBakr,63,ذكر,nadiaabubakr491@gmail.com,+967736307023,Dhamar,,"06,/04/2021",06/02/2022,3,85.4,Clothing,False,Street 60,Nadia
+1941.0,Al-Masri,سامي Al-Masri,38,غير محدد,almasri180@yahoo.com,+967766685824,Sanaa,Yemen,20/07/2023,23/09/2022,1,0.0,Books,False,غير موجود,سامي
+1444.0,Al-Hasani,عمّار Al-Hasani,39,غير محدد,عمارalhasani966@gmail.com,+967791387588,Taiz,Yemen,2021/09/27,16/12/2023,4,475.02,Beuaty,True,Aden-Khor Maksar,عمّار
+1463.0,Al-Masri,Maha Al-Masri,40,غير محدد,mahaalmasri706@hotmail.com,+967760448464,Shibam,Yemen,2024/04/08,04/12/2022,3,846.4,Clothing,True,Ibb City,Maha
+1019.0,Al-Balushi,Ammar Al-Balushi,999,غير محدد,ammaralbalushi245@example.com,+967710399639,Marib,Yemen,01/02/2025,2020/10/10,10,1060.36,Toyz,False,Ibb City,Ammar
+1024.0,Nasser,نور Nasser,36,غير محدد,nasser89@yahoo.com,+967760505620,Amran,Yemen,02/28/2020,2021/10/27,3,389.38,Books,False,Marib ١٦ يوليو,نور
+1277.0,Al-Mutairi,Ali Al-Mutairi,47,غير محدد,alialmutairi600@gmail.com,+967739571601,Sanaa,Yemen,2020/01/17,01/10/2024,10,1106.27,Books,False,Shibam/ Hadhramaut,Ali
+1031.0,Al-Yemeni,Maha Al-Yemeni,999,غير محدد,mahaalyemeni556@gmail.com,+9677-07275149,Dhamar,Yemen,2024/04/05,06/30/2021,4,524065.0,Beuaty,True,Marib ١٦ يوليو,Maha
+1689.0,Al-Yemeni,أسامة Al-Yemeni,55,غير محدد,alyemeni634@example.com,+967770168054,Mokalla,Yemen,05/30/2022,18/02/2021,2,1089.11,Toyz,True,Ibb City,أسامة
+1001.0,Al-Balushi,علي Al-Balushi,63,ذكر,albalushi33gmail.com,+967729345092,Ib,,09/05/2022,21/04/2023,0,241.59,Books,True,غير موجود,علي
+1522.0,Kareem,Hussain Kareem,999,أنثى,hussainkareem191@outlook.com,+967798188957,Sanaa,Yemen,01/13/2021,2020/06/11,3,1317.57,Beuaty,False,Taiz - Hawban,Hussain
+1436.0,Fahd,Salem Fahd,37,أنثى,salemfahd733@yahoo.com,+967701318177,Dhamar,Yemen,2024/15/40,30/09/2021,3,807.75,Electronics,False,Aden-Khor Maksar,Salem
+1480.0,AL-Hakim,مها AL-Hakim,49,ذكر,alhakim781yahoo.com,+967780021211,Hodaydah,Yemen,06/18/2023,11/18/2020,2,0.0,Sports,True,Hadda,مها
+1585.0,Fahd,Dina Fahd,60,ذكر,dinafahd674@hotmail.com,+967754176956,Amran,Yemen,09/09/2023,2024/02/26,1,1417.18,Sports,False,غير موجود,Dina
+1745.0,Fahd,سامي Fahd,43,ذكر,fahd356@outlook.com,+967742303911,Marib,Yemen,2020/04/24,2025/01/24,3,835.3,Sports,True,Street 60,سامي
+1116.0,Nasser,حسين Nasser,-5,ذكر,nasser95@outlook.com,+9677-44499873,Sanaa,Yemen,"07,/03/2025",09/08/2024,15,1025.61,Beuaty,True,غير موجود,حسين
+1447.0,Qasem,Dina Qasem,60,غير محدد,dinaqasem250@outlook.com,+967750092039,Amran,Yemen,2024/15/40,01/12/2024,20,640.28,Toyz,False,Aden-Khor Maksar,Dina
+1033.0,Al-Yemeni,Ali Al-Yemeni,40,غير محدد,alialyemeni341@example.com,+967772937948,Taiz,Yemen,17/03/2023,19/10/2024,0,710.78,Beuaty,True,Ibb City,Ali
+1660.0,Al-Mutairi,Sami Al-Mutairi,20,غير محدد,samialmutairi603@gmail.c0m,+9677-62727812,Sanaa,Yemen,14/04/2023,2024/15/40,1,845.47,Sports,True,غير موجود,Sami
+, ,   ,40,غير محدد,,nan,,,,,0,,غير محدد,False,, 
+1039.0,Mahdi,Omar Mahdi,56,غير محدد,omarmahdi483gmail.com,+967775350823,Sanaa,Yemen,05/02/2025,08/22/2023,2,58.23,Electronics,False,Marib ١٦ يوليو,Omar
+1025.0,Al-Shami,حسين Al-Shami,40,غير محدد,alshami227@gmail.c0m,+967732655866,Dhamar,,23/12/2022,"07,/03/2024",5,408.2,Groceries,False,Hadda,حسين
+1796.0,Al-Mutairi,Mona Al-Mutairi,26,ذكر,monaalmutairi833@gmail.com,+967705537346,Aadin,Yemen,2022/10/12,2020/09/02,4,1383.27,Sports,True,Ibb City,Mona
+1200.0,Saeed,Hassan Saeed,34,غير محدد,hassansaeed793@outlook.com,+9677-61920968,Sanaa,,2025/01/24,"26,/08/2024",1,171.97,Sports,False,Shibam/ Hadhramaut,Hassan
+1206.0,Al-Balushi,Salem Al-Balushi,51,غير محدد,salemalbalushi342@gmail.c0m,+967797226871,Taiz ,Yemen,2021/11/07T00:00:00Z,"03,/03/2025",15,969.36,Sports,False,Ibb City,Salem
+1321.0,Fahd,أسامة Fahd,44,أنثى,fahd504gmail.c0m,967725832275,Taiz,Yemen,2020/07/06,2023/01/29T00:00:00Z,3,119.55,Clothing,True,Taiz - Hawban,أسامة
+1683.0,Mahdi,عادل Mahdi,43,غير محدد,mahdi261@yahoo.com,+96774824650,Mokalla,Yemen,08/05/2024,"Jan 10, 2022",15,328.12,Home,False,غير موجود,عادل
+1588.0,Qasem,أسامة Qasem,20,أنثى,qasem224@0utl00k.c0m,+967715114735,Aadin,Yemen,2022/04/26,02/26/2021,2,1178.93,Beuaty,True,Marib ١٦ يوليو,أسامة
+1880.0,Fahd,رامي Fahd,31,غير محدد,fahd3@example.com,+9677-01826627,Mokalla,Yemen,2020/02/03,22/09/2022,15,1360.51,Electronics,False,Shibam/ Hadhramaut,رامي
+1259.0,Al-Yemeni,Mona Al-Yemeni,28,غير محدد,monaalyemeni155@0utl00k.c0m,+967740302318,Aadin,Yemen,09/28/2024,13/08/2024,2,902.85,Groceries,True,Street 60,Mona
+1642.0,AbuBakr,Yahya AbuBakr,63,ذكر,yahyaabubakr426@gmail.com,+967721495076,Sanaa,,04/12/2020,04/07/2022,1,267.47,Home,False,غير موجود,Yahya
+1493.0,Al-Balushi,Dina Al-Balushi,-5,ذكر,dinaalbalushi510@outlook.com,+967751364639,Dhamar,Yemen,2024/03/25,11/12/2020,1,467.52,Books,False,Aden-Khor Maksar,Dina
+1712.0,Qasem,علي Qasem,61,أنثى,qasem135@yahoo.com.com,+967758909058,Aadin,Yemen,14/05/2021,2021/02/01,2,314175.0,Beuaty,True,Taiz - Hawban,علي
+1309.0,Fahd,علي Fahd,-5,غير محدد,fahd13@example.com,+967768806311,Marib,Yemen,09/04/2021,03/05/2021,20,830.04,Sports,False,غير موجود,علي
+1296.0,Al-Yemeni,حسن Al-Yemeni,28,غير محدد,alyemeni285@0utl00k.c0m,+9677-66305077,Shibam,,2023/03/03,2023/04/19,1,1400.51,Home,True,Street 60,حسن
+1943.0,Mahdi,Ali Mahdi,999,أنثى,alimahdi228h0tmail.c0m,+967750744107,Amran,Yemen,2021/06/17,12/05/2023,1,7.64,Beuaty,True,Street 60,Ali
+1380.0,Mahdi,يحيى Mahdi,28,ذكر,mahdi827@yahoo.com,+967734960996,Taiz,Yemen,2024/15/40,2024/11/10,15,0.0,Books,True,Hadda,يحيى
+1572.0,AbuBakr,رامي AbuBakr,40,ذكر,abubakr34@gmail.com.com,+967749226631,Marib ,,2020/06/28,02/01/2025,1,875.34,Toyz,False,Aden-Khor Maksar,رامي
+1283.0,AbuBakr,يحيى AbuBakr,40,ذكر,abubakr908@hotmail.com,+967774304333,Hodaydah,Yemen,2020/01/17T00:00:00Z,01/17/2025,2,670.67,Sports,False,Taiz - Hawban,يحيى
+1833.0,Qasem,رامي Qasem,999,ذكر,qasem306@hotmail.com,+967775593067,Amran,Yemen,15/07/2022,2021/11/09T00:00:00Z,15,830.56,Beuaty,False,غير موجود,رامي
+1893.0,AL-Hakim,نور AL-Hakim,43,غير محدد,alhakim583@0utl00k.c0m,+967757673347,Sanaa,Yemen,12/18/2023,07/06/2024,5,1191.31,Clothing,True,غير موجود,نور
+1149.0,Al-Balushi,ليلى Al-Balushi,-5,أنثى,albalushi56hotmail.com,+967733734435,Marib ,,24/01/2023,06/02/2021,3,268.2,Groceries,True,Hadda,ليلى
+1618.0,Qasem,عمر Qasem,999,ذكر,qasem368@outlook.com,+967719677965,Mokalla,Yemen,19/03/2023,"13,/04/2022",3,724.19,Clothing,False,غير موجود,عمر
+1506.0,AL-Hakim,عادل AL-Hakim,40,أنثى,alhakim924@example.com,+967727498028,Ibb ,Yemen,2023/11/14,08/13/2024,4,286.27,Clothing,False,Shibam/ Hadhramaut,عادل
+1935.0,Al-Shami,حسين Al-Shami,58,غير محدد,alshami211@outlook.com,+967736726260,Sanaa,,22/01/2023,2021/06/27,0,0.0,Beuaty,False,غير موجود,حسين
+1106.0,Nasser,علي Nasser,40,غير محدد,nasser881@example.com,+9677-13484199,Amran,Yemen,05/26/2025,2024/06/08,4,374.13,Sports,False,Street 60,علي
+1072.0,Saeed,نور Saeed,34,أنثى,saeed501@yahoo.com,+967746815569,Ibb ,Yemen,"06,/09/2020",17/01/2023,10,1432.03,Clothing,False,Hadda,نور
+1115.0,Qasem,مها Qasem,19,أنثى,qasem179hotmail.com,+967754276605,Mokalla,Yemen,07/12/2020,04/07/2024,1,1245.98,Groceries,False,غير موجود,مها
+1235.0,Kareem,ليلى Kareem,29,غير محدد,kareem344@gmail.com,+967707356698,Marib ,Yemen,15/08/2020,"11,/08/2022",5,973.14,Home,False,غير موجود,ليلى
+1102.0,AbuBakr,فرح AbuBakr,19,غير محدد,abubakr136@@yahoo.com,+96779548180,Amran,Yemen,"18,/10/2020","04,/07/2021",10,475680.0,Electronics,True,غير موجود,فرح
+1750.0,Qasem,عمّار Qasem,40,ذكر,عمارqasem702@outlook.com,+967779336448,Ib,Yemen,24/02/2024,11/18/2023,3,436.62,Electronics,True,Marib ١٦ يوليو,عمّار
+1667.0,Al-Yemeni,حسن Al-Yemeni,21,غير محدد,alyemeni364@@example.com,+96776635126,Taiz ,Yemen,"04,/08/2021","13,/07/2024",20,1084.99,Sports,False,Aden-Khor Maksar,حسن
+1653.0,Kareem,حسن Kareem,47,غير محدد,kareem635gmail.com,+967796481203,Amran,,02/15/2020,2020/09/23,4,708935.0,Home,True,Street 60,حسن
+1647.0,Saeed,حسن Saeed,51,غير محدد,saeed703@example.com,+967769608534,Dhamar,Yemen,01/11/2023,24/02/2024,5,537.65,Toyz,False,Taiz - Hawban,حسن
+1403.0,Mahdi,Omar Mahdi,23,ذكر,omarmahdi3110utl00k.c0m,+967787298206,Sanaa,Yemen,2025/05/25,12/12/2024,4,239.58,Beuaty,False,Shibam/ Hadhramaut,Omar
+1473.0,Al-Shami,نادية Al-Shami,58,غير محدد,alshami299@@example.com,+96771885323,Marib,Yemen,27/01/2025,2024/03/10T00:00:00Z,2,343.45,Beuaty,True,Street 60,نادية
+1510.0,Al-Balushi,Ammar Al-Balushi,30,ذكر,ammaralbalushi60@0utl00k.c0m,+9677-76095382,Sanaa,,2023/01/22,2023/08/21T00:00:00Z,15,0.0,Toyz,False,Ibb City,Ammar
+1006.0,AbuBakr,فرح AbuBakr,39,غير محدد,abubakr247@@hotmail.com,96771057059,Aadin,,2024/04/17,09/13/2023,20,792.69,Clothing,False,غير موجود,فرح
+1303.0,Al-Shami,عادل Al-Shami,20,غير محدد,alshami146@gmail.com,+967726092388,Marib ,Yemen,2025/06/20,09/02/2021,3,1078.96,Beuaty,True,Street 60,عادل
+1180.0,Al-Masri,عمّار Al-Masri,46,أنثى,عمارalmasri909hotmail.com,+967789482259,Amran,Yemen,2020/01/31,"19,/07/2021",10,15.87,Sports,False,غير موجود,عمّار
+1202.0,AbuBakr,Ammar AbuBakr,25,ذكر,ammarabubakr317@gmail.com,+96775989576,Taiz,Yemen,"Jan 08, 2020",2021/06/02,15,816.39,Sports,False,Ibb City,Ammar
+1702.0,Hamad,Salem Hamad,40,أنثى,salemhamad649@example.com,967745605075,Dhamar,Yemen,04/15/2024,2021/01/26T00:00:00Z,15,76.65,Home,False,Hadda,Salem
+1924.0,Al-Masri,Adel Al-Masri,40,غير محدد,adelalmasri562@gmail.com,+9677-00308646,Shibam,Yemen,2024/15/40,2024/01/17,4,1115.21,Electronics,False,Taiz - Hawban,Adel
+1232.0,Mahdi,Karim Mahdi,40,أنثى,karimmahdi208@hotmail.com,+967704307663,Taiz,Yemen,10/10/2024,2022/05/06,5,444.5,Clothing,False,Taiz - Hawban,Karim
+1900.0,Nasser,Farah Nasser,999,غير محدد,farahnasser417@yahoo.com,967757149990,Hodaydah,Yemen,2024/11/11,05/10/2020,3,35380.0,Clothing,True,Marib ١٦ يوليو,Farah
+1762.0,Mahdi,رامي Mahdi,40,أنثى,mahdi172hotmail.com,+967772239506,Ibb ,Yemen,2024/04/26,09/17/2020,15,0.0,Sports,False,Shibam/ Hadhramaut,رامي
+1779.0,AL-Hakim,Nadia AL-Hakim,22,أنثى,nadiaalhakim420@gmail.com,+967738991508,Hodaydah,Yemen,21/07/2021,19/11/2022,4,1408.9,Toyz,False,Ibb City,Nadia
+1298.0,Fahd,Nadia Fahd,40,ذكر,nadiafahd319yahoo.com,967783925634,Sanaa,,"20,/06/2024",2021/11/15T00:00:00Z,3,359.44,Electronics,False,Taiz - Hawban,Nadia
+1868.0,Qasem,Farah Qasem,54,غير محدد,farahqasem205@yah00.c0m,+967725447599,Taiz,Yemen,2022/04/04,2020/01/10T00:00:00Z,4,979.43,Books,True,Hadda,Farah
+1126.0,Saeed,Hassan Saeed,26,ذكر,hassansaeed434yah00.c0m,+967791687548,Aadin,,12/06/2021,2024/15/40,1,835.66,Books,False,Street 60,Hassan
+1832.0,Qasem,منى Qasem,51,ذكر,qasem577example.com,+967753378193,Sanaa,Yemen,09/12/2024,"01,/02/2024",20,1049.07,Beuaty,True,Aden-Khor Maksar,منى
+1021.0,Nasser,يحيى Nasser,40,أنثى,nasser473@0utl00kc0m,+967734917589,Marib,Yemen,2024/04/07T00:00:00Z,23/07/2021,10,125.15,Electronics,False,Hadda,يحيى
+1786.0,AL-Hakim,كريم AL-Hakim,27,غير محدد,alhakim558@gmail.com,+967787262584,Ib,Yemen,12/28/2020,12/02/2022,4,1057.93,Electronics,False,غير موجود,كريم
+1278.0,Al-Balushi,Nadia Al-Balushi,52,غير محدد,nadiaalbalushi915@example.c0m,+9677-63530347,Marib ,Yemen,11/29/2023,26/11/2020,3,329285.0,Home,False,Aden-Khor Maksar,Nadia
+1546.0,Nasser,Yahya Nasser,45,غير محدد,yahyanasser948@example.com,967797218051,Mokalla,Yemen,2024/15/40,2021/08/23T00:00:00Z,0,498.79,Clothing,False,Ibb City,Yahya
+1257.0,Kareem,مها Kareem,60,أنثى,kareem515@yahoo.com,+967789575241,Marib ,Yemen,02/17/2021,2024/15/40,1,804.91,Electronics,True,Taiz - Hawban,مها
+1399.0,Saeed,Mona Saeed,24,ذكر,monasaeed516@outlook.com,+967795643352,Dhamar,Yemen,05/23/2025,2024/15/40,0,0.0,Toyz,True,Marib ١٦ يوليو,Mona
+1290.0,Al-Masri,عمر Al-Masri,61,غير محدد,almasri827@@example.com,+96774300754,Sanaa,Yemen,2022/06/14,2020/02/19T00:00:00Z,5,138.81,Home,True,Aden-Khor Maksar,عمر
+1212.0,Fahd,مها Fahd,38,غير محدد,fahd290@outlook.com,+967781126594,Amran,Yemen,"29,/10/2021","25/('05', 'May')/2020",20,443415.0,Beuaty,False,Ibb City,مها
+1615.0,Nasser,Nadia Nasser,17,أنثى,nadianasser597@outlook.com,+967754070291,Amran,,18/03/2023,15/11/2024,4,963.52,Sports,False,Marib ١٦ يوليو,Nadia
+1090.0,Saeed,Huda Saeed,40,غير محدد,hudasaeed253@example.com,+96771101095,Taiz,Yemen,10/10/2021,2020/07/06,4,571310.0,Groceries,True,Ibb City,Huda
+1178.0,Qasem,Hussain Qasem,40,أنثى,hussainqasem329example.com@,+96770666150,Aadin,Yemen,2021/07/05,16/06/2022,3,24.55,Toyz,True,غير موجود,Hussain
+1591.0,Fahd,Farah Fahd,22,ذكر,farahfahd251@hotmail.com,+967789717427,Shibam,,2025/03/02,2024/15/40,0,31.81,Home,True,Street 60,Farah
+1667.0,Al-Yemeni,حسن Al-Yemeni,21,غير محدد,alyemeni364@example.com,+967766351268,Taiz ,Yemen,"04,/08/2021","13,/07/2024",20,1084.99,Sports,False,Aden-Khor Maksar,حسن
+1773.0,Qasem,Hussain Qasem,60,غير محدد,hussainqasem759@example.c0m,+967717143066,Sanaa,Yemen,2024/15/40,2023/08/03,15,319915.0,Beuaty,False,Marib ١٦ يوليو,Hussain
+1475.0,Nasser,حسين Nasser,40,غير محدد,nasser477@outlook.com,+9677-99178390,Taiz,,11/26/2021,"18,/('05', 'May')/2024",10,603.7,Toyz,False,Taiz - Hawban,حسين
+1823.0,Al-Hasani,Ali Al-Hasani,47,غير محدد,alialhasani160@hotmail.com,+967778545261,Aadin,Yemen,25/08/2022,21/11/2021,1,1156.22,Books,False,Aden-Khor Maksar,Ali
+1692.0,Nasser,Hussain Nasser,25,ذكر,hussainnasser602outlook.com,+967707166497,Ibb ,Yemen,2024/15/40,2020/08/03T00:00:00Z,5,560.84,Electronics,False,Marib ١٦ يوليو,Hussain
+1028.0,Al-Yemeni,سامي Al-Yemeni,-5,ذكر,alyemeni84@yahoocom,+967723328859,Amran,Yemen,"12,/11/2023",2021/08/19,4,1055.22,Beuaty,True,Shibam/ Hadhramaut,سامي
+1224.0,Qasem,عمر Qasem,-5,أنثى,qasem75h0tmail.c0m,+96779764945,Dhamar,Yemen,"30,/08/2023",2025/03/25,10,1050.83,Toyz,False,Ibb City,عمر
+1217.0,Al-Hasani,نادية Al-Hasani,40,ذكر,alhasani708@example.com.com,+967798003834,Ibb ,Yemen,2022/11/24,"27,/12/2024",3,556585.0,Electronics,False,Street 60,نادية
+1190.0,Fahd,Laila Fahd,63,ذكر,lailafahd88@example.com,+967758316409,Taiz,Yemen,2023/02/19,"20,/03/2022",3,1495.63,Beuaty,False,Shibam/ Hadhramaut,Laila
+1392.0,Al-Balushi,Adel Al-Balushi,33,ذكر,adelalbalushi444@example.com.com,+967706693632,Ib,Yemen,2020/04/18T00:00:00Z,24/03/2023,1,207500.0,Sports,True,Shibam/ Hadhramaut,Adel
+1071.0,Kareem,Yahya Kareem,-5,غير محدد,yahyakareem532@gmail.com,+967743627409,Amran,Yemen,2025/05/13,02/11/2025,20,1158.55,Sports,True,Taiz - Hawban,Yahya
+1729.0,AbuBakr,Hassan AbuBakr,40,غير محدد,hassanabubakr664@yah00.c0m.com,+96770743859,Mokalla,Yemen,2020/08/02T00:00:00Z,01/13/2020,5,839.44,Groceries,False,Aden-Khor Maksar,Hassan
+1534.0,AL-Hakim,Adel AL-Hakim,40,ذكر,adelalhakim37@gmail.com,+967778213929,Aadin,,10/12/2024,2025/01/14T00:00:00Z,10,805.5,Sports,False,غير موجود,Adel
+1930.0,Qasem,سامي Qasem,61,غير محدد,qasem607@outlookcom,+967713859021,Dhamar,Yemen,2025/05/01,07/04/2023,3,320.72,Beuaty,False,Marib ١٦ يوليو,سامي
+1220.0,Fahd,سامي Fahd,40,ذكر,fahd271@h0tmail.c0m,967715568500,Dhamar,Yemen,02/09/2022,2024/15/40,3,1059.15,Clothing,False,Street 60,سامي
+1234.0,Al-Balushi,Ali Al-Balushi,57,ذكر,alialbalushi313@gmailcom,+967761643898,Sanaa,Yemen,07/08/2022,25/11/2024,2,557.2,Electronics,False,غير موجود,Ali
+1415.0,Al-Mutairi,نور Al-Mutairi,18,ذكر,almutairi676@hotmail.com,+967787648351,Aadin,Yemen,"10,/03/2023",08/09/2024,2,14180.0,Electronics,False,Marib ١٦ يوليو,نور
+1793.0,Saeed,Adel Saeed,16,ذكر,adelsaeed712@example.com,+967707528345,Sanaa,Yemen,02/05/2023,10/06/2024,10,107.44,Toyz,False,Street 60,Adel
+1367.0,AL-Hakim,Maha AL-Hakim,54,ذكر,mahaalhakim207@hotmail.com,+967704344197,Shibam,Yemen,2024/15/40,2022/09/17,5,464.64,Clothing,True,Taiz - Hawban,Maha
+1515.0,Nasser,هدى Nasser,61,ذكر,nasser822@hotmail.com,+9677-20403362,Shibam,Yemen,"20,/11/2020",07/11/2023,4,1355.72,Sports,True,Hadda,هدى
+1658.0,AL-Hakim,Osama AL-Hakim,-5,غير محدد,osamaalhakim544@hotmail.com,+967766039568,Taiz ,Yemen,2023/12/12,"05,/02/2020",2,1289.46,Books,True,غير موجود,Osama
+1788.0,Nasser,أسامة Nasser,52,غير محدد,nasser412@gmail.com,+967788486477,Sanaa,,2020/12/21,03/01/2023,4,0.0,Beuaty,False,Taiz - Hawban,أسامة
+1104.0,AL-Hakim,حسن AL-Hakim,26,غير محدد,alhakim982@@0utl00k.c0m,+96779242123,Hodaydah,Yemen,2024/15/40,2021/07/15,5,559.34,Groceries,False,غير موجود,حسن
+1732.0,Qasem,Hussain Qasem,61,غير محدد,hussainqasem545@example.com,+967760921858,Mokalla,Yemen,2021/03/17,05/23/2022,15,1197.34,Groceries,True,Shibam/ Hadhramaut,Hussain
+1105.0,Kareem,أسامة Kareem,24,ذكر,kareem456yahoo.com,+967793361463,Amran,Yemen,2022/09/05,2022/02/23,1,552.92,Toyz,True,Hadda,أسامة
+1129.0,AL-Hakim,هدى AL-Hakim,47,غير محدد,alhakim234@gmail.com.com,+967799820897,Ibb ,Yemen,"23,/('05', 'May')/2023",01/19/2021,10,1139.84,Electronics,False,Hadda,هدى
+1730.0,Al-Shami,Hussain Al-Shami,34,أنثى,hussainalshami849@outlook.com,+967788161045,Hodaydah,Yemen,02/04/2020,"29,/('05', 'May')/2021",2,0.0,Toyz,True,Hadda,Hussain
+1931.0,Al-Masri,أسامة Al-Masri,40,ذكر,almasri605@hotmail.com,+967782666190,Shibam,Yemen,2022/04/30,28/10/2024,20,591.99,Sports,False,Hadda,أسامة
+1242.0,Al-Balushi,منى Al-Balushi,999,غير محدد,albalushi602@0utl00k.c0m,+967719278938,Mokalla,Yemen,2024/15/40,24/04/2023,1,959.11,Clothing,False,Aden-Khor Maksar,منى
+1775.0,Al-Shami,Rami Al-Shami,44,غير محدد,ramialshami874@example.com,+967715050502,Aadin,Yemen,04/04/2023,2024/15/40,15,435.85,Clothing,False,Taiz - Hawban,Rami
+1007.0,Mahdi,Huda Mahdi,53,ذكر,hudamahdi8yahoo.com,967784705205,Sanaa,Yemen,05/25/2020,"24,/07/2021",3,542860.0,Toyz,False,Ibb City,Huda
+1620.0,Al-Mutairi,حسين Al-Mutairi,-5,غير محدد,almutairi68@gmail.c0m,+967707514347,Hodaydah,,2020/05/29T00:00:00Z,2021/10/20,10,1294.69,Sports,True,Street 60,حسين
+1782.0,Al-Yemeni,حسين Al-Yemeni,55,أنثى,alyemeni171@example.com,+967759766468,Marib,Yemen,2023/02/21T00:00:00Z,03/08/2025,3,1184.5,Home,False,Street 60,حسين
+1550.0,Qasem,حسين Qasem,40,غير محدد,qasem75@example.com,+967733160881,Marib,Yemen,22/08/2024,"02/('05', 'May')/2020",0,1171.5,Home,True,Taiz - Hawban,حسين
+1627.0,Kareem,Hassan Kareem,40,ذكر,hassankareem3@gmail.com,967719277622,Taiz ,Yemen,12/07/2023,2023/10/12,10,990.18,Home,False,Hadda,Hassan
+1062.0,Nasser,Hussain Nasser,40,ذكر,hussainnasser512@gmail.com,+9677-75386435,Dhamar,Yemen,07/06/2023,2024/15/40,3,1279.61,Sports,False,غير موجود,Hussain
+1527.0,Qasem,كريم Qasem,40,غير محدد,qasem65example.com,+967749661702,Marib,Yemen,2025/02/06T00:00:00Z,"02,/10/2021",15,833.61,Home,False,غير موجود,كريم
+1446.0,Al-Yemeni,Salem Al-Yemeni,58,أنثى,salemalyemeni479@yahoo.com,+967749966944,Sanaa,Yemen,2023/12/07,2022/01/04T00:00:00Z,0,714.56,Groceries,True,غير موجود,Salem
+1063.0,Saeed,دينا Saeed,40,أنثى,saeed521@yahoo.com,+967726975128,Dhamar,Yemen,"Jan 09, 2022",01/25/2022,20,1326.66,Toyz,False,Shibam/ Hadhramaut,دينا
+1099.0,Qasem,Omar Qasem,24,ذكر,omarqasem499@@outlook.com,+96779307099,Taiz ,,12/07/2020,2020/10/14,15,1298.62,Books,True,Shibam/ Hadhramaut,Omar
+1669.0,Saeed,علي Saeed,40,ذكر,saeed141@gmail.com,+967753041305,Mokalla,Yemen,"17,/('05', 'May')/2023",2022/05/20,1,113.09,Electronics,False,غير موجود,علي
+1551.0,Mahdi,يحيى Mahdi,54,ذكر,mahdi77@hotmail.com,+967704149208,Taiz,Yemen,26/01/2022,07/29/2021,5,804.1,Books,False,Ibb City,يحيى
+1741.0,Kareem,Maha Kareem,-5,ذكر,mahakareem210@h0tmail.c0m,+9677-24637969,Taiz,Yemen,23/10/2024,09/26/2021,2,313.85,Books,False,Shibam/ Hadhramaut,Maha
+1401.0,Al-Balushi,دينا Al-Balushi,40,غير محدد,albalushi960hotmail.com,+967765089577,Aadin,Yemen,"09,/11/2020",09/04/2020,3,711.93,Books,True,Hadda,دينا
+1603.0,Al-Hasani,عادل Al-Hasani,25,غير محدد,alhasani242@outlook.com,+967736159501,Marib ,Yemen,19/01/2022,14/12/2020,10,829.93,Sports,False,Taiz - Hawban,عادل
+1881.0,Kareem,Adel Kareem,62,ذكر,adelkareem440@gmail.com,+967701075659,Sanaa,Yemen,2023/04/16,2024/15/40,0,357.79,Home,True,غير موجود,Adel
+1287.0,Al-Balushi,رامي Al-Balushi,999,ذكر,albalushi34@yahoo.com,+967775031292,Amran,Yemen,04/09/2020,2021/08/16,2,459.12,Books,False,Aden-Khor Maksar,رامي
+1679.0,AbuBakr,علي AbuBakr,32,غير محدد,abubakr436yahoo.com,+9677-98038918,Ib,,29/05/2021,2024/04/04T00:00:00Z,5,520.21,Toyz,False,Ibb City,علي
+1284.0,AL-Hakim,حسين AL-Hakim,999,ذكر,alhakim96@@example.com,+96774190980,Taiz ,Yemen,2020/02/27T00:00:00Z,"Jan 10, 2023",3,457.65,Groceries,False,غير موجود,حسين
+1414.0,Kareem,Karim Kareem,40,غير محدد,karimkareem976@gmail.com,+96779099552,Shibam,Yemen,"18,/('05', 'May')/2022",09/03/2023,4,573.48,Clothing,True,غير موجود,Karim
+1737.0,Fahd,Maha Fahd,30,غير محدد,mahafahd811@hotmail.com,+9677-82139466,Shibam,,"15/('05', 'May')/2021",2021/05/11T00:00:00Z,4,677.71,Books,True,Street 60,Maha
+1690.0,Al-Shami,فرح Al-Shami,40,غير محدد,alshami677@example.com,967782458705,Shibam,Yemen,04/01/2021,2024/09/24,15,37.5,Clothing,False,Aden-Khor Maksar,فرح
+1478.0,Al-Mutairi,Salem Al-Mutairi,-5,غير محدد,salemalmutairi93@yahoo.com,+967748299387,Dhamar,Yemen,15/01/2020,05/10/2022,1,1418.73,Beuaty,True,Hadda,Salem
+1841.0,Al-Yemeni,علي Al-Yemeni,40,ذكر,alyemeni776@yahoocom,+967779130447,Aadin,Yemen,"22,/11/2024",2020/04/27,15,999.1,Clothing,False,غير موجود,علي
+1590.0,Mahdi,Ali Mahdi,40,ذكر,alimahdi987@hotmail.com,+967721536347,Taiz,Yemen,18/05/2024,22/09/2022,20,700565.0,Home,False,Hadda,Ali
+1082.0,Al-Masri,Yahya Al-Masri,53,أنثى,yahyaalmasri438@yahoo.com,+967706292676,Marib,,"14,/10/2021",2022/04/16,10,808.05,Beuaty,True,Ibb City,Yahya
+1362.0,Al-Hasani,يحيى Al-Hasani,40,غير محدد,alhasani438@gmail.c0m,+9677-37376435,Taiz,Yemen,20/04/2024,10/15/2021,15,622.38,Beuaty,True,Shibam/ Hadhramaut,يحيى
+1002.0,Al-Mutairi,Adel Al-Mutairi,999,أنثى,adelalmutairi997@outlook.com,+967710576383,Marib ,,28/01/2021,"03,/04/2020",4,0.0,Beuaty,True,غير موجود,Adel
+1705.0,Al-Balushi,Yahya Al-Balushi,53,أنثى,yahyaalbalushi22hotmail.com,+967765870908,Taiz ,Yemen,2021/11/02,"25,/11/2020",0,320.74,Books,True,Aden-Khor Maksar,Yahya
+1020.0,Hamad,Salem Hamad,-5,ذكر,salemhamad7@example.com,+967740079111,Amran,,10/03/2024,"26,/06/2024",3,205610.0,Toyz,False,Aden-Khor Maksar,Salem
+1030.0,Nasser,Nadia Nasser,18,غير محدد,nadianasser668@yahoo.com,+9677-37333543,Dhamar,Yemen,20/08/2022,13/11/2021,1,496.38,Clothing,True,Street 60,Nadia
+1335.0,Kareem,عادل Kareem,40,أنثى,kareem135@example.com,+967777897778,Hodaydah,Yemen,2023/09/02,10/08/2020,15,219.37,Beuaty,False,Hadda,عادل
+1502.0,Al-Hasani,عمر Al-Hasani,28,ذكر,alhasani943@yahoo.com,+967761024383,Amran,Yemen,2025/04/17,2023/02/09,3,361.08,Clothing,True,غير موجود,عمر
+1916.0,AbuBakr,Hussain AbuBakr,-5,ذكر,hussainabubakr4@0utl00k.c0m,+967721684479,Aadin,Yemen,"02,/03/2023",2023/08/15T00:00:00Z,4,150.58,Clothing,True,Shibam/ Hadhramaut,Hussain
+1584.0,Saeed,حسين Saeed,17,ذكر,saeed729@hotmail.com.com,+967718444834,Aadin,Yemen,2020/08/20,25/06/2021,5,275.97,Groceries,False,غير موجود,حسين
+1351.0,Nasser,فرح Nasser,40,ذكر,nasser40@gmail.c0m,+967725793612,Shibam,Yemen,2020/07/05T00:00:00Z,02/17/2022,4,1470.24,Toyz,False,Marib ١٦ يوليو,فرح
+1084.0,Al-Shami,Ali Al-Shami,-5,غير محدد,alialshami721@yahoo.com,+967732122457,Marib,Yemen,"28,/12/2022",23/09/2021,20,700.34,Sports,False,Taiz - Hawban,Ali
+1496.0,Al-Hasani,Osama Al-Hasani,60,ذكر,osamaalhasani99@example.com,+967768109300,Aadin,,11/04/2021,09/01/2024,20,337.89,Electronics,False,Ibb City,Osama
+1331.0,Al-Yemeni,Hussain Al-Yemeni,58,ذكر,hussainalyemeni175@yahoo.com,+967788549488,Sanaa,Yemen,2024/15/40,22/01/2025,4,388.3,Groceries,True,Ibb City,Hussain
+1054.0,Mahdi,Osama Mahdi,31,غير محدد,osamamahdi199@outlook.com,+967776560394,Hodaydah,Yemen,10/26/2022,2025/06/01,3,209.75,Sports,False,Hadda,Osama
+1174.0,Al-Mutairi,حسين Al-Mutairi,40,ذكر,almutairi456@outlook.com,+967748743159,Dhamar,Yemen,2020/12/08,2020/02/17,3,1410.8,Electronics,False,Shibam/ Hadhramaut,حسين
+1437.0,AbuBakr,Dina AbuBakr,34,غير محدد,dinaabubakr314@outlook.com,+967754125762,Ib,Yemen,2023/04/28,05/02/2024,2,155.73,Toyz,True,غير موجود,Dina
+1810.0,Al-Shami,Maha Al-Shami,-5,غير محدد,mahaalshami451@yahoo.com,+967729361875,Sanaa,Yemen,2023/06/27,2021/04/29,15,1198.33,Sports,True,Aden-Khor Maksar,Maha
+1870.0,AL-Hakim,Yahya AL-Hakim,47,غير محدد,yahyaalhakim820@outlook.com.com,+967735033347,Aadin,,2024/15/40,05/09/2024,0,1286.32,Clothing,False,Ibb City,Yahya
+1587.0,Kareem,حسن Kareem,999,غير محدد,kareem998@@h0tmail.c0m,+9677776223,Aadin,Yemen,"06,/06/2021",2022/10/16,1,144385.0,Clothing,False,Hadda,حسن
+1467.0,AbuBakr,حسين AbuBakr,53,غير محدد,abubakr101@example.com,+967706856217,Taiz,Yemen,08/26/2020,2022/09/01,20,898.44,Electronics,False,Hadda,حسين
+1895.0,Al-Yemeni,سامي Al-Yemeni,-5,غير محدد,alyemeni104@0utl00kc0m,+967773558381,Shibam,Yemen,2023/09/14T00:00:00Z,01/08/2020,4,510.8,Electronics,False,Ibb City,سامي
+1424.0,Nasser,Noor Nasser,29,ذكر,noornasser29@example.com,+967705334488,Ib,Yemen,2022/09/27T00:00:00Z,22/02/2020,4,0.0,Home,True,غير موجود,Noor
+1932.0,Mahdi,Ali Mahdi,26,غير محدد,alimahdi281@gmail.com,+967756856278,Sanaa,,2025/01/09,07/02/2024,3,1468.87,Beuaty,False,Ibb City,Ali
+1428.0,Al-Hasani,عمر Al-Hasani,47,ذكر,alhasani30@@outlook.com,+967768113806,Marib,Yemen,14/10/2023,12/03/2022,10,1368.77,Beuaty,False,غير موجود,عمر
+1219.0,Al-Mutairi,Farah Al-Mutairi,32,ذكر,farahalmutairi932@gmail.com,+967720285078,Taiz,Yemen,"21/('05', 'May')/2024",2022/09/20,20,515.91,Clothing,False,Ibb City,Farah
+1640.0,Nasser,Osama Nasser,40,غير محدد,osamanasser71@hotmail.com,+967743483402,Ib,Yemen,11/02/2023,2023/10/28,4,780.91,Beuaty,False,Aden-Khor Maksar,Osama
+1465.0,Qasem,رامي Qasem,-5,غير محدد,qasem230@yahoocom,+967781690443,Taiz,Yemen,10/18/2022,"12,/02/2025",0,1269.0,Home,False,غير موجود,رامي
+1127.0,Nasser,كريم Nasser,53,غير محدد,nasser577@gmail.com,+967738398732,Amran,Yemen,"23,/02/2022","17,/03/2023",0,605.95,Sports,True,Shibam/ Hadhramaut,كريم
+1239.0,Hamad,Ammar Hamad,-5,ذكر,ammarhamad379@yahoocom,+967775495759,Marib ,Yemen,02/02/2022,2025/06/20,4,39.83,Groceries,False,Aden-Khor Maksar,Ammar
+1593.0,Al-Mutairi,Hussain Al-Mutairi,42,ذكر,hussainalmutairi562@gmail.c0m,+967718216197,Aadin,Yemen,2021/06/09,04/18/2023,4,1334.98,Electronics,False,Hadda,Hussain
+1836.0,Al-Shami,Hassan Al-Shami,999,غير محدد,hassanalshami774@yahoo.com,+967725870212,Ib,Yemen,2025/02/25,2022/05/23,20,847.59,Sports,False,Aden-Khor Maksar,Hassan
+1248.0,Al-Balushi,سامي Al-Balushi,40,ذكر,albalushi813@yah00.c0m,967779614758,Hodaydah,Yemen,15/05/2020,22/01/2020,1,0.0,Groceries,False,Hadda,سامي
+1574.0,Kareem,عادل Kareem,40,ذكر,kareem1590utl00k.c0m,+967707885034,Aadin,Yemen,2020/09/15,30/05/2020,5,869.96,Beuaty,True,Marib ١٦ يوليو,عادل
+1384.0,Al-Yemeni,فرح Al-Yemeni,40,غير محدد,alyemeni185@0utl00k.c0m,+967757631320,Aadin,Yemen,07/09/2023,24/10/2020,1,1033.22,Clothing,False,Taiz - Hawban,فرح
+1338.0,Fahd,دينا Fahd,57,ذكر,fahd920@yahoo.com.com,+967780410190,Dhamar,Yemen,2020/09/08,23/03/2023,2,387.0,Electronics,False,غير موجود,دينا
+1928.0,Qasem,Noor Qasem,43,غير محدد,noorqasem485@outlook.com,+96773254819,Marib,Yemen,06/27/2023,20/04/2021,1,268.4,Toyz,False,Hadda,Noor
+1605.0,Saeed,Osama Saeed,20,غير محدد,osamasaeed690hotmail.com,+967793502047,Taiz ,,"16,/03/2023",27/09/2023,10,33.51,Sports,True,Marib ١٦ يوليو,Osama
+1268.0,AbuBakr,Maha AbuBakr,40,أنثى,mahaabubakr517@@gmail.c0m,+96774060184,Aadin,,"25,/03/2020",2021/06/17,15,0.0,Home,False,Aden-Khor Maksar,Maha
+1406.0,Kareem,Mona Kareem,32,غير محدد,monakareem231@outlook.com,+967721755295,Ib,Yemen,2023/04/07,"19,/('05', 'May')/2025",3,212.99,Toyz,False,Hadda,Mona
+1758.0,Al-Shami,دينا Al-Shami,52,غير محدد,alshami884@gmail.c0m,+967720592253,Shibam,,"23,/06/2025","24,/03/2023",1,771.75,Electronics,False,Shibam/ Hadhramaut,دينا
+1507.0,Qasem,Mona Qasem,47,ذكر,monaqasem172@yahoo.com,+967734426734,Marib,Yemen,03/01/2023,"18,/10/2024",1,593.87,Clothing,False,Ibb City,Mona
+1845.0,Saeed,Salem Saeed,21,ذكر,salemsaeed6@yahoo.com,+967756354268,Aadin,Yemen,"22,/09/2022",18/10/2021,10,1028.42,Electronics,False,Aden-Khor Maksar,Salem
+1423.0,Al-Hasani,Rami Al-Hasani,43,غير محدد,ramialhasani776@hotmailcom,967719219517,Taiz,Yemen,29/11/2022,"06,/12/2024",1,250.47,Sports,False,Aden-Khor Maksar,Rami
+1680.0,Al-Hasani,عمّار Al-Hasani,58,ذكر,عمارalhasani900@yahoo.com,967736017965,Amran,Yemen,"17,/09/2021","07,/08/2021",5,1305.13,Electronics,False,Taiz - Hawban,عمّار
+1226.0,Al-Masri,عمر Al-Masri,28,ذكر,almasri738@gmail.com,+967732008932,Mokalla,Yemen,10/20/2022,04/09/2024,0,86.44,Electronics,True,Taiz - Hawban,عمر
+1455.0,Al-Yemeni,نادية Al-Yemeni,40,أنثى,alyemeni485@gmail.com,+96775864585,Taiz ,Yemen,"24,/10/2022",23/05/2023,2,410.84,Electronics,True,غير موجود,نادية
+1520.0,Al-Hasani,مها Al-Hasani,-5,أنثى,alhasani501@hotmail.com,+967711181158,Sanaa,Yemen,10/30/2024,2020/08/20,2,162.81,Home,False,Taiz - Hawban,مها
+1806.0,Al-Yemeni,Yahya Al-Yemeni,21,أنثى,yahyaalyemeni142@example.com,+967768899184,Hodaydah,Yemen,2024/15/40,2022/03/11,20,1331.15,Home,True,Taiz - Hawban,Yahya
+1628.0,Nasser,عادل Nasser,40,ذكر,nasser143@gmail.com,+967753409319,Sanaa,,04/24/2023,28/10/2023,10,813.93,Electronics,True,Street 60,عادل
+1580.0,Al-Hasani,Ammar Al-Hasani,-5,أنثى,ammaralhasani79@example.com,+967716299519,Ib,Yemen,"13/('05', 'May')/2024",2024/15/40,2,678.31,Sports,False,Ibb City,Ammar
+1734.0,Al-Mutairi,Ammar Al-Mutairi,40,غير محدد,ammaralmutairi468@hotmail.com,+967738130237,Sanaa,Yemen,2024/15/40,08/08/2022,4,572185.0,Books,False,Ibb City,Ammar
+1744.0,Fahd,Mona Fahd,40,ذكر,monafahd157@yah00.c0m,967731376497,Marib,Yemen,2024/15/40,17/03/2021,0,331.14,Sports,False,Hadda,Mona
+1717.0,Qasem,سامي Qasem,40,أنثى,qasem390@example.com,+967726979534,Aadin,Yemen,04/23/2025,2025/05/15,5,548.59,Beuaty,True,Street 60,سامي
+1829.0,Al-Yemeni,فرح Al-Yemeni,999,أنثى,alyemeni212@yahoocom,+9677-94780071,Aadin,Yemen,2020/07/30,2020/06/02T00:00:00Z,5,736.42,Books,False,Aden-Khor Maksar,فرح
+1777.0,Qasem,سامي Qasem,60,غير محدد,qasem677@outlook.com,+967743947932,Mokalla,Yemen,07/26/2020,2024/11/03,10,284.02,Toyz,False,Ibb City,سامي
+1906.0,AbuBakr,Yahya AbuBakr,42,ذكر,yahyaabubakr24@example.com,+967720503442,Ib,Yemen,08/31/2020,2024/15/40,0,0.0,Electronics,False,غير موجود,Yahya
+1294.0,Fahd,Farah Fahd,40,غير محدد,farahfahd330@yahoo.com,+967761713222,Taiz,Yemen,05/31/2023,2025/01/20,2,671580.0,Beuaty,False,Hadda,Farah
+1865.0,Al-Yemeni,Sami Al-Yemeni,40,غير محدد,samialyemeni995@hotmail.com,+967753701561,Mokalla,,2020/10/27,25/11/2024,15,0.0,Toyz,True,Taiz - Hawban,Sami
+1915.0,Al-Masri,ليلى Al-Masri,21,غير محدد,almasri356@h0tmail.c0m,+967734130157,Amran,Yemen,04/22/2025,28/02/2021,10,1064.26,Groceries,False,Marib ١٦ يوليو,ليلى
+1541.0,Nasser,يحيى Nasser,52,ذكر,nasser406@yahoo.com.com,+967756234015,Shibam,Yemen,2022/11/30,09/01/2020,20,249.14,Home,False,غير موجود,يحيى
+1252.0,Al-Mutairi,عادل Al-Mutairi,61,غير محدد,almutairi775@example.com,+967786413557,Shibam,Yemen,07/15/2025,2021/07/25,15,377.91,Clothing,False,Street 60,عادل
+1208.0,Al-Balushi,مها Al-Balushi,999,غير محدد,albalushi310@outlook.com,+9677-40576475,Sanaa,Yemen,2025/02/13,2022/11/02,15,0.0,Sports,False,غير موجود,مها
+1394.0,Al-Masri,عمّار Al-Masri,47,غير محدد,عمارalmasri47@yahoo.com,+967776137251,Ib,,2022/10/27,27/10/2020,1,1104.94,Home,False,Ibb City,عمّار
+1637.0,Nasser,Adel Nasser,54,أنثى,adelnasser7@yahoo.com,+967717418225,Marib,Yemen,2020/11/29T00:00:00Z,30/03/2025,10,716715.0,Toyz,False,Ibb City,Adel
+1070.0,Al-Hasani,هدى Al-Hasani,40,أنثى,alhasani272@gmail.com,+967777641510,Shibam,Yemen,12/15/2020,"Jan 16, 2024",10,1021.89,Groceries,False,Ibb City,هدى
+1650.0,Kareem,Adel Kareem,62,ذكر,adelkareem352@0utl00k.c0m,+967771022010,Taiz,,09/03/2024,16/03/2020,3,253815.0,Clothing,False,Marib ١٦ يوليو,Adel
+1573.0,Al-Mutairi,رامي Al-Mutairi,55,غير محدد,almutairi621@yah00.c0m,+967721125070,Aadin,Yemen,27/05/2023,2021/08/04,5,1043.13,Beuaty,False,غير موجود,رامي
+1724.0,Al-Balushi,عمّار Al-Balushi,28,ذكر,عمارalbalushi309@0utl00k.c0m,+967776995914,Ib,Yemen,19/12/2022,2023/11/22,2,0.0,Home,False,Marib ١٦ يوليو,عمّار
+1113.0,Kareem,أسامة Kareem,33,ذكر,kareem919@gmail.com,+967755439545,Aadin,,07/14/2020,29/07/2023,1,95.77,Groceries,False,غير موجود,أسامة
+1326.0,Kareem,عادل Kareem,43,غير محدد,kareem546@hotmail.com,+967751377017,Sanaa,Yemen,"26,/07/2023",21/06/2024,2,316.26,Sports,True,Aden-Khor Maksar,عادل
+1613.0,Kareem,علي Kareem,-5,ذكر,kareem787@gmail.com,+967745705619,Mokalla,,01/10/2021,08/10/2020,15,421575.0,Toyz,False,غير موجود,علي
+1313.0,Qasem,Ali Qasem,999,ذكر,aliqasem901@hotmail.com,+967762101932,Hodaydah,Yemen,11/12/2021,28/12/2023,10,1215.45,Beuaty,True,Ibb City,Ali
+1433.0,Mahdi,Ali Mahdi,40,غير محدد,alimahdi26@yahoo.com,+967731154021,Aadin,Yemen,2021/11/11,2024/15/40,1,313.5,Toyz,False,Aden-Khor Maksar,Ali
+1503.0,Fahd,Rami Fahd,40,ذكر,ramifahd535@example.com,+967773334032,Taiz,Yemen,2024/04/12,"17,/04/2025",10,62940.0,Groceries,False,Ibb City,Rami
+1612.0,Al-Balushi,سامي Al-Balushi,40,غير محدد,albalushi405@yahoo.com,967799825394,Aadin,Yemen,"23/('05', 'May')/2022",2024/15/40,3,85.44,Beuaty,True,Hadda,سامي
+1842.0,Al-Balushi,هدى Al-Balushi,-5,غير محدد,albalushi490@outlook.com.com,967723072173,Amran,Yemen,"13,/09/2020",2024/05/14,4,0.0,Beuaty,False,Shibam/ Hadhramaut,هدى
+1508.0,AL-Hakim,Farah AL-Hakim,40,ذكر,farahalhakim826gmail.com,+967758512034,Taiz,Yemen,"07/('05', 'May')/2023",2024/15/40,3,1088.05,Electronics,True,غير موجود,Farah
+1282.0,Al-Hasani,سامي Al-Hasani,30,ذكر,alhasani420@outlook.com,+967769277190,Sanaa,Yemen,25/10/2020,09/01/2024,1,473.92,Groceries,True,Shibam/ Hadhramaut,سامي
+1408.0,Al-Mutairi,Huda Al-Mutairi,49,ذكر,hudaalmutairi634example.com,+967793619268,Hodaydah,Yemen,07/03/2020,18/06/2021,0,821.76,Sports,False,Ibb City,Huda
+1188.0,Al-Yemeni,Yahya Al-Yemeni,35,ذكر,yahyaalyemeni940@example.com,+967710361818,Taiz ,Yemen,2024/08/18T00:00:00Z,"10,/12/2023",1,452.34,Toyz,True,Street 60,Yahya
+1635.0,Hamad,حسين Hamad,45,ذكر,hamad208@hotmail.com.com,+9677-97835660,Taiz,Yemen,01/09/2022,04/30/2025,3,672.37,Electronics,False,Aden-Khor Maksar,حسين
+1759.0,Al-Balushi,Ali Al-Balushi,28,أنثى,alialbalushi199@yahoo.com,+967725307028,Sanaa,Yemen,2024/07/16,2021/05/15T00:00:00Z,3,2680.0,Clothing,True,Street 60,Ali
+1460.0,Nasser,كريم Nasser,52,أنثى,nasser975@outlook.com,+967799719124,Marib,,2022/11/13T00:00:00Z,2024/15/40,15,1312.29,Beuaty,False,غير موجود,كريم
+1093.0,Al-Yemeni,Yahya Al-Yemeni,40,غير محدد,yahyaalyemeni844@hotmail.com,+9677-79778067,Ib,Yemen,2021/10/05,2024/15/40,4,950.27,Clothing,False,غير موجود,Yahya
+1411.0,Mahdi,Yahya Mahdi,40,غير محدد,yahyamahdi491@yahoo.com,967788126056,Mokalla,Yemen,10/10/2022,23/07/2024,3,227910.0,Books,False,غير موجود,Yahya
+1652.0,Al-Balushi,سالم Al-Balushi,17,غير محدد,albalushi465@gmail.com.com,+9677-36971875,Shibam,Yemen,10/01/2023,20/09/2021,2,43.0,Sports,True,Aden-Khor Maksar,سالم
+1708.0,Kareem,Osama Kareem,39,غير محدد,osamakareem262@example.com,+967762192105,Aadin,Yemen,02/01/2025,05/07/2020,2,1128.52,Beuaty,True,Hadda,Osama
+1575.0,AbuBakr,ليلى AbuBakr,41,ذكر,abubakr33@h0tmail.c0m,+967733847289,Dhamar,Yemen,"24/('05', 'May')/2024",10/24/2021,5,1061.81,Toyz,True,Aden-Khor Maksar,ليلى
+1504.0,Mahdi,ليلى Mahdi,18,ذكر,mahdi602@gmail.com,+967776675220,Sanaa,,2020/02/27,12/09/2021,5,0.0,Beuaty,False,Aden-Khor Maksar,ليلى
+1687.0,Al-Shami,ليلى Al-Shami,62,ذكر,alshami327@example.com,+967786054136,Sanaa,Yemen,07/19/2021,18/03/2024,20,294.49,Home,False,Street 60,ليلى
+1476.0,Al-Yemeni,Yahya Al-Yemeni,57,أنثى,yahyaalyemeni589@yahoo.com,+967795952852,Taiz,Yemen,2021/09/23,02/23/2020,0,811.26,Beuaty,False,Taiz - Hawban,Yahya
+1859.0,Mahdi,حسين Mahdi,-5,غير محدد,mahdi278@outlook.com,+9677-90972887,Mokalla,,03/11/2024,2024/15/40,1,1276.74,Toyz,True,Hadda,حسين
+1659.0,Al-Mutairi,Salem Al-Mutairi,999,غير محدد,salemalmutairi161@yahoo.com,+967758985501,Marib,Yemen,2024/08/12,"24,/12/2021",20,209.49,Electronics,False,غير موجود,Salem
+1903.0,AL-Hakim,Sami AL-Hakim,18,غير محدد,samialhakim363@yahoo.com,+967780592995,Mokalla,Yemen,2023/06/04T00:00:00Z,02/05/2020,4,342.97,Sports,False,غير موجود,Sami
+1563.0,Saeed,عمّار Saeed,39,غير محدد,عمارsaeed926@h0tmail.c0m,+96775045837,Dhamar,Yemen,2024/03/16,10/06/2022,2,443335.0,Groceries,True,Taiz - Hawban,عمّار
+1610.0,Saeed,عمر Saeed,60,غير محدد,saeed720@hotmail.com,+96779787977,Aadin,Yemen,2025/02/20,"25,/06/2023",10,1188.64,Electronics,False,Hadda,عمر
+1198.0,AL-Hakim,Ammar AL-Hakim,30,أنثى,ammaralhakim705@gmail.com,+967717996802,Marib ,Yemen,11/10/2024,2022/08/28,3,614.36,Clothing,True,Taiz - Hawban,Ammar
+1216.0,Qasem,Ali Qasem,24,أنثى,aliqasem916@outlook.com,+967781125155,Dhamar,,"18,/('05', 'May')/2022",10/07/2022,3,907.85,Beuaty,False,Shibam/ Hadhramaut,Ali
+1476.0,Al-Yemeni,Yahya Al-Yemeni,57,أنثى,yahyaalyemeni589@@yahoo.com,+96779595285,Taiz,Yemen,2021/09/23,02/23/2020,0,811.26,Beuaty,False,Taiz - Hawban,Yahya
+1944.0,Mahdi,عمر Mahdi,28,ذكر,mahdi892@gmail.c0m,+9677-21654388,Taiz,Yemen,"24,/12/2020",2021/08/04,4,649915.0,Home,False,Street 60,عمر
+1501.0,Nasser,Nadia Nasser,55,غير محدد,nadianasser354@@yahoo.com.com,+96779169501,Shibam,Yemen,12/30/2024,2024/09/28T00:00:00Z,2,611005.0,Electronics,False,غير موجود,Nadia
+1576.0,Al-Mutairi,سامي Al-Mutairi,24,ذكر,almutairi981@example.com,+967727146258,Sanaa,Yemen,27/12/2023,13/06/2023,0,1157.92,Clothing,False,غير موجود,سامي
+1472.0,Mahdi,نادية Mahdi,-5,أنثى,mahdi622@outlook.com,+9677-07961369,Ibb ,,01/26/2022,2021/08/05,2,113.3,Sports,True,Aden-Khor Maksar,نادية
+1015.0,Al-Hasani,Dina Al-Hasani,32,ذكر,dinaalhasani354@@gmail.com,+96774210105,Aadin,Yemen,"Jan 16, 2025",2021/06/05,10,1388.55,Beuaty,False,Hadda,Dina
+1785.0,AL-Hakim,Karim AL-Hakim,-5,غير محدد,karimalhakim649@0utl00k.c0m,+967760446666,Marib,Yemen,07/08/2024,04/12/2023,2,1185.31,Toyz,True,Shibam/ Hadhramaut,Karim
+1682.0,Nasser,Hussain Nasser,61,أنثى,hussainnasser624@yah00.c0m,+967730808928,Taiz,Yemen,2023/07/02T00:00:00Z,2021/11/08T00:00:00Z,4,1287.11,Sports,False,Hadda,Hussain
+1760.0,Saeed,Adel Saeed,31,غير محدد,adelsaeed570@yahoo.com,+967727757450,Amran,Yemen,15/03/2021,2024/15/40,1,476705.0,Home,True,Shibam/ Hadhramaut,Adel
+1258.0,Al-Balushi,حسين Al-Balushi,49,غير محدد,albalushi815outlook.com,+967740513220,Mokalla,Yemen,02/13/2021,"29,/('05', 'May')/2021",15,822.47,Sports,False,Ibb City,حسين
+1764.0,Nasser,Osama Nasser,44,أنثى,osamanasser594@hotmail.com,+967703016518,Aadin,,04/23/2022,2024/15/40,1,862.21,Electronics,False,Marib ١٦ يوليو,Osama
+1429.0,Nasser,Osama Nasser,55,ذكر,osamanasser553h0tmail.c0m,967796935898,Marib,Yemen,19/04/2024,"09,/('05', 'May')/2020",20,804.37,Home,True,غير موجود,Osama
+1910.0,Al-Shami,Yahya Al-Shami,51,ذكر,yahyaalshami928@yahoo.com,+967788953284,Hodaydah,,01/21/2025,04/04/2020,5,737.52,Toyz,False,Taiz - Hawban,Yahya
+1498.0,Fahd,يحيى Fahd,64,غير محدد,fahd73@example.c0m,+967771104791,Ib,Yemen,"29,/06/2025",2024/15/40,2,1393.42,Beuaty,False,Shibam/ Hadhramaut,يحيى
+1363.0,Saeed,Rami Saeed,53,أنثى,ramisaeed796@@outlook.com,+96772943850,Sanaa,Yemen,2025/07/28T00:00:00Z,"Jan 12, 2022",2,0.0,Clothing,True,Aden-Khor Maksar,Rami
+1491.0,Fahd,عمر Fahd,-5,غير محدد,fahd41@outlook.com,+967759088694,Mokalla,Yemen,09/04/2025,"07,/07/2024",10,40.9,Electronics,False,غير موجود,عمر
+1666.0,Al-Yemeni,Ali Al-Yemeni,40,غير محدد,alialyemeni88@yahoo.com,967754120548,Sanaa,Yemen,2022/11/12T00:00:00Z,13/10/2023,4,900.85,Clothing,False,Ibb City,Ali
+1461.0,Al-Shami,Ali Al-Shami,31,غير محدد,alialshami513@yahoo.com,+967781068419,Taiz ,Yemen,04/08/2022,2020/05/23,0,611.0,Sports,True,Shibam/ Hadhramaut,Ali
+1077.0,Al-Hasani,Noor Al-Hasani,39,أنثى,nooralhasani122@yah00.c0m,+967721436829,Hodaydah,Yemen,2024/15/40,27/08/2021,3,202.52,Home,True,Ibb City,Noor
+1553.0,Al-Masri,Sami Al-Masri,65,أنثى,samialmasri703@hotmail.com,+967772850150,Dhamar,,2022/12/01,23/01/2024,4,310.59,Beuaty,True,غير موجود,Sami
+1834.0,Al-Hasani,نادية Al-Hasani,999,غير محدد,alhasani429@hotmail.com,+967748773102,Sanaa,Yemen,04/01/2020,24/09/2023,1,1264.0,Electronics,True,Hadda,نادية
+1066.0,Al-Yemeni,دينا Al-Yemeni,40,غير محدد,alyemeni162@gmail.com,+967764995086,Taiz,Yemen,30/10/2024,2024/15/40,5,0.0,Groceries,False,Ibb City,دينا
+1909.0,AL-Hakim,Karim AL-Hakim,999,ذكر,karimalhakim663@yahoo.com,+967770195166,Aadin,,2024/04/19,2024/07/13,15,604.18,Toyz,False,Street 60,Karim
+1207.0,AbuBakr,سامي AbuBakr,40,غير محدد,abubakr214@example.com,+967744522609,Marib ,Yemen,2025/06/08,2024/09/17,10,1264.0,Toyz,True,غير موجود,سامي
+1078.0,Fahd,سالم Fahd,40,ذكر,fahd371outlook.com,+9677-75721444,Mokalla,Yemen,03/18/2023,02/12/2020,20,510620.0,Books,False,Ibb City,سالم
+1059.0,Hamad,عمّار Hamad,24,ذكر,عمارhamad2070utl00k.c0m,+967726772387,Hodaydah,,2024/15/40,01/17/2023,0,288.68,Electronics,False,Hadda,عمّار
+1473.0,Al-Shami,نادية Al-Shami,58,غير محدد,alshami299@example.com,+967718853237,Marib,Yemen,27/01/2025,2024/03/10T00:00:00Z,2,343.45,Beuaty,True,Street 60,نادية
+1425.0,Mahdi,عمر Mahdi,33,أنثى,mahdi823gmail.com,+967729855629,Mokalla,Yemen,07/19/2021,02/15/2024,1,473.93,Beuaty,False,غير موجود,عمر
+,,,40,غير محدد,,nan,,,,,0,,غير محدد,False,غير موجود,
+1481.0,Mahdi,علي Mahdi,-5,غير محدد,mahdi803example.com,+967703824787,Taiz,Yemen,04/05/2020,"10,/04/2024",20,152.42,Beuaty,False,Hadda,علي
+1497.0,Qasem,حسين Qasem,38,غير محدد,qasem363yah00.c0m,+96779648493,Sanaa,,10/02/2022,2024/15/40,10,679.54,Books,False,Marib ١٦ يوليو,حسين
+1632.0,Kareem,Farah Kareem,55,غير محدد,farahkareem650@yahoo.com,+967791741251,Hodaydah,Yemen,2024/08/27T00:00:00Z,2024/15/40,20,0.0,Beuaty,True,غير موجود,Farah
+1917.0,Al-Balushi,حسن Al-Balushi,44,غير محدد,albalushi132@gmail.com,+967796497923,Hodaydah,Yemen,11/06/2025,2025/03/28,2,639740.0,Electronics,False,Aden-Khor Maksar,حسن
+1320.0,Al-Mutairi,كريم Al-Mutairi,40,ذكر,almutairi743@gmail.com,+967759555922,Hodaydah,Yemen,11/08/2023,03/22/2020,10,434.46,Home,False,Taiz - Hawban,كريم
+1365.0,Al-Balushi,فرح Al-Balushi,57,أنثى,albalushi160gmail.com,967786228754,Mokalla,Yemen,23/01/2020,"17,/('05', 'May')/2022",15,1244.7,Home,True,Shibam/ Hadhramaut,فرح
+1767.0,Saeed,علي Saeed,35,أنثى,saeed634@example.com,+96776358253,Aadin,,12/12/2021,07/11/2024,2,0.0,Electronics,False,Taiz - Hawban,علي
+1322.0,Al-Shami,Karim Al-Shami,40,غير محدد,karimalshami996@0utl00k.c0m,+9677-50696383,Mokalla,,02/14/2024,15/11/2020,15,573.68,Clothing,False,Aden-Khor Maksar,Karim
+1061.0,Nasser,Huda Nasser,-5,ذكر,hudanasser821@outlook.com,+967721473054,Shibam,Yemen,2020/03/12,28/04/2021,5,1424.33,Clothing,False,غير موجود,Huda
+1487.0,AL-Hakim,نور AL-Hakim,-5,غير محدد,alhakim739@outlook.com,967700047461,Hodaydah,Yemen,05/03/2025,2024/15/40,0,212.6,Clothing,False,Aden-Khor Maksar,نور
+1386.0,AL-Hakim,Nadia AL-Hakim,50,ذكر,nadiaalhakim17gmail.com,+967712766765,Hodaydah,Yemen,11/10/2021,2022/03/30,5,36495.0,Sports,False,غير موجود,Nadia
+1420.0,Saeed,Huda Saeed,40,غير محدد,hudasaeed848@outlook.com,+967716814965,Amran,,2023/09/25,17/06/2021,5,124.56,Clothing,False,Taiz - Hawban,Huda
+1647.0,Saeed,حسن Saeed,51,غير محدد,saeed703@@example.com,+96776960853,Dhamar,Yemen,01/11/2023,24/02/2024,5,537.65,Toyz,False,Taiz - Hawban,حسن
+1302.0,Al-Masri,Salem Al-Masri,40,ذكر,salemalmasri580@hotmail.com,+96778269196,Aadin,Yemen,29/11/2024,03/27/2020,0,1040.6,Beuaty,False,غير موجود,Salem
+1929.0,Qasem,Adel Qasem,55,غير محدد,adelqasem273@outlook.com,+967749589949,Marib ,Yemen,2021/08/13T00:00:00Z,2024/15/40,4,0.0,Sports,False,Taiz - Hawban,Adel
+1297.0,Nasser,دينا Nasser,43,أنثى,nasser331@gmail.com,+96775460995,Dhamar,Yemen,01/10/2022,2020/03/30T00:00:00Z,3,1377.79,Home,False,Taiz - Hawban,دينا
+1316.0,Nasser,Ali Nasser,40,ذكر,alinasser12@gmail.com,+967720601948,Sanaa,,03/18/2021,2020/04/07T00:00:00Z,20,1075.32,Beuaty,True,Street 60,Ali
+1884.0,AL-Hakim,Rami AL-Hakim,42,ذكر,ramialhakim318@outlook.com,+967704091407,Taiz,Yemen,2024/15/40,2020/02/02,5,96.67,Electronics,False,Taiz - Hawban,Rami
+1047.0,Nasser,رامي Nasser,38,غير محدد,nasser695@gmail.com,+967770723898,Amran,,2020/04/22,2024/15/40,2,435.95,Sports,True,Aden-Khor Maksar,رامي
+1110.0,Saeed,نور Saeed,40,غير محدد,saeed512@example.com,+967722398441,Aadin,,12/10/2023,12/04/2021,0,1294.74,Sports,False,Aden-Khor Maksar,نور
+1361.0,Al-Mutairi,أسامة Al-Mutairi,21,ذكر,almutairi439@example.com,+9677-80478491,Hodaydah,,01/08/2024,2024/11/27,15,1399.49,Sports,False,Aden-Khor Maksar,أسامة
+1646.0,Mahdi,Ammar Mahdi,40,غير محدد,ammarmahdi737@example.com.com,+967765810642,Aadin,,"02,/('05', 'May')/2025",02/16/2025,2,1218.95,Electronics,True,Shibam/ Hadhramaut,Ammar
+1017.0,Saeed,Salem Saeed,40,أنثى,salemsaeed680@gmail.com,967744988206,Ib,Yemen,05/04/2021,2020/10/28,3,0.0,Books,True,Shibam/ Hadhramaut,Salem
+1494.0,Al-Shami,Hussain Al-Shami,999,غير محدد,hussainalshami349@h0tmail.c0m,+9677-53251788,Hodaydah,,2024/15/40,2024/15/40,15,370.74,Books,False,Taiz - Hawban,Hussain
+1816.0,Al-Balushi,Hassan Al-Balushi,999,ذكر,hassanalbalushi51@example.com.com,967737047110,Hodaydah,Yemen,2024/07/23,07/08/2020,15,885.57,Toyz,False,Shibam/ Hadhramaut,Hassan
+1194.0,Al-Shami,سالم Al-Shami,-5,أنثى,alshami928@gmail.com,+96770583605,Ib,,2021/07/09,2024/15/40,1,408.79,Sports,False,Street 60,سالم
+1908.0,Al-Mutairi,Nadia Al-Mutairi,39,ذكر,nadiaalmutairi643@example.com,+967754356439,Hodaydah,,11/14/2022,02/24/2021,2,0.0,Clothing,False,Hadda,Nadia
+1629.0,Nasser,حسن Nasser,-5,ذكر,nasser299@hotmail.com,+967740015306,Shibam,,"07,/02/2023",2023/08/18,5,409835.0,Electronics,False,غير موجود,حسن
+1402.0,Qasem,Rami Qasem,999,أنثى,ramiqasem632@outlook.com.com,+967719628855,Ib,Yemen,13/11/2022,24/01/2023,15,1002.13,Books,False,Shibam/ Hadhramaut,Rami
+1807.0,Al-Masri,هدى Al-Masri,-5,غير محدد,almasri302@0utl00k.c0m.com,967783182100,Aadin,,07/12/2023,2023/01/29,10,0.0,Beuaty,False,غير موجود,هدى
+1540.0,Kareem,Huda Kareem,-5,غير محدد,hudakareem689@h0tmail.c0m,+967766372099,Amran,Yemen,18/05/2023,08/10/2020,5,677.53,Clothing,False,Marib ١٦ يوليو,Huda
+1439.0,Al-Hasani,Farah Al-Hasani,-5,أنثى,farahalhasani861@hotmail.com,+967759276832,Aadin,,01/16/2025,2021/12/14,5,1156.69,Toyz,False,Taiz - Hawban,Farah
+1141.0,Mahdi,Adel Mahdi,42,أنثى,adelmahdi713@yah00.c0m,+9677-21393688,Mokalla,,10/21/2023,05/06/2023,5,1294.21,Sports,True,Ibb City,Adel
+1199.0,Qasem,حسين Qasem,45,ذكر,qasem43@outlook.com,+967751052956,Shibam,,01/03/2023,28/11/2024,0,339395.0,Electronics,False,Marib ١٦ يوليو,حسين
+1468.0,Fahd,منى Fahd,40,ذكر,fahd616@hotmail.com,+9677-84708592,Mokalla,Yemen,"02,/('05', 'May')/2025",2021/06/25T00:00:00Z,3,1017.57,Sports,False,Ibb City,منى
+1015.0,Al-Hasani,Dina Al-Hasani,32,ذكر,dinaalhasani354@gmail.com,+967742101056,Aadin,Yemen,"Jan 16, 2025",2021/06/05,10,1388.55,Beuaty,False,Hadda,Dina
+1088.0,Mahdi,Dina Mahdi,43,أنثى,dinamahdi879@hotmail.com,+967770888325,Shibam,Yemen,2021/07/09,"01,/06/2020",4,846.36,Home,False,Aden-Khor Maksar,Dina
+1266.0,Al-Yemeni,كريم Al-Yemeni,-5,ذكر,alyemeni446@gmail.com,+967760895638,Ib,Yemen,2024/15/40,23/07/2024,4,574.66,Beuaty,False,غير موجود,كريم
+1263.0,AbuBakr,Huda AbuBakr,16,غير محدد,hudaabubakr959@hotmail.com,+96773160296,Taiz ,Yemen,17/07/2023,21/07/2024,10,412.87,Sports,False,غير موجود,Huda
+1223.0,Al-Yemeni,نور Al-Yemeni,33,غير محدد,alyemeni684@outlook.com,+96774340656,Ibb ,Yemen,22/02/2022,2025/08/01,4,106.42,Clothing,False,Aden-Khor Maksar,نور
+1260.0,Mahdi,Laila Mahdi,40,ذكر,lailamahdi30@yahoo.com,+967737281925,Sanaa,Yemen,2024/05/21,2024/10/26T00:00:00Z,5,1301.09,Beuaty,False,Shibam/ Hadhramaut,Laila
+1004.0,AbuBakr,عادل AbuBakr,40,ذكر,abubakr439@hotmail.com,+967753606628,Aadin,,2022/10/07,2020/04/06T00:00:00Z,2,1188.64,Groceries,True,Ibb City,عادل
+1355.0,Al-Mutairi,فرح Al-Mutairi,40,غير محدد,almutairi189example.com,+967776758847,Mokalla,Yemen,28/10/2022,11/12/2022,3,404.6,Beuaty,False,Taiz - Hawban,فرح
+1616.0,Fahd,Dina Fahd,25,غير محدد,dinafahd22@example.c0m,+967741552908,Taiz,Yemen,2024/12/28,2021/01/13T00:00:00Z,3,214.09,Beuaty,False,Street 60,Dina
+1662.0,Fahd,حسن Fahd,41,غير محدد,fahd505@example.com,967786976700,Dhamar,Yemen,07/24/2024,"19,/('05', 'May')/2023",4,1362.34,Groceries,False,غير موجود,حسن
+1140.0,Mahdi,أسامة Mahdi,999,غير محدد,mahdi369@gmail.com,+967741970837,Sanaa,Yemen,2024/10/10,2023/08/18,5,1432.75,Groceries,False,Aden-Khor Maksar,أسامة
+1068.0,Mahdi,Laila Mahdi,24,غير محدد,lailamahdi375hotmail.com,+967706866268,Mokalla,Yemen,30/05/2020,11/07/2022,4,935.8,Groceries,False,غير موجود,Laila
+1516.0,AbuBakr,يحيى AbuBakr,40,ذكر,abubakr599@hotmail.com,+967760040074,Shibam,Yemen,18/12/2024,2020/06/23T00:00:00Z,1,936.99,Groceries,False,غير موجود,يحيى
+1343.0,Al-Balushi,سامي Al-Balushi,40,ذكر,albalushi439@hotmail.com,+967796430982,Hodaydah,Yemen,24/04/2025,27/04/2024,1,117.35,Groceries,True,Hadda,سامي
+1023.0,Al-Mutairi,سالم Al-Mutairi,999,ذكر,almutairi580@@gmail.com,+96774660090,Sanaa,,19/08/2023,10/05/2024,15,1441.28,Books,True,Aden-Khor Maksar,سالم
+1305.0,Al-Hasani,Omar Al-Hasani,999,أنثى,omaralhasani819@yahoo.com,+967758212652,Taiz,Yemen,2024/06/15,26/12/2022,5,645.74,Electronics,False,Marib ١٦ يوليو,Omar
+1052.0,Al-Yemeni,عادل Al-Yemeni,-5,غير محدد,alyemeni597@yahoo.com,+967746952151,Marib,Yemen,"03/('05', 'May')/2023",22/06/2020,10,494.39,Groceries,True,غير موجود,عادل
+1514.0,Mahdi,Maha Mahdi,-5,غير محدد,mahamahdi628@example.com,+967784300224,Sanaa,Yemen,2020/02/13,2024/10/31T00:00:00Z,5,471.66,Clothing,True,غير موجود,Maha
+1531.0,Fahd,Mona Fahd,44,غير محدد,monafahd281@h0tmail.c0m,+967726545674,Taiz,,20/09/2020,2020/02/04,5,554.81,Toyz,False,Shibam/ Hadhramaut,Mona
+1781.0,Fahd,Maha Fahd,22,غير محدد,mahafahd212@hotmail.com,+967721458188,Mokalla,Yemen,2020/06/18,"21,/03/2021",3,257110.0,Groceries,False,Ibb City,Maha
+1306.0,Al-Hasani,Yahya Al-Hasani,999,غير محدد,yahyaalhasani908@example.com,967797616358,Shibam,Yemen,12/08/2020,2024/03/18T00:00:00Z,20,779.54,Home,False,Ibb City,Yahya
+1825.0,AL-Hakim,Salem AL-Hakim,57,غير محدد,salemalhakim771@example.com,+967789198346,Dhamar,Yemen,2024/15/40,2022/12/21,2,446.52,Books,False,Ibb City,Salem
+1538.0,Al-Mutairi,Omar Al-Mutairi,40,غير محدد,omaralmutairi492gmail.com,+9677-92852028,Amran,Yemen,03/17/2020,08/27/2024,2,0.0,Groceries,True,Ibb City,Omar
+1358.0,Al-Mutairi,Rami Al-Mutairi,999,ذكر,ramialmutairi747@examplecom,967737855338,Taiz,Yemen,"08,/11/2023",2020/05/22,10,1363.92,Electronics,False,Street 60,Rami
+1556.0,Nasser,Karim Nasser,17,ذكر,karimnasser226@examplecom,+967751441896,Taiz,Yemen,15/03/2023,2024/15/40,15,371.17,Beuaty,False,Aden-Khor Maksar,Karim
+1130.0,Kareem,Farah Kareem,27,ذكر,farahkareem256yahoo.com,+967706785951,Ibb ,Yemen,08/13/2024,"23,/03/2022",1,364.8,Sports,True,Marib ١٦ يوليو,Farah
+1360.0,AL-Hakim,Osama AL-Hakim,999,ذكر,osamaalhakim524@example.com,+9677-55738565,Sanaa,Yemen,24/05/2022,"24,/12/2021",3,0.0,Sports,False,Aden-Khor Maksar,Osama
+1245.0,Al-Masri,نور Al-Masri,62,ذكر,almasri167@gmail.com,+967719614192,Aadin,Yemen,2020/11/30,01/09/2022,5,439.27,Electronics,False,Aden-Khor Maksar,نور
+1256.0,Al-Hasani,Huda Al-Hasani,43,غير محدد,hudaalhasani58@hotmail.com,+967733234179,Aadin,Yemen,22/08/2020,02/10/2020,0,647695.0,Toyz,True,Ibb City,Huda
+1783.0,Al-Balushi,منى Al-Balushi,59,غير محدد,albalushi125@gmail.com.com,+967732364070,Ib,,2020/09/14T00:00:00Z,07/09/2025,2,474.44,Toyz,False,Marib ١٦ يوليو,منى
+1391.0,Hamad,Laila Hamad,40,ذكر,lailahamad192@gmail.com,+967763919907,Hodaydah,Yemen,"13,/03/2025",12/26/2021,2,647.7,Sports,True,Hadda,Laila
+1721.0,Al-Yemeni,عمر Al-Yemeni,999,غير محدد,alyemeni674@example.com,+9677-30333941,Sanaa,Yemen,"29,/12/2022",2024/02/05,20,1379.83,Groceries,False,Marib ١٦ يوليو,عمر
+1155.0,Qasem,Farah Qasem,23,ذكر,farahqasem872@example.com,+967773665549,Hodaydah,Yemen,2021/05/28,"Jan 26, 2024",5,1007.77,Books,False,Taiz - Hawban,Farah
+1949.0,Al-Hasani,دينا Al-Hasani,35,أنثى,alhasani285@gmailcom,967798860856,Amran,,2023/07/29,02/09/2021,2,601000.0,Toyz,False,Shibam/ Hadhramaut,دينا
+1766.0,Al-Hasani,Laila Al-Hasani,40,ذكر,lailaalhasani122@hotmail.com,+9677-04214307,Dhamar,Yemen,03/23/2022,"06,/02/2023",0,817.69,Books,False,Hadda,Laila
+1899.0,AbuBakr,Huda AbuBakr,46,غير محدد,hudaabubakr54@h0tmail.c0m,+967759916247,Amran,,2024/10/18,2023/10/31,1,265485.0,Clothing,True,غير موجود,Huda
+1272.0,Qasem,Nadia Qasem,19,أنثى,nadiaqasem617@gmail.com,+96775353388,Amran,Yemen,2020/02/12T00:00:00Z,29/11/2020,10,1129.46,Electronics,True,Shibam/ Hadhramaut,Nadia
+1485.0,Al-Masri,منى Al-Masri,20,غير محدد,almasri27@hotmail.com,967716942058,Aadin,Yemen,01/02/2023,2020/09/15T00:00:00Z,4,415530.0,Home,True,Marib ١٦ يوليو,منى
+1147.0,Al-Yemeni,Farah Al-Yemeni,40,ذكر,farahalyemeni704@example.com,+9677-90244472,Taiz ,,"Jan 16, 2023",22/10/2021,5,875.25,Sports,True,غير موجود,Farah
+1791.0,AL-Hakim,كريم AL-Hakim,33,ذكر,alhakim707@gmail.c0m,+967779398528,Shibam,Yemen,22/11/2020,18/05/2024,20,91.6,Books,False,Aden-Khor Maksar,كريم
+1395.0,AL-Hakim,Mona AL-Hakim,58,غير محدد,monaalhakim277@example.com,+967797739435,Amran,Yemen,2024/15/40,01/01/2022,3,1044.47,Beuaty,False,Shibam/ Hadhramaut,Mona
+1827.0,Mahdi,عادل Mahdi,49,غير محدد,mahdi622example.com,+967790170412,Mokalla,,27/07/2025,23/10/2023,0,1170.81,Clothing,False,Street 60,عادل
+1419.0,Al-Balushi,دينا Al-Balushi,999,غير محدد,albalushi676@gmail.com,+967759192355,Shibam,Yemen,08/02/2025,"12/('05', 'May')/2021",5,473.94,Sports,False,Shibam/ Hadhramaut,دينا
+1844.0,Al-Balushi,كريم Al-Balushi,24,غير محدد,albalushi941@0utl00k.c0m,+967745995226,Shibam,Yemen,2022/05/31,05/16/2020,4,30.6,Groceries,False,Taiz - Hawban,كريم
+1577.0,Al-Yemeni,فرح Al-Yemeni,40,ذكر,alyemeni749@outlook.com,+967761062690,Hodaydah,,03/27/2024,05/08/2021,10,1447.72,Toyz,False,غير موجود,فرح
+1838.0,Al-Masri,نور Al-Masri,22,ذكر,almasri458yahoo.com,967730746598,Amran,Yemen,04/17/2025,01/05/2025,5,1279.94,Beuaty,True,Hadda,نور
+1942.0,Al-Yemeni,Karim Al-Yemeni,56,أنثى,karimalyemeni357@hotmail.com,+967753940820,Hodaydah,Yemen,2024/15/40,"07,/07/2022",1,293050.0,Home,True,Street 60,Karim
+1681.0,Al-Yemeni,Mona Al-Yemeni,999,ذكر,monaalyemeni793@outlook.com,+967727686424,Taiz ,Yemen,2020/12/13,2024/11/11T00:00:00Z,20,256.65,Sports,False,Marib ١٦ يوليو,Mona
+1589.0,Al-Masri,منى Al-Masri,28,غير محدد,almasri972@yahoo.com,+96770656773,Taiz,Yemen,2024/05/19T00:00:00Z,"02/('05', 'May')/2020",20,621.57,Groceries,True,Aden-Khor Maksar,منى
+1291.0,Qasem,Hussain Qasem,36,ذكر,hussainqasem306@gmail.com,+9677-42955238,Ibb ,Yemen,2025/04/12T00:00:00Z,2020/09/04,3,880.08,Toyz,False,Street 60,Hussain
+1412.0,Saeed,Dina Saeed,40,ذكر,dinasaeed209@outlook.com,+967769926758,Marib,Yemen,2024/15/40,12/01/2023,15,0.0,Clothing,True,غير موجود,Dina
+1866.0,Kareem,أسامة Kareem,40,ذكر,kareem76@outlook.com.com,+967778044498,Taiz ,Yemen,2024/03/12,2021/06/09,20,250.76,Clothing,False,Shibam/ Hadhramaut,أسامة
+1359.0,Kareem,عادل Kareem,999,ذكر,kareem86@yahoo.com,+967784206105,Sanaa,Yemen,15/01/2023,2021/11/24T00:00:00Z,1,721.94,Sports,True,غير موجود,عادل
+1181.0,Qasem,أسامة Qasem,-5,غير محدد,qasem661@gmailc0m,+967771988124,Ib,Yemen,"03,/07/2025",13/08/2023,15,34.48,Clothing,True,Ibb City,أسامة
+1861.0,Al-Masri,علي Al-Masri,40,ذكر,almasri479@yahoo.com,967711920858,Amran,,2023/11/04,2023/05/13T00:00:00Z,10,259.31,Toyz,True,Marib ١٦ يوليو,علي
+1100.0,Al-Masri,فرح Al-Masri,40,غير محدد,almasri579outlook.com,+96772959896,Mokalla,Yemen,10/12/2020,04/03/2023,15,86015.0,Home,False,Ibb City,فرح
+1874.0,Al-Mutairi,كريم Al-Mutairi,40,ذكر,almutairi985@outlook.com,+967772237712,Marib,Yemen,2024/15/40,"16,/03/2020",1,532.64,Home,False,Hadda,كريم
+1136.0,Qasem,حسين Qasem,-5,غير محدد,qasem205@gmail.c0m,+967701889398,Mokalla,Yemen,"06,/02/2020",07/07/2023,3,518.16,Toyz,False,Aden-Khor Maksar,حسين
+1177.0,Fahd,Rami Fahd,40,ذكر,ramifahd562@yahoo.com,+967755262252,Ib,Yemen,04/01/2024,2022/03/09T00:00:00Z,3,634.8,Books,True,غير موجود,Rami
+1505.0,AbuBakr,حسن AbuBakr,999,أنثى,abubakr209@h0tmail.c0m,+967776657828,Amran,Yemen,"Jan 17, 2025",07/03/2025,3,1373.08,Clothing,True,غير موجود,حسن
+1560.0,AbuBakr,Farah AbuBakr,999,غير محدد,farahabubakr320@yahoocom,+967708962912,Shibam,Yemen,08/13/2021,04/13/2025,2,1212.07,Groceries,False,غير موجود,Farah
+1947.0,AL-Hakim,Hussain AL-Hakim,999,غير محدد,hussainalhakim628@yahoo.com,+967716944674,Aadin,Yemen,08/12/2021,19/04/2022,4,944.14,Clothing,False,Marib ١٦ يوليو,Hussain
+1341.0,Saeed,Omar Saeed,21,غير محدد,omarsaeed150@hotmail.com,+96773030172,Ib,Yemen,2025/05/03,2025/03/10,20,461.56,Books,False,غير موجود,Omar
+1003.0,Al-Shami,Huda Al-Shami,56,ذكر,hudaalshami168@example.com,+967736231783,Shibam,Yemen,03/11/2023,22/04/2024,3,1208.06,Groceries,False,Taiz - Hawban,Huda
+1452.0,Al-Balushi,Rami Al-Balushi,27,غير محدد,ramialbalushi892@example.com,967720184631,Shibam,Yemen,02/08/2021,12/06/2023,15,349240.0,Sports,False,Street 60,Rami
+1824.0,Fahd,Huda Fahd,40,غير محدد,hudafahd832@gmail.com,+967721579010,Hodaydah,Yemen,10/06/2022,2024/15/40,4,347605.0,Home,False,Hadda,Huda
+1818.0,Saeed,منى Saeed,19,أنثى,saeed969@yahoo.com,967757277680,Aadin,,2024/15/40,2020/11/12,3,1318.98,Toyz,True,Ibb City,منى
+1609.0,Al-Shami,Maha Al-Shami,40,ذكر,mahaalshami509@example.com,+967743948395,Mokalla,Yemen,"14,/('05', 'May')/2024",11/04/2024,0,279.28,Electronics,False,غير موجود,Maha
+1421.0,AL-Hakim,منى AL-Hakim,46,أنثى,alhakim35@gmail.c0m,+967703212026,Aadin,,11/10/2024,2024/15/40,5,1046.15,Books,False,غير موجود,منى
+1847.0,Qasem,Mona Qasem,999,أنثى,monaqasem690@yahoo.com.com,+967726605629,Shibam,Yemen,02/08/2021,05/30/2025,2,0.0,Books,True,Taiz - Hawban,Mona
+1340.0,Qasem,نور Qasem,26,غير محدد,qasem261@0utl00k.c0m,+9677-93216275,Hodaydah,Yemen,03/01/2024,"08,/09/2023",20,630.98,Toyz,True,Taiz - Hawban,نور
+1112.0,Nasser,Laila Nasser,47,غير محدد,lailanasser560@yahoo.com,+9677-32900372,Sanaa,Yemen,14/01/2023,"15,/09/2024",0,0.0,Sports,True,Taiz - Hawban,Laila
+1225.0,Hamad,Adel Hamad,-5,غير محدد,adelhamad549@0utl00k.c0m,+967748173202,Sanaa,Yemen,01/18/2022,21/05/2025,15,436.71,Electronics,True,غير موجود,Adel
+1545.0,Kareem,عمر Kareem,-5,غير محدد,kareem778@gmail.com,+96776373621,Ib,Yemen,20/07/2022,21/11/2021,15,466.45,Books,False,Hadda,عمر
+1074.0,Al-Hasani,ليلى Al-Hasani,52,ذكر,alhasani871@example.com,+967723496796,Sanaa,Yemen,06/01/2024,02/04/2025,4,16.38,Groceries,False,Ibb City,ليلى
+1315.0,Mahdi,Hassan Mahdi,40,غير محدد,hassanmahdi877@@hotmailcom,96770507002,Taiz,Yemen,04/10/2023,09/19/2022,1,182665.0,Groceries,False,Aden-Khor Maksar,Hassan
+1114.0,Al-Balushi,عادل Al-Balushi,28,ذكر,albalushi109@examplec0m,+967762552858,Marib,Yemen,14/07/2022,2021/06/26T00:00:00Z,1,1029.87,Sports,False,Taiz - Hawban,عادل
+1738.0,Qasem,دينا Qasem,24,ذكر,qasem224@outlook.com,+967789792714,Mokalla,,2024/15/40,23/07/2020,1,0.0,Books,True,Aden-Khor Maksar,دينا
+1215.0,AL-Hakim,حسن AL-Hakim,43,أنثى,alhakim326@example.com,+967754496780,Taiz,Yemen,2020/10/11,2022/02/26T00:00:00Z,5,233.52,Sports,True,Street 60,حسن
+1107.0,Al-Shami,ليلى Al-Shami,31,غير محدد,alshami512@0utl00k.c0m,+967709531069,Marib ,Yemen,27/09/2020,"14,/09/2024",5,130610.0,Groceries,False,Street 60,ليلى
+1596.0,Al-Shami,Salem Al-Shami,55,ذكر,salemalshami935@gmail.c0m,+967749209911,Hodaydah,Yemen,"11,/11/2020",2024/15/40,15,259.13,Clothing,True,Hadda,Salem
+1018.0,Qasem,Osama Qasem,999,غير محدد,osamaqasem824@outlook.com,+967769519112,Aadin,Yemen,30/09/2020,09/29/2023,20,1425.18,Toyz,False,Marib ١٦ يوليو,Osama
+1743.0,Nasser,Yahya Nasser,57,ذكر,yahyanasser293outlook.com,+9677-35365829,Ib,Yemen,2020/04/29,03/01/2023,5,0.0,Toyz,True,Shibam/ Hadhramaut,Yahya
+1099.0,Qasem,Omar Qasem,24,ذكر,omarqasem499@outlook.com,+967793070991,Taiz ,,12/07/2020,2020/10/14,15,1298.62,Books,True,Shibam/ Hadhramaut,Omar
+1383.0,Qasem,نور Qasem,41,ذكر,qasem602@example.com,+967727626276,Dhamar,Yemen,"06/('05', 'May')/2023",28/07/2024,1,645.4,Home,False,Aden-Khor Maksar,نور
+1366.0,Al-Mutairi,نور Al-Mutairi,55,ذكر,almutairi843@yahoo.com,+967775067208,Dhamar,Yemen,"03,/10/2021",2022/04/09T00:00:00Z,2,558.79,Books,False,Hadda,نور
+1511.0,Al-Masri,هدى Al-Masri,39,ذكر,almasri749@yahoocom,+967752137114,Marib ,Yemen,03/06/2022,2020/10/21,10,813.39,Toyz,True,Taiz - Hawban,هدى
